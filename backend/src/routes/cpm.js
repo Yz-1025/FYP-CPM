@@ -6,7 +6,7 @@ import { getCollection } from "../db.js";
 import { mapProduct } from "../mapProduct.js";
 
 const OCR_URL = process.env.OCR_URL || "http://127.0.0.1:5055/ocr";
-const OCR_HEALTH = "http://127.0.0.1:5055/health";
+const OCR_HEALTH = OCR_URL.replace(/\/ocr\/?$/, "/health");
 const backendDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
 async function ocrReady() {
@@ -20,6 +20,9 @@ async function ocrReady() {
 
 async function ensureOcr() {
   if (await ocrReady()) return;
+  if (process.env.NODE_ENV === "production" && process.env.OCR_AUTOSTART !== "1") {
+    throw new Error("OCR service unavailable");
+  }
   const child = spawn("python", ["ocr_server.py"], {
     cwd: backendDir,
     detached: true,

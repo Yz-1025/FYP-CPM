@@ -84,6 +84,6 @@ npm run dev
 | `Retryable writes are not supported` | 連線字串加上 `retrywrites=false`（`.env.example` 已含） |
 | 本機沒裝 `az` CLI | 可全程用 Portal；CLI 非必須 |
 
-## 7. 之後部署（現階段可略）
+## 7. 部署網站到 Azure
 
-中期再將 **backend** 部署到 Azure App Service，前端可放 Static Web Apps 或同一 App Service；連線字串改為 App Service **Configuration** 中的應用程式設定，與本機 `.env` 同名即可。
+見 `docs/AZURE_APP_DEPLOY.md`。用一個 App Service 同時提供前端和 API；連線字串放在 App Service 應用程式設定，名稱與本機 `.env` 相同。

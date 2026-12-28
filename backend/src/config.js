@@ -11,7 +11,7 @@ if (!uri) {
 }
 
 export const config = {
-  port: Number(process.env.PORT) || 3000,
+  port: Number(process.env.PORT) || 5000,
   mongoUri: uri,
   dbName: process.env.MONGODB_DB_NAME || "hk_cpm",
   collectionName: process.env.MONGODB_COLLECTION || "cpm_products",
