@@ -1,14 +1,15 @@
 """Local OCR service. Reads an uploaded image and returns the text lines."""
 
 import json
+import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import cv2
 import numpy as np
 from rapidocr import RapidOCR
 
-HOST = "127.0.0.1"
-PORT = 5055
+HOST = os.environ.get("OCR_HOST", "127.0.0.1")
+PORT = int(os.environ.get("OCR_PORT", "5055"))
 ENGINE = RapidOCR()
 
 

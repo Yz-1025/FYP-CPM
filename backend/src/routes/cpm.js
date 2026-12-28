@@ -23,14 +23,16 @@ async function ensureOcr() {
   if (process.env.NODE_ENV === "production" && process.env.OCR_AUTOSTART !== "1") {
     throw new Error("OCR service unavailable");
   }
-  const child = spawn("python", ["ocr_server.py"], {
+  const python =
+    process.env.OCR_PYTHON || (process.platform === "win32" ? "python" : "python3");
+  const child = spawn(python, ["ocr_server.py"], {
     cwd: backendDir,
     detached: true,
     stdio: "ignore",
   });
   child.unref();
-  for (let attempt = 0; attempt < 20; attempt += 1) {
-    await new Promise((resolve) => setTimeout(resolve, 500));
+  for (let attempt = 0; attempt < 90; attempt += 1) {
+    await new Promise((resolve) => setTimeout(resolve, 1000));
     if (await ocrReady()) return;
   }
   throw new Error("OCR service unavailable");
