@@ -1,0 +1,467 @@
+[
+  {
+    "brand": "農本方",
+    "count": 385,
+    "holders": [
+      ["農本方有限公司", 308],
+      ["培力(香港)健康產品有限公司", 35],
+      ["香港生物科技研究院有限公司", 30],
+      ["科達藥業有限公司", 12]
+    ],
+    "status": "可用",
+    "url": "https://www.purapharm.com/zh-hant/product/nongs-flu-formula-yin-qiao-san/",
+    "evidence": "Opened PuraPharm product page for 農本方感冒沖劑-銀翹散. Official site lists 農本方 granules catalog and eshop.purapharm.com.",
+    "notes": "Holders include 培力 and related companies; brand pages are under PuraPharm/農本方."
+  },
+  {
+    "brand": "漢立方",
+    "count": 209,
+    "holders": [
+      ["漢方醫藥有限公司", 209]
+    ],
+    "status": "可用",
+    "url": "https://www.hftcm.com/product_compound.php",
+    "evidence": "Opened 漢方醫藥有限公司 compound granule catalog listing 三仁湯、抑肝散、潛陽降火顆粒, matching sample products.",
+    "notes": "Also found brand site hanstcm.com; holder matches 漢方醫藥有限公司."
+  },
+  {
+    "brand": "萃健",
+    "count": 190,
+    "holders": [
+      ["萃健貿易發展有限公司", 190]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searches returned company registry pages, HKEX Lansen reports, and tcmhongkong.com listings only. No official brand/manufacturer product website found.",
+    "notes": "Do not use tcmhongkong.com as an official brand site."
+  },
+  {
+    "brand": "同仁堂",
+    "count": 144,
+    "holders": [
+      ["北京同仁堂香港藥業管理有限公司", 58],
+      ["泉昌有限公司", 51],
+      ["北京同仁堂國藥有限公司", 32],
+      ["豐華(香港)公司 (大宏貿易有限公司經營)", 2],
+      ["北京同仁堂神草藥業(香港)國際有限公司", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://eshop.tongrentangcm.com/index/mshop/detail.html?id=02",
+    "evidence": "Opened 北京同仁堂國藥 eshop product page for 安宮牛黃丸 and category page. Also opened tongrentang.com.hk homepage, which lists PCM names but has no individual product pages.",
+    "notes": "Five registration holders. Official pages belong to different Tong Ren Tang entities; holder matching is unclear."
+  },
+  {
+    "brand": "海天",
+    "count": 91,
+    "holders": [
+      ["香港海天濃縮中藥有限公司", 91]
+    ],
+    "status": "可用",
+    "url": "https://www.hoitin2u.com/ht_zh_hk/h0003",
+    "evidence": "Opened 海天 product page 九味羌活湯 showing brand 海天 and HKC-11467.",
+    "notes": "Official site of 香港海天濃縮中藥有限公司."
+  },
+  {
+    "brand": "海天牌",
+    "count": 74,
+    "holders": [
+      ["香港海天濃縮中藥有限公司", 74]
+    ],
+    "status": "可用",
+    "url": "https://www.hoitin2u.com/ht_zh_hk/concentrated-chinese-medicine/brands-hoitin",
+    "evidence": "Opened 海天牌 concentrated Chinese medicine catalog on hoitin2u.com, same holder as 海天.",
+    "notes": "Same official manufacturer site as brand 海天."
+  },
+  {
+    "brand": "金波士 星加坡鴻威藥業公司",
+    "count": 72,
+    "holders": [
+      ["星加坡鴻威藥業公司", 72]
+    ],
+    "status": "不可用",
+    "url": "https://spheadway.com/",
+    "evidence": "Search identified spheadway.com as Goldboss/鴻威 site, but this audit could not open homepage or product pages: fetch returned HTTP 500 then 404, browser reported invalid certificate.",
+    "notes": "Site blocked or unavailable during this check. Sample names 雙童標千里追風油 and 獅子油 were not confirmed on an opened page."
+  },
+  {
+    "brand": "位元堂",
+    "count": 68,
+    "holders": [
+      ["位元堂藥廠有限公司", 68]
+    ],
+    "status": "可用",
+    "url": "https://www.wyteshop.com/SalePage/Index/517500",
+    "evidence": "Opened wyteshop.com product page 全鹿滋腎丸20包裝 showing HKC-00115. Official Wai Yuen Tong e-shop.",
+    "notes": "Sample 十全大補丸 URL from search returned 404 this round; another PCM product page opened successfully."
+  },
+  {
+    "brand": "林淦生",
+    "count": 65,
+    "holders": [
+      ["歐美製藥廠有限公司", 65]
+    ],
+    "status": "可用",
+    "url": "https://lamkamsang.com/product/ovarin/",
+    "evidence": "Opened 林淦生巢必康 product page showing HKC-00846. Site states products are manufactured by 歐美製藥廠.",
+    "notes": "Brand site is Lam Kam Sang Medical Research Institute; holder is the manufacturing subsidiary."
+  },
+  {
+    "brand": "華順",
+    "count": 64,
+    "holders": [
+      ["華順藥業有限公司", 64]
+    ],
+    "status": "可用",
+    "url": "http://www.wahshunhk.com/Product.aspx",
+    "evidence": "Opened Wah Shun Medicine official catalog and product detail page for 絞股藍茶.",
+    "notes": "Catalog lists company products; sample 板藍根片 was not seen on the opened catalog pages."
+  },
+  {
+    "brand": "馬百良",
+    "count": 55,
+    "holders": [
+      ["馬百良葯廠有限公司", 55]
+    ],
+    "status": "可用",
+    "url": "https://www.mapakleung.com/index.php?product_id=140&route=product%2Fproduct",
+    "evidence": "Opened mapakleung.com product page for 馬百良安宮牛黃丸（六丸裝）.",
+    "notes": "Official manufacturer/brand shop."
+  },
+  {
+    "brand": "余仁生",
+    "count": 49,
+    "holders": [
+      ["余仁生(香港)有限公司", 48],
+      ["余仁生藥業有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://shop.euyansang.com.hk/SalePage/Index/2781",
+    "evidence": "Opened Eu Yan Sang HK shop product page 金牌白鳳丸(小丸裝/6樽) showing HKC-01355, matching sample.",
+    "notes": "Official Hong Kong shop of 余仁生(香港)有限公司."
+  },
+  {
+    "brand": "陳李濟 杏和堂",
+    "count": 48,
+    "holders": [
+      ["香港陳李濟藥廠有限公司", 48]
+    ],
+    "status": "可用",
+    "url": "https://www.chanlichai.com.hk/index.php?product_id=23&route=product%2Fproduct",
+    "evidence": "Opened Chan Li Chai official product page; model field shows HKC-08811. Homepage lists PCM products.",
+    "notes": "Hong Kong factory site; trademark 杏和堂 is documented on the About page."
+  },
+  {
+    "brand": "百草堂",
+    "count": 43,
+    "holders": [
+      ["百草堂(香港)中草藥製造商有限公司", 41],
+      ["新台貿易有限公司", 1],
+      ["順升實業有限公司", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://winsorhealth.com/",
+    "evidence": "Found winsorhealth.com for 百草堂有限公司 with 雲芝精華/百草靈芝精華 pages (HKC-04295/HKC-04291). Registration holder of sample HKC-09890 is 百草堂(香港)中草藥製造商有限公司.",
+    "notes": "Company name, address, and HKC numbers do not clearly match the main registration holder."
+  },
+  {
+    "brand": "同仁堂 泉昌",
+    "count": 38,
+    "holders": [
+      ["泉昌有限公司", 38]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.chuanchiong.com.hk/",
+    "evidence": "Search found 泉昌 site and 成藥系列 catalog listing 北京同仁堂 products including 知柏地黃丸 and 同仁六神丸. Direct fetch timed out; browser connection closed.",
+    "notes": "Official distributor/holder site identified, but product pages could not be opened in this audit."
+  },
+  {
+    "brand": "濟眾堂",
+    "count": 38,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 36],
+      ["鴻運貿易(國際)有限公司", 2]
+    ],
+    "status": "可用",
+    "url": "https://hungwin.hk/%E6%BF%9F%E7%9C%BE%E5%A0%82%E7%89%B9%E6%95%88%E8%BF%BD%E9%A2%A8%E9%80%8F%E9%AA%A8%E4%B8%B8-1x60%E7%B2%92%E8%A3%9D",
+    "evidence": "Opened hungwin.hk 濟眾堂 catalog and product page 濟眾堂特效追風透骨丸, matching sample HKC-12429.",
+    "notes": "Official site of 鴻運貿易（國際）集團 / 香港濟眾堂中藥廠."
+  },
+  {
+    "brand": "御藥方",
+    "count": 38,
+    "holders": [
+      ["培力(香港)健康產品有限公司", 20],
+      ["香港生物科技研究院有限公司", 18]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.purapharm.com/zh-hant/",
+    "evidence": "PuraPharm/培力 official site and eshop were opened, but pages list 農本方 products. No 御藥方 product or catalog page found.",
+    "notes": "Holder relationship to 培力 is plausible, but brand pages for 御藥方 were not found."
+  },
+  {
+    "brand": "金鷗牌",
+    "count": 36,
+    "holders": [
+      ["永康醫藥公司 (冠豐資源有限公司經營)", 35],
+      ["香港忠信製藥廠", 1]
+    ],
+    "status": "可用",
+    "url": "https://winghongmedicine.com/product/%e9%b1%b7%e9%ad%9a%e5%95%86%e6%a8%99%e9%a0%86%e6%b0%a3%e4%b8%b8100%e7%89%87/",
+    "evidence": "Opened 永康醫藥 product page 鱷魚商標順氣丸(100片), matching sample HKC-00130. Contact page names 永康醫藥公司 (冠豐資源有限公司經營).",
+    "notes": "One registration is under 香港忠信製藥廠."
+  },
+  {
+    "brand": "盈養草",
+    "count": 36,
+    "holders": [
+      ["維特健靈大藥廠", 36]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.vitagreen.com/collections/best-seller/products/water-reduction",
+    "evidence": "Opened Vita Green official product page for 袪濕輕. Registration records list 袪濕輕 under trademark 盈養草, but the opened page does not show the 盈養草 brand name.",
+    "notes": "Manufacturer site exists; product-to-brand matching needs human review."
+  },
+  {
+    "brand": "百痛敵",
+    "count": 35,
+    "holders": [
+      ["皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)", 34],
+      ["星加坡南洋製藥廠有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://king-crown.com/product/hkc-10496/",
+    "evidence": "Opened king-crown.com product page 百痛敵 百痛敵油. Brand category page lists 百痛敵 oils and capsules.",
+    "notes": "Official site of 皇冠(國際)醫藥保健公司."
+  },
+  {
+    "brand": "岷山",
+    "count": 33,
+    "holders": [
+      ["佛慈葯廠有限公司", 32],
+      ["良偉有限公司", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "http://fczy.com/col_zcy/202010/A8DC6CD0F5C39A5EBC47B14BDB2EE36B.htm",
+    "evidence": "Opened Lanzhou Foci manufacturer product page for 六味地黃丸 (mainland approval). Kingworld HK distributor pages for 佛慈/岷山 returned 403 and Cloudflare check.",
+    "notes": "HK holder is 佛慈葯廠有限公司; opened pages are mainland manufacturer or blocked distributor pages, not a clear HK brand catalog."
+  },
+  {
+    "brand": "衍生",
+    "count": 32,
+    "holders": [
+      ["太和堂製藥(香港)有限公司", 32]
+    ],
+    "status": "可用",
+    "url": "https://www.hinsang.com.hk/products/hin-sang-deluxe-appetizing-tea-granules",
+    "evidence": "Opened hinsang.com.hk product page 衍生至尊精裝七星茶顆粒沖劑 showing HKC-16596, matching sample.",
+    "notes": "Holder is 太和堂製藥(香港)有限公司, a Hin Sang group company; retail brand site is 衍生."
+  },
+  {
+    "brand": "榮昌堂",
+    "count": 31,
+    "holders": [
+      ["順升實業有限公司", 18],
+      ["百健堂製藥(香港)有限公司", 9],
+      ["榮昌行(香港)有限公司", 3],
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Main holder 順升實業 sites found (yeeontong.hk / yeeontong.com.hk / megagood.hk) present 怡安堂, not 榮昌堂 product pages. megagood.hk fetch timed out.",
+    "notes": "Multiple holders; no opened official page listing 榮昌堂 products such as 鎮痛膏."
+  },
+  {
+    "brand": "濟生堂",
+    "count": 31,
+    "holders": [
+      ["濟生堂製藥廠有限公司", 31]
+    ],
+    "status": "可用",
+    "url": "https://www.chaisentomg.com/zh-hant/products/chaisentomg-medicated-chanle-chiu-fung-oil-38ml",
+    "evidence": "Opened 濟生堂正千里追風油 product page showing HKC-10846. Official factory shop chaisentomg.com.",
+    "notes": "Sample 正獅子油/正白樹油 not confirmed on opened pages; catalog/product pages exist."
+  },
+  {
+    "brand": "京都念慈菴",
+    "count": 30,
+    "holders": [
+      ["京都念慈菴總廠有限公司", 30]
+    ],
+    "status": "可用",
+    "url": "https://www.ninjiom.com/products/pei-pa-koa-series",
+    "evidence": "Opened ninjiom.com 枇杷膏系列 page for 京都念慈菴蜜煉川貝枇杷膏, matching sample HKC-04073 product name.",
+    "notes": "Official Hong Kong brand site of 京都念慈菴總廠有限公司."
+  },
+  {
+    "brand": "太和堂",
+    "count": 28,
+    "holders": [
+      ["太和堂製藥(香港)有限公司", 27],
+      ["北京製藥廠 (聯益葯業有限公司經營)", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hinsang.com.hk/",
+    "evidence": "Hin Sang group materials identify 太和堂製藥 as a subsidiary, and hinsang.com.hk product pages were opened, but the shop lists 衍生/神之傳 brands rather than 太和堂 PCM pages.",
+    "notes": "Holder-brand relationship is documented at group level; 太和堂 product pages were not found."
+  },
+  {
+    "brand": "百寶園",
+    "count": 27,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 27]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/about-us",
+    "evidence": "hungwin.hk about page says 鴻偉藥業 wholesales 百寶園系列, but brand list and opened product pages are 濟眾堂/鴻運, not 百寶園. Sample 救胃必靈 not found on site.",
+    "notes": "Holder site exists; 百寶園 product matching is uncertain."
+  },
+  {
+    "brand": "仁濟堂",
+    "count": 26,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 25],
+      ["聯益葯業有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://lypmedicine.com/product/hkp-01946%ef%bc%bb%e4%bb%81%e6%bf%9f%e5%a0%82%ef%bc%bd%e7%b2%be%e8%a3%bd%e5%bc%b7%e5%8a%9b%e5%a4%a9%e5%96%9c%e4%b8%b8/",
+    "evidence": "Opened 聯益藥業 product page HKP-01946［仁濟堂］精製強力天喜丸, matching sample name. Brand category page also opened.",
+    "notes": "Site lists HKP numbers; holder is 聯益藥業 / 香港北京製藥廠."
+  },
+  {
+    "brand": "寶生堂",
+    "count": 26,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 25],
+      ["鴻運貿易(國際)有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://www.hungwin.hk/%E5%AF%B6%E7%94%9F%E5%A0%82%E5%89%8D%E5%88%97%E9%9D%88-280-%E7%B2%92%E8%A3%9D",
+    "evidence": "Opened hungwin.hk product page 寶生堂 前列靈 showing holder 香港濟眾堂中藥廠(鴻運貿易(國際)有限公司經營) and HKC-11578.",
+    "notes": "Brand is sold on the holder group site."
+  },
+  {
+    "brand": "千草堂",
+    "count": 25,
+    "holders": [
+      ["香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)", 25]
+    ],
+    "status": "可用",
+    "url": "https://www.hkcct.com.hk/products/cct-zhengchangwan",
+    "evidence": "Opened hkcct.com.hk product page 千草堂氣香健胃整腸丸, matching sample HKC-00498.",
+    "notes": "Official site of 香港千草堂醫藥有限公司."
+  },
+  {
+    "brand": "德泰堂",
+    "count": 25,
+    "holders": [
+      ["德泰堂中藥廠有限公司", 25]
+    ],
+    "status": "可用",
+    "url": "https://www.takthaitong.com.hk/product_01.html",
+    "evidence": "Opened takthaitong.com.hk product page for 體元素 / Body Essence, matching sample HKC-08689 (page shows HKP 08689).",
+    "notes": "Official manufacturer site; also has takthaitongeshop.com."
+  },
+  {
+    "brand": "永勝堂",
+    "count": 24,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 23],
+      ["香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/",
+    "evidence": "Holder site lypmedicine.com opened; brand menu lists 仁濟堂、永春堂 and others, but no 永勝堂 category or product page was found.",
+    "notes": "Registration holder matches 聯益, but 永勝堂 products are not listed on the opened site."
+  },
+  {
+    "brand": "永春堂",
+    "count": 24,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 23],
+      ["聯益葯業有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://lypmedicine.com/product/hkp-14525%ef%bc%bb%e6%b0%b8%e6%98%a5%e5%a0%82%ef%bc%bd%e5%a4%a9%e9%ba%bb%e4%b8%b8/",
+    "evidence": "Opened 聯益藥業 永春堂 category and product page HKP-14525［永春堂］天麻丸. Category also lists 精製强力天喜丸, matching sample name.",
+    "notes": "Official holder site."
+  },
+  {
+    "brand": "鴻運",
+    "count": 24,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 23],
+      ["鴻運貿易(國際)有限公司", 1]
+    ],
+    "status": "可用",
+    "url": "https://www.hungwin.hk/%E9%B4%BB%E9%81%8B%E7%89%8C%E7%99%BE%E8%8D%89%E6%B2%B9-1x40ml",
+    "evidence": "Opened hungwin.hk 鴻運 brand catalog and product page 鴻運牌百草油 showing HKC-15984.",
+    "notes": "Official group site with 鴻運 product pages."
+  },
+  {
+    "brand": "天江",
+    "count": 24,
+    "holders": [
+      ["中國中藥有限公司", 24]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.tianjiangpharma.com/p-Herbal-Extract-Granules/6.html",
+    "evidence": "Opened Tianjiang manufacturer granules catalog. HK holder is 中國中藥有限公司; catalog does not show HK HKC numbers or samples 達原飲、涼血地黃湯、增液湯. tianjiang.com timed out / certificate error.",
+    "notes": "Manufacturer site found, but HK registered product matching is uncertain."
+  },
+  {
+    "brand": "宜利",
+    "count": 22,
+    "holders": [
+      ["宜利天然保健品有限公司", 18],
+      ["宜利製藥廠香港有限公司", 4]
+    ],
+    "status": "不可用",
+    "url": "http://www.m-a.com.hk/",
+    "evidence": "Search associated 宜利 with m-a.com.hk, but fetches returned 500/502/timeout and browser DNS lookup failed. Product pages could not be opened.",
+    "notes": "Site blocked or offline during this check."
+  },
+  {
+    "brand": "香港永明製藥",
+    "count": 21,
+    "holders": [
+      ["永明公司 (永盛國際企業有限公司經營)", 21]
+    ],
+    "status": "可用",
+    "url": "https://www.wmm.com.hk/products/info.html?id=214",
+    "evidence": "Opened wmm.com.hk product catalog and 永明牛黃琥珀猴棗散 detail page. About/contact pages identify 永明公司（永盛國際企業公司經營）.",
+    "notes": "Sample 速去痰 and 虔修六神丸 were not confirmed on opened pages; official product pages exist."
+  },
+  {
+    "brand": "延生",
+    "count": 21,
+    "holders": [
+      ["太和堂製藥(香港)有限公司", 21]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hinsang.com.hk/",
+    "evidence": "Holder is 太和堂製藥, related to Hin Sang group. Opened hinsang.com.hk pages list 衍生 products, not 延生 trademark products such as 至尊開奶茶顆粒沖劑 HKC-16783.",
+    "notes": "No dedicated 延生 brand site or product page found."
+  },
+  {
+    "brand": "珊瑚牌",
+    "count": 20,
+    "holders": [
+      ["海山堂藥業有限公司", 20]
+    ],
+    "status": "可用",
+    "url": "http://www.hysan-pharm.com/product.php?CategoryID=9&Language=chi&ProductID=50",
+    "evidence": "Opened 海山堂 catalog listing [珊瑚牌] products and product page [珊瑚牌] 西瓜霜噴劑.",
+    "notes": "Official manufacturer site of 海山堂藥業有限公司. Sample 七0一跌打鎮痛膏 not seen on opened pages."
+  },
+  {
+    "brand": "仙然康寶",
+    "count": 20,
+    "holders": [
+      ["仙然康寶發展有限公司", 20]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.naturalhk.com/product/%e5%bc%b7%e5%8a%9b%e7%82%8e%e5%bf%85%e6%b7%b8%e8%86%a0%e5%9b%8a/",
+    "evidence": "Opened naturalhk.com official site and product page 強力炎必淸膠囊. Sample names 治必寧、濕痛寧、強力上炎必清 were not found; nearby names differ.",
+    "notes": "Official site exists, but sample product matching is uncertain. Homepage also contains unrelated template text."
+  }
+]

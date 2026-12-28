@@ -1,0 +1,21 @@
+[
+  {"holder": "亞美利加飲品有限公司", "count": 5, "status": "不可用", "url": "", "evidence": "搜尋只見公司註冊資料與第三方資料庫，未找到官方產品網站。樣本為德國金鷹辣椒鎮痛膏布等。", "notes": "無官方產品網站。"},
+  {"holder": "青鳥製藥廠 (鼎發貿易有限公司經營)", "count": 5, "status": "不可用", "url": "", "evidence": "搜尋只見第三方資料庫與資助名單，未找到青鳥製藥廠官方產品網站。", "notes": "無官方產品網站。"},
+  {"holder": "新興制葯廠", "count": 5, "status": "需要人工審查", "url": "https://sunhingpcl.wixsite.com/index", "evidence": "候選站 sunhingpcl.wixsite.com 寫新興藥業有限公司，本次首頁沒有產品目錄。資料庫持有人為新興制葯廠。", "notes": "公司名稱不完全一致，產品頁未核到。"},
+  {"holder": "新台貿易有限公司", "count": 4, "status": "需要人工審查", "url": "https://www.3mast.com.tw/", "evidence": "新台貿易本身未找到官網。臺灣三帆製藥站可打開。樣本包括三帆活絡消痛膏藥膠布。", "notes": "台灣製造商站與香港持有人關係需人工確認。"},
+  {"holder": "盟邦藥業有限公司", "count": 3, "status": "不可用", "url": "", "evidence": "香港持有人未找到官網。西藏諾迪康藥業站是內地另一間公司，不能直接當作盟邦官網。", "notes": "無香港官方產品網站。"},
+  {"holder": "國華參茸葯行", "count": 3, "status": "不可用", "url": "", "evidence": "搜尋只見中醫師名錄，未找到官方產品網站。台灣同元堂蔘藥行不是同一主體。", "notes": "無官方產品網站。"},
+  {"holder": "中生科大生物科技(香港)有限公司", "count": 3, "status": "不可用", "url": "", "evidence": "搜尋只見公司註冊資料與第三方資料庫，未找到甯余堂官方產品網站。", "notes": "無官方產品網站。"},
+  {"holder": "黃氏國際藥業有限公司", "count": 3, "status": "需要人工審查", "url": "https://herbalgy.com/", "evidence": "健絡通網店可打開，並列健絡通、藏紅寧產品。網店經營者寫健絡通藥業有限公司，資料庫持有人為黃氏國際藥業有限公司。", "notes": "持有人與網店經營者名稱不同。"},
+  {"holder": "香港裕和藥業有限公司", "count": 3, "status": "不可用", "url": "", "evidence": "搜尋只見公司註冊資料與第三方資料庫，未找到官方產品網站。", "notes": "無官方產品網站。"},
+  {"holder": "燮和堂五寶散藥廠有限公司", "count": 2, "status": "不可用", "url": "", "evidence": "搜尋只見公司註冊資料、維基與零售頁，未找到官方產品網站。", "notes": "無官方產品網站。"},
+  {"holder": "靳永福藥廠有限公司", "count": 2, "status": "不可用", "url": "http://www.coconuttreebrand.com/", "evidence": "公開資料寫椰樹牌官網為 coconuttreebrand.com。本次打開 403。", "notes": "候選官網本次無法打開。"},
+  {"holder": "香港吳錫奎日本整脊醫藥學會有限公司", "count": 2, "status": "可用", "url": "https://www.ngshekkwai.com/neck-comfort", "evidence": "已打開頸適安產品頁，寫 HKP-02369，並列成分。頁尾寫香港吳錫奎日本整脊醫藥學會有限公司。資料庫編號為 HKC-02369。", "notes": "頁面仍印過渡編號 HKP。"},
+  {"holder": "香港南山藥廠有限公司", "count": 2, "status": "可用", "url": "http://www.nansanhk.com.hk/", "evidence": "已打開南山藥廠官網，列出舒筋露、消彤酊等產品，並寫香港南山藥廠有限公司。", "notes": "首頁有產品名單，本次未再深入詳情頁。"},
+  {"holder": "嘉應國際集團有限公司", "count": 1, "status": "需要人工審查", "url": "https://www.gdjyzy.com.cn/aboutus.html", "evidence": "香港持有人無獨立官網。廣東嘉應製藥官網可打開，並列雙料喉風散。", "notes": "內地製造商站，香港持有人關係需人工確認。"},
+  {"holder": "蓬瀛仙館", "count": 1, "status": "可用", "url": "https://www.fysk.org/chinesemedical-medicine/", "evidence": "已打開蓬瀛仙館跌打酒頁，寫蓬瀛跌打酒已註冊，並有廠房與包裝說明。", "notes": "本次頁面未印 HKC。產品主要用於派送。"},
+  {"holder": "香港貿易有限公司", "count": 1, "status": "可用", "url": "https://www.yomeishu.hk/contact.php", "evidence": "已打開養命酒香港官網聯絡頁，進口銷售商寫香港貿易有限公司，中成藥註冊編號 HKC-02775。", "notes": "持有人即香港進口銷售商。"},
+  {"holder": "浙江天皇藥業(香港)有限公司", "count": 1, "status": "可用", "url": "https://www.lizuan.com.hk/index.php?product_id=48&route=product%2Fproduct", "evidence": "立鑽香港官網產品頁搜尋正文寫鐵皮楓斗顆粒，香港中成藥註冊編號 HKC-16115，並寫浙江天皇藥業(香港)有限公司。本次直接打開逾時。", "notes": "以搜尋取得的官網正文核對。"},
+  {"holder": "寶芝堂藥業公司", "count": 1, "status": "可用", "url": "https://www.bzt.com.hk/product-page/%E6%B4%BB%E7%B5%A1%E8%B7%8C%E6%89%93%E9%85%92-1%E6%94%AF%E8%A3%9D-1", "evidence": "已打開寶芝堂活絡跌打酒產品頁，有規格、成分與用法。頁面寫寶芝堂藥業公司。", "notes": "本次產品頁未印 HKC。"},
+  {"holder": "澳美製藥（中藥）有限公司", "count": 9, "status": "需要人工審查", "url": "https://www.brightfuture.com.hk/html/product.php?lang=tc", "evidence": "已用瀏覽器打開澳美產品頁。頁面只寫藥品、健康產品、中成藥及品牌力量，沒有胃舒寧顆粒、夏桑菊顆粒、正紅花油等註冊中成藥目錄或詳情頁。聯絡頁列出澳美製藥（中藥）有限公司電話。內地站 hkbrightfuture.cn 以公司介紹與西藥／保健品新聞為主。", "notes": "集團網站可打開，但沒有可對上資料庫樣本的中成藥產品目錄。"}
+]

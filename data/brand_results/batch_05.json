@@ -1,0 +1,362 @@
+[
+  {
+    "brand": "安世堂",
+    "count": 7,
+    "holders": [["美利加藥廠有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "已打開美利加藥廠官網 https://www.merika.com.hk/（公司介紹，無產品目錄）及官方網店 http://shop.merika.com.hk/。網店列出黃飛鴻、笑佛牌、骨樂靈等，搜尋「安世堂」未見昌隆驅風油、雙獅滴珠正紅花油或黑鬼油。",
+    "notes": "持有人官網與網店可打開，但本批安世堂樣本產品未在網店列出。"
+  },
+  {
+    "brand": "惠華",
+    "count": 7,
+    "holders": [["惠華藥業", 7]],
+    "status": "需要人工審查",
+    "url": "https://feifah.com/zh/collections/electric-balm-series",
+    "evidence": "已打開惠華／Fei Fah 官網 https://feifah.com/、萬應止痛膏系列 https://feifah.com/zh/collections/electric-balm-series 及全部產品目錄 https://feifah.com/zh/collections/all。目錄見惠華萬應止痛膏 30克／70克、千里追風油 50毫升、活絡油 50毫升。頁面以新加坡幣標價，版權為惠華醫藥製造私人有限公司。本次打開的頁面正文未見 HKC 編號。",
+    "notes": "品牌官網可打開且有產品目錄，但屬新加坡營運；香港註冊樣本萬應止痛膏 HKC-00528 為 19克，與官網包裝不一致，未能直接對上香港紀錄。"
+  },
+  {
+    "brand": "天壇",
+    "count": 7,
+    "holders": [["東方國際保健品有限公司", 4], ["北京製藥廠 (聯益葯業有限公司經營)", 3]],
+    "status": "需要人工審查",
+    "url": "https://www.oihpcl.com/",
+    "evidence": "已打開東方國際保健品官網 https://www.oihpcl.com/ 及關於我們 https://www.oihpcl.com/about。關於我們列出健康博士、健力仕、善和堂等，未見天壇，亦無產品目錄。另打開聯益商店 https://lypmedicine.com/shop/，目錄為永濟堂、仁濟堂、京檀牌等，未見天壇金裝強力濃縮牛黃解毒片或燕窩珍珠白鳳丸。",
+    "notes": "兩個持有人。持有人網站可打開，但未見天壇產品頁，無法對上樣本。"
+  },
+  {
+    "brand": "金杏商標",
+    "count": 7,
+    "holders": [["香港保和堂製藥有限公司", 7]],
+    "status": "不可用",
+    "url": "http://www.bht123.com/",
+    "evidence": "名錄指向香港保和堂製藥有限公司網站 http://www.bht123.com/。本次 WebFetch 回 HTTP 502。另打開寶和堂產品目錄 https://www.hkpowotong.com/產品目錄，見寶和堂健腎王 HKC-00230，與本批金杏商標健腎王 HKC-00496 不是同一商標／持有人。",
+    "notes": "候選官網無法打開。勿把寶和堂 hkpowotong.com 當作金杏商標來源。"
+  },
+  {
+    "brand": "金牛",
+    "count": 7,
+    "holders": [["美利加藥廠有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "已打開美利加官網與網店 http://shop.merika.com.hk/，並搜尋「金牛」。搜尋結果未見金牛商標純正白樹油、星加坡嘜金牛商標金裝破痛油或黑鬼油；網店主要列出笑佛牌、黃飛鴻等其他商標。",
+    "notes": "與安世堂同一持有人。官方網店可打開，但金牛樣本產品未列出。"
+  },
+  {
+    "brand": "名寶堂",
+    "count": 7,
+    "holders": [["健力(股份)貿易有限公司", 4], ["美利加藥廠有限公司", 2], ["百健堂製藥(香港)有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "搜尋名寶堂、健力(股份)貿易、百健堂，只見貿發網、註冊資料與零售頁，未找到健力或百健堂官方產品網站。已打開美利加網店，目錄未見名寶堂金裝破痛油或名寶堂活絡油。",
+    "notes": "三個持有人。僅美利加有可打開網店，但名寶堂樣本未列出，品牌與持有人邊界需人工核對。"
+  },
+  {
+    "brand": "京",
+    "count": 7,
+    "holders": [["健力(股份)貿易有限公司", 7]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋京／京牌與健力(股份)貿易有限公司，只見貿發網供應商頁、註冊資料庫與新聞。健力貿發網頁無獨立官網連結。未找到可打開的京牌官方產品網站。",
+    "notes": "商標名稱過於簡短，未找到持有人或品牌官方產品網站。"
+  },
+  {
+    "brand": "星嘉坡標",
+    "count": 7,
+    "holders": [["歐化藥業(香港)有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.eaglemedicatedoil.com.hk/",
+    "evidence": "已打開歐化藥業品牌站 https://www.eaglemedicatedoil.com.hk/ 及公司簡介頁，內容為飛鷹活絡油，頁腳寫歐化藥業(香港)有限公司。未見星嘉坡標正紅花油、正莪朮油或活絡油產品頁。europharm.com.hk 本次 WebFetch 逾時。",
+    "notes": "持有人公開網站是飛鷹品牌站，不是星嘉坡標目錄。樣本正紅花油 HKC-02078、活絡油 HKC-01536 未能在已打開頁面對上。"
+  },
+  {
+    "brand": "毒蛇皇",
+    "count": 7,
+    "holders": [["永明公司 (永盛國際企業有限公司經營)", 6], ["奧斯佳(國際)藥業有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://oscar-medical.com/products/%E6%AF%92%E8%9B%87%E7%9A%87-%E5%9E%83%E5%9C%BE%E8%8D%89%E6%B2%B9",
+    "evidence": "已打開奧斯佳官網 https://oscar-medical.com/，首頁列出毒蛇皇垃圾草油、毒蛇皇千里追風油。產品頁「毒蛇皇 垃圾草油」寫香港製造、50ml，本次打開的正文未見 HKC-12880（搜尋摘要曾寫該編號，不以摘要核實）。永明 https://www.wmm.com.hk/ 及嬰幼兒／傷風目錄產品均標永明，未見毒蛇皇金庄破痛油或驅風油。",
+    "notes": "7條中6條持有人為永明，僅1條為奧斯佳。奧斯佳有毒蛇皇產品頁，但與主要持有人永明目錄對不上，品牌與持有人關係需人工審查。"
+  },
+  {
+    "brand": "健和堂",
+    "count": 7,
+    "holders": [["順升實業有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "已打開順升／怡安堂公司頁 https://www.yeeontong.hk/ 及官方網店 https://www.yeeontong.com.hk/。網店列出怡安堂、怡樂堂、蜈蚣王等，未見健和堂跌打追風透骨膏、養顏姑嫂調經丸或養顏天喜丸。網店關於我們頁寫順升實業有限公司。",
+    "notes": "持有人網店可打開，但公開目錄是怡安堂等品牌，健和堂樣本未能對上。"
+  },
+  {
+    "brand": "陞隆",
+    "count": 7,
+    "holders": [["永明公司 (永盛國際企業有限公司經營)", 7]],
+    "status": "需要人工審查",
+    "url": "https://wmm.com.hk/products?id=109",
+    "evidence": "已打開永明官網 https://www.wmm.com.hk/、嬰幼兒目錄 https://wmm.com.hk/products?id=109 及產品頁永明牛黃珍珠保嬰丹。已打開頁面產品名稱均為永明，未見陞隆或悅和堂野山靈芝蔘茸燕窩白鳳丸、悅和堂肚痛袪濕丸、悅和堂燕窩珍珠琥珀猴棗散。",
+    "notes": "持有人官網有產品目錄，但本批樣本是陞隆商標下的悅和堂品名，官網未標該商標。"
+  },
+  {
+    "brand": "樂壽堂",
+    "count": 7,
+    "holders": [["百草堂(香港)中草藥製造商有限公司", 7]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋樂壽堂與百草堂(香港)中草藥製造商有限公司，只見註冊資料庫。winsorhealth.com 屬另一間百草堂有限公司，產品為雲芝精華、丹心等，並非樂壽堂。未找到持有人官方產品網站。",
+    "notes": "主要持有人未找到官方產品網站。"
+  },
+  {
+    "brand": "智叻寶貝",
+    "count": 7,
+    "holders": [["永明公司 (永盛國際企業有限公司經營)", 7]],
+    "status": "需要人工審查",
+    "url": "https://wmm.com.hk/products?id=109",
+    "evidence": "已打開永明嬰幼兒目錄，列出永明牛黃天麻兒科七厘散、永明牛黃琥珀猴棗散、永明疳積花塔糖錠。品名與樣本接近，但頁面商標是永明，不是智叻寶貝。本次正文未見智叻寶貝字樣。",
+    "notes": "可能是同一持有人、不同商標的產品，需人工對照註冊紀錄，不能直接當智叻寶貝已核實。"
+  },
+  {
+    "brand": "貝兒",
+    "count": 7,
+    "holders": [["永明公司 (永盛國際企業有限公司經營)", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.wmm.com.hk/products/info.html?id=216",
+    "evidence": "已打開永明產品頁「永明牛黃珍珠保嬰丹」，目錄亦有永明七星茶顆粒沖劑、永明疳積花塔糖錠。樣本貝兒牛黃珍珠保嬰丹 HKC-11647、花塔糖錠、七星茶顆粒沖劑品名接近，但已打開頁面未標貝兒商標。",
+    "notes": "持有人官網可用於永明品牌；貝兒對應需人工審查。"
+  },
+  {
+    "brand": "保心安",
+    "count": 7,
+    "holders": [["保心安藥廠有限公司", 7]],
+    "status": "不可用",
+    "url": "https://www.posumon.com.hk/",
+    "evidence": "已重新打開 https://www.posumon.com.hk/，首頁標題與正文為「網站更新中，敬請期待」／Website Upgrading。https://www.posumon.com.hk/zh-hant 與產品路徑 /zh-hant/product/main/1/ 本次均回 404。搜尋摘要仍見舊產品頁保心安油、追風活絡油，但本次未能打開，不以摘要當作已核實。",
+    "notes": "官網仍在更新中，產品頁打不開。本輪維持不可用。"
+  },
+  {
+    "brand": "全鹿牌",
+    "count": 7,
+    "holders": [["北京製藥廠 (聯益葯業有限公司經營)", 6], ["聯益葯業有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "已打開聯益關於我們頁，確認香港北京製藥廠由聯益經營。商店頁 https://lypmedicine.com/shop/ 列出永濟堂、壽康堂、仁濟堂、金城牌、京檀牌等，未見全鹿牌珍珠白鳳丸、舒筋活絡膏或金裝雙料散。",
+    "notes": "持有人官網有目錄，但全鹿牌產品未列出。"
+  },
+  {
+    "brand": "善和堂",
+    "count": 7,
+    "holders": [["北京製藥廠 (聯益葯業有限公司經營)", 5], ["東方國際保健品有限公司", 2]],
+    "status": "需要人工審查",
+    "url": "https://www.oihpcl.com/about",
+    "evidence": "已打開 https://www.oihpcl.com/about，頁面把善和堂列為品牌線，但沒有善和堂產品或目錄頁。聯益商店目錄未見善和堂燕窩珍珠人參金裝白鳳丸、傳統七厘散或蜜煉三蛇膽燕窩羅漢果川貝枇杷膏。",
+    "notes": "兩個持有人。東方國際僅有品牌名稱介紹，沒有可對上樣本的產品頁。"
+  },
+  {
+    "brand": "梁培基",
+    "count": 7,
+    "holders": [["梁培基藥廠(澳門)有限公司", 6], ["健臨製藥廠有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "http://www.kinlam.com/showroom/model/T013701/templateProductTypeList.do?editCurrentLanguage=1135496870984&module=SpecialProduct&webId=1135496870952",
+    "evidence": "搜尋梁培基藥廠(澳門)有限公司，只見公司註冊與零售頁，未找到該持有人官網。已打開健臨 http://www.kinlam.com/ 特別推介目錄，見梁培基愛活祛濕丸300s；另一產品列表見梁培基海狗丸 120's。本批樣本金牌大聖保嬰丹、疳積散、八寶驚風散未在已打開目錄出現。",
+    "notes": "主要持有人澳門梁培基無官網。次要持有人健臨有梁培基產品頁，但與本批樣本不一致，且兩個持有人關係需人工審查。"
+  },
+  {
+    "brand": "悅和堂金裝萬應",
+    "count": 7,
+    "holders": [["順升實業有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "已打開怡安堂官方網店首頁、怡樂堂目錄及怡安堂產品目錄。列出的是怡安堂大力猴活絡油、正黑鬼油、莪朮油等，未見悅和堂金裝萬應活絡油、正黑鬼油或複方莪朮油。",
+    "notes": "同一持有人網店可打開，但本商標未出現在已打開頁面。"
+  },
+  {
+    "brand": "天寶堂",
+    "count": 7,
+    "holders": [["北京製藥廠 (聯益葯業有限公司經營)", 7]],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "已打開聯益商店與關於我們。目錄品牌為仁濟堂、永濟堂、京檀牌、壽康堂、永春堂、永生堂、金城牌、龍德牌，未見天寶堂珍珠燕窩保嬰丹、七厘散或八寶驚風散。",
+    "notes": "持有人官網存在，但只列出其他商標。"
+  },
+  {
+    "brand": "星加坡鴻威藥業公司 銀龍標",
+    "count": 7,
+    "holders": [["星加坡鴻威藥業公司", 7]],
+    "status": "不可用",
+    "url": "https://spheadway.com/",
+    "evidence": "搜尋指向金波士／鴻威候選站 https://spheadway.com/。本次 WebFetch https://spheadway.com/、https://www.spheadway.com/ 均 404；curl http://spheadway.com/ 亦 404。未能打開銀龍標特級骨刺靈油、特級獅子油等產品頁。",
+    "notes": "候選官網本輪無法打開。零售頁不作官方來源。"
+  },
+  {
+    "brand": "正官庄",
+    "count": 7,
+    "holders": [["正官庄六年根商業(上海)有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.jungkwanjanghk.com/categories/krg-powder",
+    "evidence": "已打開正官庄香港官方網店 https://www.jungkwanjanghk.com/、高麗蔘製品目錄 https://www.jungkwanjanghk.com/categories/product、高麗蔘粉目錄，以及產品頁高麗蔘粉（樽裝）、高麗蔘精（30g）。網店頁腳為韓國高麗參(中國)有限公司。目錄未見樣本「高麗蔘錠」「高麗蔘精丸」作為獨立品名。本次打開頁面正文未見 HKC-04893／HKC-04896／HKC-04895。",
+    "notes": "香港官方網店可打開且有高麗蔘粉等產品頁，但註冊持有人是上海公司，網店經營者是另一間高麗參公司；樣本錠劑／精丸未能按品名對上。"
+  },
+  {
+    "brand": "太極牌",
+    "count": 7,
+    "holders": [["香港回春堂中藥廠 (美國草藥研究有限公司經營)", 4], ["華潤堂有限公司", 2], ["滿貫環球有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://www.hkhuichuntang.com/",
+    "evidence": "已打開回春堂網店 https://www.hkhuichuntang.com/，列出回春堂牛黃解毒片、羚羊牌猴棗川貝末等，未見太極牌七厘散、猴棗散或保嬰丹。另打開 hctpharma.com，產品為止嗽膠囊、鼻敏佳，與香港回春堂中藥廠太極牌不是同一產品線。",
+    "notes": "三個持有人。回春堂網店可打開但未列太極牌樣本。勿把其他回春堂或內地太極集團網站直接當作本商標來源。"
+  },
+  {
+    "brand": "金杯牌",
+    "count": 7,
+    "holders": [["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 7]],
+    "status": "可用",
+    "url": "https://www.hungwin.hk/%E9%87%91%E6%9D%AF%E7%89%8C%E7%B4%94%E6%AD%A3%E7%B4%94%E6%AD%A3%E7%8F%8D%E7%8F%A0%E6%9C%AB-6%E5%B0%8F%E7%93%B61%E7%9B%92",
+    "evidence": "已打開鴻運貿易官網 https://www.hungwin.hk/。產品頁「金杯牌純正純正珍珠末」正文寫中成藥註冊編號 HKC-08476；產品頁「金杯牌 - 珍珠虎珀川貝燕窩猴棗散」正文寫 HKC-08478。兩條均與本批樣本一致。另打開金杯牌八寶驚風散頁，正文寫 HKC-08523。",
+    "notes": "持有人官方網店可打開，樣本珍珠末、猴棗散能以頁面 HKC 對上。樣本烏雞白鳳丸 HKC-06640 本輪未在網店找到獨立產品頁。"
+  },
+  {
+    "brand": "合興堂",
+    "count": 7,
+    "holders": [["百草堂(香港)中草藥製造商有限公司", 7]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "與樂壽堂同一持有人。搜尋合興堂與百草堂(香港)中草藥製造商，未找到官方產品網站。winsorhealth.com 為另一間百草堂。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "brand": "昌盛堂",
+    "count": 7,
+    "holders": [["百草堂(香港)中草藥製造商有限公司", 7]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "與樂壽堂、合興堂同一持有人。搜尋昌盛堂只見註冊資料，未找到官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "brand": "乖寶貝",
+    "count": 7,
+    "holders": [["太和堂製藥(香港)有限公司", 7]],
+    "status": "需要人工審查",
+    "url": "https://www.hinsang.com.hk/products/hin-sang-chut-lee-san",
+    "evidence": "太和堂製藥為衍生集團附屬。已打開 https://www.hinsang.com.hk/，品牌系列為衍生、神之傳、骨骼健、私+呵護，未見乖寶貝。產品頁「衍生定驚七厘散」成分與樣本定驚七厘散接近，但頁面商標是衍生，本次正文未見 HKC-16826。",
+    "notes": "集團網店可打開，但產品標衍生而非乖寶貝，且同持有人有多條同名定驚七厘散／開奶茶註冊，需人工審查。"
+  },
+  {
+    "brand": "贝盛",
+    "count": 6,
+    "holders": [["貝盛(香港)藥業有限公司", 6]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋貝盛(香港)藥業／Bayson，只見公司註冊地址與零售頁（如龍豐金庄獅子油）。未找到貝盛官方產品網站。美利加網店的笑佛牌不是貝盛官網。",
+    "notes": "無官方產品網站。零售頁不作官方來源。"
+  },
+  {
+    "brand": "威斯蘭",
+    "count": 6,
+    "holders": [["威斯蘭製藥(香港)有限公司", 6]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋威斯蘭製藥(香港)有限公司／Viceroy，只見黃頁電話地址與註冊資料庫。未找到官方網站或產品目錄。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "brand": "星加坡鴻威藥業公司 金波士",
+    "count": 6,
+    "holders": [["星加坡鴻威藥業公司", 6]],
+    "status": "不可用",
+    "url": "https://spheadway.com/",
+    "evidence": "搜尋摘要指向 spheadway.com 金波士產品頁。本次實際打開 https://spheadway.com/ 與 www 網址均 404，未能打開金波士或樣本星加坡青草油、南洋驅風油產品頁。",
+    "notes": "候選官網本輪無法打開。"
+  },
+  {
+    "brand": "五福商標",
+    "count": 6,
+    "holders": [["康富藥業公司", 6]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋康富藥業公司與五福商標，只見註冊資料及藥房零售頁（如海健藥房五福白樹油）。未找到康富藥業官方產品網站。",
+    "notes": "零售藥房頁不作官方來源。"
+  },
+  {
+    "brand": "偉信",
+    "count": 6,
+    "holders": [["偉信(香港)貿易有限公司", 5], ["東方國際保健品有限公司", 1]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋偉信(香港)貿易有限公司，只見公司註冊與貿發網。已打開 wilsonhk.com 首頁及藥品頁，該站屬偉信行有限公司，列出基柏等西藥，未見三七寺丸、腹可安片或鎮咳王。東方國際 oihpcl.com 無偉信產品頁。萬寧鎮咳王頁不作官方來源。",
+    "notes": "主要持有人未找到官方產品網站。偉信行 wilsonhk.com 是另一間公司，不能當作偉信(香港)貿易官網。"
+  },
+  {
+    "brand": "福信堂",
+    "count": 6,
+    "holders": [["北京製藥廠 (聯益葯業有限公司經營)", 5], ["聯益葯業有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "已打開聯益商店。目錄有［永濟堂］／［壽康堂］／［仁濟堂］精製强力天喜丸，不是福信堂。未見福信堂調經姑嫂丸或袪風療濕布。",
+    "notes": "持有人官網有目錄，但福信堂商標未列出。"
+  },
+  {
+    "brand": "美國寶",
+    "count": 6,
+    "holders": [["皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)", 6]],
+    "status": "可用",
+    "url": "https://king-crown.com/product-category/brand/usa-pool/",
+    "evidence": "已打開皇冠官網 https://king-crown.com/，品牌包括美國寶。美國寶目錄列出鼻敏清、頸復康、脈通。產品頁美國寶鼻敏清、美國寶頸復康、美國寶脈通均寫出功能、成分與包裝；網址分別為 /product/hkc-04324/、/product/hkc-04328/、/product/hkc-04331/。本次打開的產品頁正文未重複印出 HKC 字樣，但品名、商標美國寶與持有人皇冠可唯一對上樣本。",
+    "notes": "官方持有人網站可打開，樣本三條均有產品頁。編號出現在網址，正文以品名與包裝對照。"
+  },
+  {
+    "brand": "保秀麗",
+    "count": 6,
+    "holders": [["WOMELIS COMPANY (德麗寶藥業有限公司經營)", 5], ["德麗寶藥業有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://www.bioslim.com.hk/trad/products",
+    "evidence": "已打開 https://www.bioslim.com.hk/ 及產品目錄 https://www.bioslim.com.hk/trad/products，列出保秀麗(丸)、保秀麗窈窕茶葉（原味／檸檬／甘菊／玫瑰）、保秀麗靈芝茶包，與樣本減肥丸、窈窕茶、靈芝茶包對應。頁腳寫新明藥行有限公司總代理。本次目錄頁未見 HKC 編號。英文首頁 /en/ 本次 404。",
+    "notes": "品牌網店可打開且產品能對上樣本，但網站經營者是新明藥行，註冊持有人是 WOMELIS／德麗寶，授權與持有人關係需人工審查。"
+  },
+  {
+    "brand": "星加坡鴻威藥業公司",
+    "count": 6,
+    "holders": [["星加坡鴻威藥業公司", 6]],
+    "status": "不可用",
+    "url": "https://spheadway.com/",
+    "evidence": "與金波士、銀龍標同一候選站。本次 spheadway.com 無法打開產品或目錄頁。樣本獅城鎮痛千里追風油、呂良偉追風透骨拳頭油、一修堂正庄生力油未能在現場頁面核實。",
+    "notes": "候選官網本輪無法打開。"
+  },
+  {
+    "brand": "保康堂",
+    "count": 6,
+    "holders": [["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 5], ["鴻運貿易(國際)有限公司", 1]],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/",
+    "evidence": "已打開鴻運官網、品牌列表 https://www.hungwin.hk/manufacturer/all 及搜尋「保康堂」。品牌列表見鴻運、濟眾堂、公牛牌等，未見保康堂。搜尋頁無保康堂猴棗散、靈芝孢子元素膠囊或千里追風透骨活絡膏結果。",
+    "notes": "持有人網店可打開其他商標，保康堂樣本未能對上。"
+  },
+  {
+    "brand": "怡健堂",
+    "count": 6,
+    "holders": [["順升實業有限公司", 6]],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/06927-300",
+    "evidence": "已打開怡安堂網店及產品頁「怡安堂 川貝枇杷膏 300ml」。該頁商標是怡安堂，不是怡健堂；本次正文未見 HKC-07517。網店目錄未見怡健堂八寶驚風散或七厘散。",
+    "notes": "同一持有人、不同商標。不能把怡安堂川貝枇杷膏頁自動對到怡健堂樣本。"
+  },
+  {
+    "brand": "香港萬園豐",
+    "count": 6,
+    "holders": [["百健堂製藥(香港)有限公司", 6]],
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋香港萬園豐與百健堂製藥(香港)有限公司，只見黃頁電話與註冊資料。未找到官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "brand": "綠島",
+    "count": 6,
+    "holders": [["綠島中醫藥國際集團有限公司", 6]],
+    "status": "不可用",
+    "url": "https://www.greenisland.cn/",
+    "evidence": "已打開 http://www.greenisland.cn/，頁面寫 greenisland.cn is for sale。https://www.greenisland.cn/ 本次 WebFetch 回 HTTP 500。舊產品路徑 /page88?product_id=107 回 404。搜尋摘要仍見舊產品頁腦靈通膠囊等，本次未能打開，不以摘要核實牛黃降壓膠囊等樣本。",
+    "notes": "舊官網域名已轉為出售頁，不再提供公司產品目錄。"
+  }
+]

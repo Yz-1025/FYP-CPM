@@ -1,0 +1,1136 @@
+[
+  {
+    "holder": "美加康醫藥保健公司",
+    "count": 2,
+    "brands": [
+      "大佛喉露(1)",
+      "大佛水(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-07183",
+        "name": "大佛喉露",
+        "brand": "大佛喉露"
+      },
+      {
+        "pcmNo": "HKC-07184",
+        "name": "大佛水",
+        "brand": "大佛水"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "大佛喉露",
+      "大佛水"
+    ]
+  },
+  {
+    "holder": "天大藥業(香港)有限公司",
+    "count": 2,
+    "brands": [
+      "天大(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-07402",
+        "name": "益安口服液",
+        "brand": "天大"
+      },
+      {
+        "pcmNo": "HKC-07403",
+        "name": "脂康顆粒",
+        "brand": "天大"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "益安口服液",
+      "脂康顆粒"
+    ]
+  },
+  {
+    "holder": "祥泰參茸幼藥行有限公司",
+    "count": 2,
+    "brands": [
+      "寶光牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-07539",
+        "name": "寶光超微珍珠末",
+        "brand": "寶光牌"
+      },
+      {
+        "pcmNo": "HKC-07540",
+        "name": "寶光超微花旗參末",
+        "brand": "寶光牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "寶光超微珍珠末",
+      "寶光超微花旗參末"
+    ]
+  },
+  {
+    "holder": "恒豐泰參茸行有限公司",
+    "count": 2,
+    "brands": [
+      "恒豐泰(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-09293",
+        "name": "美國花旗蔘粉",
+        "brand": "恒豐泰"
+      },
+      {
+        "pcmNo": "HKC-09298",
+        "name": "美國花旗蔘膠囊",
+        "brand": "恒豐泰"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "美國花旗蔘粉",
+      "美國花旗蔘膠囊"
+    ]
+  },
+  {
+    "holder": "靳永福藥廠有限公司",
+    "count": 2,
+    "brands": [
+      "椰樹牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-09882",
+        "name": "靳永福驅風膏",
+        "brand": "椰樹牌"
+      },
+      {
+        "pcmNo": "HKC-09879",
+        "name": "靳永福驅風油",
+        "brand": "椰樹牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "靳永福驅風膏",
+      "靳永福驅風油"
+    ]
+  },
+  {
+    "holder": "善億堂藥廠有限公司",
+    "count": 2,
+    "brands": [
+      "乾隆(1)",
+      "善億堂(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-09893",
+        "name": "驅風油",
+        "brand": "乾隆"
+      },
+      {
+        "pcmNo": "HKC-09898",
+        "name": "活絡油",
+        "brand": "善億堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "驅風油",
+      "活絡油"
+    ]
+  },
+  {
+    "holder": "香港天壽堂藥行有限公司",
+    "count": 2,
+    "brands": [
+      "姑嫂牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00964",
+        "name": "天壽堂健腎丸",
+        "brand": "姑嫂牌"
+      },
+      {
+        "pcmNo": "HKC-00965",
+        "name": "調經姑嫂丸",
+        "brand": "姑嫂牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "天壽堂健腎丸",
+      "調經姑嫂丸"
+    ]
+  },
+  {
+    "holder": "香港吳錫奎日本整脊醫藥學會有限公司",
+    "count": 2,
+    "brands": [
+      "皇城牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-01201",
+        "name": "羓雞丸",
+        "brand": "皇城牌"
+      },
+      {
+        "pcmNo": "HKC-02369",
+        "name": "頸適安",
+        "brand": "皇城牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "羓雞丸",
+      "頸適安"
+    ]
+  },
+  {
+    "holder": "中科健康國際(香港)有限公司",
+    "count": 2,
+    "brands": [
+      "中ZK科(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-01213",
+        "name": "中科靈芝孢子膠囊",
+        "brand": "中ZK科"
+      },
+      {
+        "pcmNo": "HKC-01214",
+        "name": "中科靈芝膠囊",
+        "brand": "中ZK科"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "中科靈芝孢子膠囊",
+      "中科靈芝膠囊"
+    ]
+  },
+  {
+    "holder": "香港南山藥廠有限公司",
+    "count": 2,
+    "brands": [
+      "南山牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02367",
+        "name": "消彤酊",
+        "brand": "南山牌"
+      },
+      {
+        "pcmNo": "HKC-02368",
+        "name": "舒筋露",
+        "brand": "南山牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "消彤酊",
+      "舒筋露"
+    ]
+  },
+  {
+    "holder": "香港安納聯合制葯有限公司",
+    "count": 2,
+    "brands": [
+      "天壇牌(1)",
+      "雷氏(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02437",
+        "name": "六神丸",
+        "brand": "雷氏"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "六神丸",
+      "清涼油"
+    ]
+  },
+  {
+    "holder": "啟泰藥業(集團)有限公司",
+    "count": 2,
+    "brands": [
+      "啟華(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02536",
+        "name": "回春丹鹿尾丸",
+        "brand": "啟華"
+      },
+      {
+        "pcmNo": "HKC-03588",
+        "name": "天壽酒",
+        "brand": "啟華"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "回春丹鹿尾丸",
+      "天壽酒"
+    ]
+  },
+  {
+    "holder": "龍發製藥(香港)有限公司",
+    "count": 2,
+    "brands": [
+      "龍發(1)",
+      "龍發輕盈版排毒美顏寶(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02573",
+        "name": "排毒美顏寶",
+        "brand": "龍發"
+      },
+      {
+        "pcmNo": "HKC-10332",
+        "name": "輕盈版排毒美顏寶",
+        "brand": "龍發輕盈版排毒美顏寶"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "排毒美顏寶",
+      "輕盈版排毒美顏寶"
+    ]
+  },
+  {
+    "holder": "香港濟歲堂中藥廠有限公司",
+    "count": 2,
+    "brands": [
+      "濟歲堂(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02829",
+        "name": "金裝櫻花之心丹",
+        "brand": "濟歲堂"
+      },
+      {
+        "pcmNo": "HKC-14151",
+        "name": "強力感冒靈",
+        "brand": "濟歲堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "金裝櫻花之心丹",
+      "強力感冒靈"
+    ]
+  },
+  {
+    "holder": "新和環球有限公司",
+    "count": 2,
+    "brands": [
+      "新和(1)",
+      "柯菲平(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02850",
+        "name": "復方紫荊消傷膏",
+        "brand": "新和"
+      },
+      {
+        "pcmNo": "HKC-18224",
+        "name": "腦脈利顆粒",
+        "brand": "柯菲平"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "復方紫荊消傷膏",
+      "腦脈利顆粒"
+    ]
+  },
+  {
+    "holder": "骨科三王牌研究製藥有限公司",
+    "count": 2,
+    "brands": [
+      "(無商標)(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-04699",
+        "name": "舊患骨刺王",
+        "brand": "(無商標)"
+      },
+      {
+        "pcmNo": "HKC-04701",
+        "name": "新傷跌打王",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "舊患骨刺王",
+      "新傷跌打王"
+    ]
+  },
+  {
+    "holder": "聯合製藥公司",
+    "count": 2,
+    "brands": [
+      "岳陽樓(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05205",
+        "name": "四藤素",
+        "brand": "岳陽樓"
+      },
+      {
+        "pcmNo": "HKC-05201",
+        "name": "祛風活絡丹",
+        "brand": "岳陽樓"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "四藤素",
+      "祛風活絡丹"
+    ]
+  },
+  {
+    "holder": "大安製藥廠",
+    "count": 2,
+    "brands": [
+      "牛頭牌(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05209",
+        "name": "通血丸",
+        "brand": "牛頭牌"
+      },
+      {
+        "pcmNo": "HKC-11623",
+        "name": "風痛靈",
+        "brand": "牛頭牌"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "通血丸",
+      "風痛靈"
+    ]
+  },
+  {
+    "holder": "黃體超製藥廠",
+    "count": 2,
+    "brands": [
+      "黃體超(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-07855",
+        "name": "瀉利丹",
+        "brand": "黃體超"
+      },
+      {
+        "pcmNo": "HKC-07854",
+        "name": "兒科散",
+        "brand": "黃體超"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "瀉利丹",
+      "兒科散"
+    ]
+  },
+  {
+    "holder": "山洋企業有限公司",
+    "count": 2,
+    "brands": [
+      "慶康(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16425",
+        "name": "雲芝糖肽精華",
+        "brand": "慶康"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "雲芝糖肽",
+      "雲芝糖肽精華"
+    ]
+  },
+  {
+    "holder": "東大藥業公司",
+    "count": 2,
+    "brands": [
+      "東大(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-10851",
+        "name": "東大強力薄荷膏",
+        "brand": "東大"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "東大強力薄荷膏",
+      "東大腳菌清"
+    ]
+  },
+  {
+    "holder": "中玉(香港)貿易公司 (現代中醫葯企業經營)",
+    "count": 2,
+    "brands": [
+      "希望(1)",
+      "林恆(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-12192",
+        "name": "胰康靈沖劑",
+        "brand": "希望"
+      },
+      {
+        "pcmNo": "HKC-12186",
+        "name": "螺旋藻膠囊",
+        "brand": "林恆"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "胰康靈沖劑",
+      "螺旋藻膠囊"
+    ]
+  },
+  {
+    "holder": "濟康製藥診療中心有限公司",
+    "count": 2,
+    "brands": [
+      "(無商標)(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-13828",
+        "name": "五參丸",
+        "brand": "(無商標)"
+      },
+      {
+        "pcmNo": "HKC-13829",
+        "name": "益氣解毒丸",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "五參丸",
+      "益氣解毒丸"
+    ]
+  },
+  {
+    "holder": "中健國際集團有限公司",
+    "count": 2,
+    "brands": [
+      "國珍(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16332",
+        "name": "松花粉",
+        "brand": "國珍"
+      },
+      {
+        "pcmNo": "HKC-17995",
+        "name": "松花伴侶片",
+        "brand": "國珍"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "松花粉",
+      "松花伴侶片"
+    ]
+  },
+  {
+    "holder": "美得集團有限公司",
+    "count": 2,
+    "brands": [
+      "雙蝦標(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16417",
+        "name": "青草油",
+        "brand": "雙蝦標"
+      },
+      {
+        "pcmNo": "HKC-16426",
+        "name": "風痛油",
+        "brand": "雙蝦標"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "青草油",
+      "風痛油"
+    ]
+  },
+  {
+    "holder": "香港四時春製藥廠有限公司",
+    "count": 2,
+    "brands": [
+      "御藥堂(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16492",
+        "name": "培植蟲草菌絲體Cs-4",
+        "brand": "御藥堂"
+      },
+      {
+        "pcmNo": "HKC-17642",
+        "name": "純培植蟲草菌絲體 Cs-4",
+        "brand": "御藥堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "培植蟲草菌絲體Cs-4",
+      "純培植蟲草菌絲體 Cs-4"
+    ]
+  },
+  {
+    "holder": "東方紅藥業有限公司",
+    "count": 2,
+    "brands": [
+      "東方紅(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16733",
+        "name": "野生靈芝膠囊",
+        "brand": "東方紅"
+      },
+      {
+        "pcmNo": "HKC-16742",
+        "name": "冬蟲夏草膠囊",
+        "brand": "東方紅"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "野生靈芝膠囊",
+      "冬蟲夏草膠囊"
+    ]
+  },
+  {
+    "holder": "曼卿堂集團控股有限公司",
+    "count": 2,
+    "brands": [
+      "曼卿堂(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17374",
+        "name": "養陰樂糖",
+        "brand": "曼卿堂"
+      },
+      {
+        "pcmNo": "HKC-17677",
+        "name": "胃康泰",
+        "brand": "曼卿堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "養陰樂糖",
+      "胃康泰"
+    ]
+  },
+  {
+    "holder": "國際傳統醫藥養生研究院責任有限公司",
+    "count": 2,
+    "brands": [
+      "璇玑堂(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17507",
+        "name": "璇玑化積貼",
+        "brand": "璇玑堂"
+      },
+      {
+        "pcmNo": "HKC-17508",
+        "name": "璇玑化痞貼",
+        "brand": "璇玑堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "璇玑化積貼",
+      "璇玑化痞貼"
+    ]
+  },
+  {
+    "holder": "中國製藥(香港)股份有限公司",
+    "count": 2,
+    "brands": [
+      "(無商標)(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17895",
+        "name": "健身養生丸",
+        "brand": "(無商標)"
+      },
+      {
+        "pcmNo": "HKC-17921",
+        "name": "新方辣椒膏膠布",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "健身養生丸",
+      "新方辣椒膏膠布"
+    ]
+  },
+  {
+    "holder": "滿貫環球有限公司",
+    "count": 2,
+    "brands": [
+      "太極牌(1)",
+      "药信(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18365",
+        "name": "疏風解毒膠囊",
+        "brand": "药信"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "感冒清熱顆粒",
+      "疏風解毒膠囊"
+    ]
+  },
+  {
+    "holder": "武華堂(香港)國葯有限公司",
+    "count": 2,
+    "brands": [
+      "(無商標)(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18117",
+        "name": "益心酮滴丸",
+        "brand": "(無商標)"
+      },
+      {
+        "pcmNo": "HKC-18118",
+        "name": "丹皮酚軟膏",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "益心酮滴丸",
+      "丹皮酚軟膏"
+    ]
+  },
+  {
+    "holder": "協通事業有限公司",
+    "count": 2,
+    "brands": [
+      "協通事業(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18123",
+        "name": "肝腎力",
+        "brand": "協通事業"
+      },
+      {
+        "pcmNo": "HKC-18124",
+        "name": "養肝力",
+        "brand": "協通事業"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "肝腎力",
+      "養肝力"
+    ]
+  },
+  {
+    "holder": "麒麟藥業(香港)有限公司",
+    "count": 2,
+    "brands": [
+      "太安堂(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18183",
+        "name": "麒麟丸",
+        "brand": "太安堂"
+      },
+      {
+        "pcmNo": "HKC-18194",
+        "name": "祛痹舒肩丸",
+        "brand": "太安堂"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "麒麟丸",
+      "祛痹舒肩丸"
+    ]
+  },
+  {
+    "holder": "弘本藥業有限公司",
+    "count": 2,
+    "brands": [
+      "弘本(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18227",
+        "name": "七味地黃膠囊",
+        "brand": "弘本"
+      },
+      {
+        "pcmNo": "HKC-18228",
+        "name": "新六味地黃膠囊",
+        "brand": "弘本"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "七味地黃膠囊",
+      "新六味地黃膠囊"
+    ]
+  },
+  {
+    "holder": "葵花醫藥集團(香港)有限公司",
+    "count": 2,
+    "brands": [
+      "葵花(1)",
+      "小葵花(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18600",
+        "name": "護肝片",
+        "brand": "葵花"
+      },
+      {
+        "pcmNo": "HKC-18601",
+        "name": "小兒肺熱咳喘口服液",
+        "brand": "小葵花"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "護肝片",
+      "小兒肺熱咳喘口服液"
+    ]
+  },
+  {
+    "holder": "承諾國際有限公司",
+    "count": 2,
+    "brands": [
+      "以嶺(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18644",
+        "name": "前列寧膠囊",
+        "brand": "以嶺"
+      },
+      {
+        "pcmNo": "HKC-18643",
+        "name": "糖樂寧顆粒",
+        "brand": "以嶺"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "前列寧膠囊",
+      "糖樂寧顆粒"
+    ]
+  },
+  {
+    "holder": "和治漢方藥業有限公司",
+    "count": 2,
+    "brands": [
+      "和治(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18773",
+        "name": "葛根湯顆粒",
+        "brand": "和治"
+      },
+      {
+        "pcmNo": "HKC-18777",
+        "name": "蘇合香丸",
+        "brand": "和治"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "葛根湯顆粒",
+      "蘇合香丸"
+    ]
+  },
+  {
+    "holder": "博義醫藥科技有限公司",
+    "count": 2,
+    "brands": [
+      "漢禧院(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18780",
+        "name": "蛇膽咳痰清",
+        "brand": "漢禧院"
+      },
+      {
+        "pcmNo": "HKC-18812",
+        "name": "川貝咳痰治",
+        "brand": "漢禧院"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "蛇膽咳痰清",
+      "川貝咳痰治"
+    ]
+  },
+  {
+    "holder": "愛爾發(香港)生物技術股份有限公司",
+    "count": 2,
+    "brands": [
+      "(無商標)(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18860",
+        "name": "複方阿膠補血口服液",
+        "brand": "(無商標)"
+      },
+      {
+        "pcmNo": "HKC-18862",
+        "name": "腎保片",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "複方阿膠補血口服液",
+      "腎保片"
+    ]
+  },
+  {
+    "holder": "香港張仲景集團有限公司",
+    "count": 2,
+    "brands": [
+      "仲景(2)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-18869",
+        "name": "六味地黃丸（濃縮丸）",
+        "brand": "仲景"
+      },
+      {
+        "pcmNo": "HKC-18870",
+        "name": "逍遙丸（濃縮丸）",
+        "brand": "仲景"
+      }
+    ],
+    "db_count": 2,
+    "all_names": [
+      "六味地黃丸（濃縮丸）",
+      "逍遙丸（濃縮丸）"
+    ]
+  },
+  {
+    "holder": "興利貿易發展有限公司",
+    "count": 1,
+    "brands": [
+      "青草商標(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00014",
+        "name": "青草油",
+        "brand": "青草商標"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "青草油"
+    ]
+  },
+  {
+    "holder": "寶人和五寶油葯酒廠",
+    "count": 1,
+    "brands": [
+      "寶人和(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00141",
+        "name": "五寶油",
+        "brand": "寶人和"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "五寶油"
+    ]
+  },
+  {
+    "holder": "利來藥業有限公司",
+    "count": 1,
+    "brands": [
+      "(無商標)(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00154",
+        "name": "特靈辣椒膠布",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "特靈辣椒膠布"
+    ]
+  },
+  {
+    "holder": "主恩中醫藥廠有限公司",
+    "count": 1,
+    "brands": [
+      "(無商標)(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00224",
+        "name": "濕疹清皮膚浸洗劑",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "濕疹清皮膚浸洗劑"
+    ]
+  },
+  {
+    "holder": "天一藥廠",
+    "count": 1,
+    "brands": [
+      "(無商標)(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00246",
+        "name": "口臭丸",
+        "brand": "(無商標)"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "口臭丸"
+    ]
+  },
+  {
+    "holder": "東領實業股份有限公司",
+    "count": 1,
+    "brands": [
+      "育如   燒燙寧(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00365",
+        "name": "燒燙寧",
+        "brand": "育如   燒燙寧"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "燒燙寧"
+    ]
+  },
+  {
+    "holder": "何明性堂製葯廠",
+    "count": 1,
+    "brands": [
+      "何明性堂(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00390",
+        "name": "雙料紅丸",
+        "brand": "何明性堂"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "雙料紅丸"
+    ]
+  },
+  {
+    "holder": "嘉應國際集團有限公司",
+    "count": 1,
+    "brands": [
+      "嘉應牌(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00424",
+        "name": "雙料喉風散",
+        "brand": "嘉應牌"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "雙料喉風散"
+    ]
+  },
+  {
+    "holder": "蓬瀛仙館",
+    "count": 1,
+    "brands": [
+      "香港蓬瀛仙館(1)"
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00527",
+        "name": "蓬瀛跌打酒(忌食)",
+        "brand": "香港蓬瀛仙館"
+      }
+    ],
+    "db_count": 1,
+    "all_names": [
+      "蓬瀛跌打酒(忌食)"
+    ]
+  }
+]

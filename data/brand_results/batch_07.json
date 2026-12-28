@@ -1,0 +1,451 @@
+[
+  {
+    "brand": "黃飛鴻",
+    "count": 5,
+    "holders": [
+      ["美利加藥廠有限公司", 5]
+    ],
+    "status": "可用",
+    "url": "http://shop.merika.com.hk/index.php?manufacturer_id=15&route=product%2Fmanufacturer%2Finfo",
+    "evidence": "Opened Merika corporate homepage https://www.merika.com.hk/ and official shop brand page listing 黄飞鸿伤肿贴, 黄飞鸿活络油 and 黄飞鸿长城牌跌打酒. Opened product page http://shop.merika.com.hk/index.php?product_id=88&route=product%2Fproduct for 黄飞鸿长城牌跌打酒; body named brand 黄飞鸿 and 50ml pack, but did not print an HKC number.",
+    "notes": "Holder 美利加藥廠 official shop lists 黃飛鴻 products that can be matched by unique brand/name. Sample 長城牌田七雙料特效跌打酒 HKC-01066 is close to the opened 长城牌跌打酒 page. Search snippet had shown HKP-01066; opened body did not show that number."
+  },
+  {
+    "brand": "天壇牌",
+    "count": 5,
+    "holders": [
+      ["美利加藥廠有限公司", 3],
+      ["香港安納聯合制葯有限公司", 1],
+      ["北京製藥廠 (聯益葯業有限公司經營)", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.zhpharm-sh.com/About/Brand/",
+    "evidence": "Opened Merika shop manufacturer list and sitemap; brands shown were 黄飞鸿、笑佛牌、灵芝堂 and others, not 天壇牌. Opened 聯益 shop https://lypmedicine.com/shop/; catalog brands were 永濟堂、壽康堂、京檀牌 etc., not 天壇牌. Opened Shanghai 上海中华药业 brand page https://www.zhpharm-sh.com/About/Brand/, which describes 天坛牌清凉油, a different product line from batch samples 天壇牌特效田七正骨水 / 田七雙料特效跌打酒 / 大活絡油.",
+    "notes": "Three HK holders. No official page found for the 跌打/正骨水 天壇牌 records. Shanghai 天壇牌清涼油 is a same-name clash. 香港安納聯合制葯 had no official product site."
+  },
+  {
+    "brand": "香港鄭富堂",
+    "count": 5,
+    "holders": [
+      ["百健堂製藥(香港)有限公司", 4],
+      ["健力(股份)貿易有限公司", 1]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 香港鄭富堂, 百健堂製藥(香港) and 健力(股份)貿易. Hits were company registries, yellow pages, HKTDC directory and third-party pCm databases. No official brand or manufacturer product website found.",
+    "notes": "Two holders. Registry pages were not treated as official brand sites."
+  },
+  {
+    "brand": "同仁堂   泉昌",
+    "count": 5,
+    "holders": [
+      ["泉昌有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "https://www.chuanchiong.com.hk/",
+    "evidence": "Search identified 泉昌有限公司 as Beijing Tongrentang HK agent, with candidate pages on https://www.chuanchiong.com.hk/ and eshop https://eshop.chuanchiong.com.hk/. WebFetch of homepage, about page and product URLs timed out. Browser navigation returned ERR_CONNECTION_CLOSED. curl HTTPS failed SSL handshake; HTTP retry also failed. Product pages were not opened.",
+    "notes": "Candidate official agent site exists, but this audit could not open it (timeout / connection closed). Search snippets of 極品阿膠、北京白鳳丸、再造丸 were not treated as verified page bodies. HKTVmall 泉昌 store was ignored."
+  },
+  {
+    "brand": "榮德堂",
+    "count": 5,
+    "holders": [
+      ["佛教華夏中醫學院有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "https://vassarcmc.net/",
+    "evidence": "Opened holder college site https://vassarcmc.net/. Homepage is clinic/college information (addresses, physicians, consultation fees). No product catalog or detail pages for 鼻安寧、養心、淨糖.",
+    "notes": "Holder site exists but is informational only, with no 榮德堂 product catalog."
+  },
+  {
+    "brand": "皇獅虎",
+    "count": 5,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 4],
+      ["鴻運貿易(國際)有限公司", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/",
+    "evidence": "Opened holder shop https://www.hungwin.hk/ and 濟眾堂 catalog https://www.hungwin.hk/chichuntang. Listed products were 濟眾堂 oils and pills, including 濟眾堂金庄黑鬼油, not 皇獅虎. Search of hungwin.hk found no 皇獅虎 product pages. About page names 濟眾堂 and other group brands.",
+    "notes": "Holder shop is public, but 皇獅虎 samples such as 金庄正黑鬼油 HKC-11566 and 正宗萬應活絡油 HKC-15841 were not listed under this trademark."
+  },
+  {
+    "brand": "絡利寶新加坡金銀虎",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升/怡安堂 shop https://www.yeeontong.com.hk/, company page https://www.yeeontong.hk/, and 怡樂堂 brand page. Listed brands included 怡安堂、怡樂堂、蜈蚣王. Shop search for 絡利寶 timed out. No 絡利寶新加坡金銀虎 product page was opened. megagood.hk returned Cloudflare 403.",
+    "notes": "Holder official shop exists, but this trademark and samples 正紅花油 HKC-07515 / 千里追風油 HKC-06874 / 正獅子油 HKC-06944 were not listed."
+  },
+  {
+    "brand": "白猴牌",
+    "count": 5,
+    "holders": [
+      ["真龍藥業公司", 5]
+    ],
+    "status": "可用",
+    "url": "https://www.chunlung.com/products/%E7%99%BD%E7%8C%B4%E7%89%8C%E8%A1%80%E7%AB%AD%E7%B3%BB%E5%88%97%E6%B4%BB%E7%B5%A1%E6%B2%B9",
+    "evidence": "Opened official 真龍 homepage https://www.chunlung.com/ and catalog https://www.chunlung.com/products listing 白猴牌百合油、白猴牌血竭系列活絡油、白猴牌雙料千里追風油. Opened product page for 白猴牌血竭系列活絡油; body named 白猴牌 and 45ML, but did not print HKC-09395.",
+    "notes": "Official brand/manufacturer shop. Unique 白猴牌 + 活絡油 / 千里追風油 match to batch samples. Sample 風油精 HKC-09403 was not seen on the opened catalog. Search snippet had shown HKP-09395; opened body did not show that number. Site operator is 真龍藥業(香港)有限公司; register holder is 真龍藥業公司."
+  },
+  {
+    "brand": "同元堂",
+    "count": 5,
+    "holders": [
+      ["國華參茸葯行", 3],
+      ["新興制葯廠", 2]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 同元堂 with 國華參茸葯行 and 新興制葯廠. Hits were a Taiwan ginseng shop, clinic directories, company registries and third-party pCm databases. No official HK brand or manufacturer product website found.",
+    "notes": "Two holders. Taiwan 同元堂蔘藥行 is unrelated."
+  },
+  {
+    "brand": "永明",
+    "count": 5,
+    "holders": [
+      ["永明公司 (永盛國際企業有限公司經營)", 5]
+    ],
+    "status": "可用",
+    "url": "https://wmm.com.hk/products?id=108",
+    "evidence": "Opened https://www.wmm.com.hk/ homepage, catalog https://www.wmm.com.hk/products, cold/cough catalog https://wmm.com.hk/products?id=108 listing 永明柴胡葛根湯10'S with HKC-12751, and women catalog https://www.wmm.com.hk/products?id=106 listing 永明烏雞白鳳丸（12粒裝） with HKC-11633. Both numbers match batch samples.",
+    "notes": "Official manufacturer catalog. Contact page names 永明公司（永盛國際企業公司經營）. Sample 疳積散 HKC-12870 was not seen on the opened infant catalog, which listed 永明疳積花塔糖錠 instead."
+  },
+  {
+    "brand": "保安堂",
+    "count": 5,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 2],
+      ["香港回春堂中藥廠 (美國草藥研究有限公司經營)", 2],
+      ["美利加藥廠有限公司", 1]
+    ],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/index.php?path=77&route=product%2Fcategory",
+    "evidence": "Opened Merika shop category 【香港保安堂药油系列】 listing 保安堂平安保心膏、保安堂红花油、保安堂驱风油 and related oils. Batch samples are 強力精製雙料五寶丸、猴棗散、保嬰丹. Opened 聯益 shop and 回春堂 shop; neither listed 保安堂 pediatric powders.",
+    "notes": "Three holders. Merika shop has 保安堂 oils, but product type and holder boundary do not clearly match the batch samples."
+  },
+  {
+    "brand": "布朗醫生",
+    "count": 5,
+    "holders": [
+      ["梁培基藥廠(澳門)有限公司", 4],
+      ["萬山堂大健康有限公司", 1]
+    ],
+    "status": "不可用",
+    "url": "https://mststore.com/",
+    "evidence": "Searched 布朗醫生 and 梁培基藥廠(澳門). Opened 萬山堂 site https://mststore.com/; homepage showed 業務範圍 and 馳名品牌 headings only, with no 靈芝孢子 / 野生靈芝 / 野生雲芝 product pages. kinlam.com latest-product list included 萬山堂-保胃丹, not 布朗醫生 pCm samples. No 梁培基 official product website found.",
+    "notes": "Two holders. Opened 萬山堂 page is informational, not a matching pCm catalog. Retailer pages were ignored."
+  },
+  {
+    "brand": "德國天地坊",
+    "count": 5,
+    "holders": [
+      ["健臨製藥廠有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "http://www.kinlam.com/showroom/model/T013701/templateProductDetails.do?ParentId=1135498358447&editCurrentLanguage=1135496870984&productId=1452506210137028828&webId=1135496870952",
+    "evidence": "kinlam.com homepage fetch returned empty. Opened product page for 德國天地坊華沙強力濃縮利膽丸 60's; body listed ingredients 熊果、蔓越莓 and trademark numbers, not HKC. Opened latest-product catalog listing 日本天地坊 items, not batch samples 強力利石素 HKC-15462、強力考麗恩怡肝寶 HKC-15492、強力鼻敏清 HKC-15500.",
+    "notes": "Holder site has 德國天地坊 pages, but opened products do not clearly match the registered 德國天地坊 pCm samples."
+  },
+  {
+    "brand": "神農",
+    "count": 5,
+    "holders": [
+      ["健臨製藥廠有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "http://www.kinlam.com/showroom/model/T013701/templateProductTypeList.do?currentPage=7&editCurrentLanguage=1135496870984&keyWords=&module=NewProduct&webId=1135496870952",
+    "evidence": "Opened kinlam.com latest-product catalog listing 神農堂-保胃丹、神農蜆殼胃丸、一洲製藥 神農海狗丸 and 神農大補丸. Batch samples are 野生靈芝 HKC-15482、靈芝孢子 HKC-15472、野生雲芝 HKC-15490 under trademark 神農. Those three sample products were not on the opened catalog.",
+    "notes": "Holder site lists other 神農 products, so matching to this batch's 神農 samples is uncertain. 神農 is also a generic name clash risk."
+  },
+  {
+    "brand": "馬克博士",
+    "count": 5,
+    "holders": [
+      ["鴻運貿易(國際)有限公司", 5]
+    ],
+    "status": "可用",
+    "url": "https://hungwin.hk/%E5%BE%B7%E5%9C%8B%E5%88%A9%E8%86%BD%E7%B4%A0-1x60%E7%B2%92%E8%A3%9D",
+    "evidence": "Opened holder shop brand page https://www.hungwin.hk/馬克博士 listing 德國馬克博士利膽素 and related products, holder 鴻運貿易(國際)有限公司. Opened product page 德國馬克博士利膽素 1x60粒裝; body named brand 德國馬克博士 and holder, matching batch sample 德國利膽素 HKC-15652. The opened body said a registration number was issued but did not print HKC-15652.",
+    "notes": "Official holder shop. Unique brand/name/holder match. Samples 德國強力活腦素膠囊 HKC-15634 and 德國高效鼻健寧 HKC-11522 were not seen on the opened brand page. Search snippet had shown HKC-15652; opened body did not show that number."
+  },
+  {
+    "brand": "銀虎標金龍猛虎十八追風蛇金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop https://www.yeeontong.com.hk/ and 怡樂堂 brand page. This long trademark was not among listed brands or opened product pages. Holder shop carries 怡安堂 and related oil brands only.",
+    "notes": "Holder site found; this trademark was not located on the shop."
+  },
+  {
+    "brand": "天皇牌仁里堂金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop and brand pages. 天皇牌仁里堂金裝萬應 was not listed. Holder site carries 怡安堂、怡樂堂、蜈蚣王 oils.",
+    "notes": "Holder site found; this trademark was not located on the shop."
+  },
+  {
+    "brand": "雷神1號金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop and brand pages. 雷神1號金裝萬應 was not listed.",
+    "notes": "Holder site found; this trademark was not located on the shop."
+  },
+  {
+    "brand": "天生堂虎威金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop and brand pages. 天生堂虎威金裝萬應 was not listed.",
+    "notes": "Holder site found; this trademark was not located on the shop."
+  },
+  {
+    "brand": "獅馬龍",
+    "count": 5,
+    "holders": [
+      ["英吉利製葯廠有限公司", 5]
+    ],
+    "status": "可用",
+    "url": "https://shimalong.hk/portfolio/smlslqfy",
+    "evidence": "Opened official homepage https://shimalong.hk/ and catalog https://shimalong.hk/products. Opened 獅馬龍雙龍驅風油 page, manufacturer 英吉利制藥廠有限公司, registration HKP-01246 corresponding to batch sample 獅馬龍驅風油 HKC-01246. Opened 獅馬龍紅花油 page printing HKP-01247, corresponding to sample 紅花油 HKC-01247. Also opened 獅馬龍活絡油 page printing HKC-16222.",
+    "notes": "Official brand/manufacturer site. Pages still print transitional HKP numbers for the batch samples. Sample 百益紅花油 HKC-01249 was not seen as a separate catalog item."
+  },
+  {
+    "brand": "花鹿牌",
+    "count": 5,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "Opened 聯益藥業 shop https://lypmedicine.com/shop/ and homepage. Catalog listed 永濟堂、壽康堂、永春堂、仁濟堂、金城牌、龍德牌、京檀牌、永生堂. 花鹿牌 was not listed. Search of lypmedicine.com found no 花鹿牌 pages. Samples 燕窩珍珠琥珀保嬰丹 HKC-01443 etc. were not on the opened catalog.",
+    "notes": "Holder shop is public, but 花鹿牌 is absent from the published catalog."
+  },
+  {
+    "brand": "何熙明",
+    "count": 5,
+    "holders": [
+      ["養吾堂藥廠有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "https://www.careumed.com/",
+    "evidence": "Searched 何熙明 and 養吾堂藥廠. No manufacturer product website found. Opened agent homepage https://www.careumed.com/; fetched body was nearly empty apart from company name. Search snippet of careumed about page named 何熙明藥廠 and 養吾堂 as group factories, but no 何熙明 保嬰丹 / 八寶驚風散 product page was opened.",
+    "notes": "Distributor site is not an official brand/manufacturer catalog for these samples."
+  },
+  {
+    "brand": "永盛堂",
+    "count": 5,
+    "holders": [
+      ["北京製藥廠 (聯益葯業有限公司經營)", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "Opened 聯益 shop. Site lists 永生堂 and 永春堂, which are different trademarks from 永盛堂. 永盛堂 燕窩珍珠琥珀保嬰丹 HKC-02916 was not found.",
+    "notes": "Holder shop exists. Do not confuse 永盛堂 with 永生堂 on the holder shop."
+  },
+  {
+    "brand": "造济堂",
+    "count": 5,
+    "holders": [
+      ["香港國標檢驗檢測有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 造济堂/造濟堂 and holder 香港國標檢驗檢測. Candidate lab URL http://hk.guobiaotest.com/ returned 502 on fetch and DNS failure on curl. Newly registered 造濟堂製藥廠有限公司 had no product website. Batch samples 杏林腦活素、笑佛牌萬應止痛膏、療節痛膠囊 use other trademarks. Merika shop lists 笑佛牌, a different holder.",
+    "notes": "Brand/holder relationship is unclear and no official product pages were opened."
+  },
+  {
+    "brand": "星加坡鴻威藥業公司 如意龍",
+    "count": 5,
+    "holders": [
+      ["星加坡鴻威藥業公司", 5]
+    ],
+    "status": "不可用",
+    "url": "https://www.spheadway.com/",
+    "evidence": "Search identified holder site https://spheadway.com/ as 金波士 / 星加坡鴻威. WebFetch of homepage and about-us returned HTTP 404. curl HTTPS failed because the certificate has expired; HTTP homepage also returned 404. No 如意龍 product page was opened.",
+    "notes": "Candidate official site is blocked/unreachable this round. Public brand on search snippets is 金波士, not 如意龍 samples 特強正黑鬼油 / 降龍伏虎通關活絡千里追風油 / 正庄獅子油."
+  },
+  {
+    "brand": "馬世良堂",
+    "count": 5,
+    "holders": [
+      ["香港馬世良堂製藥有限公司", 5]
+    ],
+    "status": "可用",
+    "url": "https://masaileungtong.hk/",
+    "evidence": "Opened official homepage https://masaileungtong.hk/. Body listed 保胃丹、強力活絡油、易筋活絡油 and identified 香港馬世良堂製藥有限公司. Opened alternate site https://mslt.hk/ with 保胃丹 information and the same company copyright. Dedicated URLs /products/, /bouwaidan/, /windawaymedicatedoil/ and /company_ct/ returned 404 this round. Opened pages did not print HKC numbers.",
+    "notes": "Official manufacturer homepage is public and names the batch sample products 保胃丹、活絡油. Sample 驅風油 was named on search snippets of /products/ and /windawaymedicatedoil/, but those URLs 404'd when fetched. Unique brand/holder match."
+  },
+  {
+    "brand": "濟世堂",
+    "count": 5,
+    "holders": [
+      ["香港回春堂中藥廠 (美國草藥研究有限公司經營)", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hkhuichuntang.com/",
+    "evidence": "Opened holder shop https://www.hkhuichuntang.com/, about page, pediatric category and product list. Shop lists 回春堂、萬壽商標 and 羚羊牌 products. Search of hkhuichuntang.com found no 濟世堂 pages. Batch samples are 猴棗散、保嬰丹、八寶驚風散 under trademark 濟世堂.",
+    "notes": "Holder shop exists, but this trademark was not found."
+  },
+  {
+    "brand": "萬壽商標",
+    "count": 5,
+    "holders": [
+      ["香港回春堂中藥廠 (美國草藥研究有限公司經營)", 5]
+    ],
+    "status": "可用",
+    "url": "https://www.hkhuichuntang.com/products/10s-wan-shou-bo-ying-dan",
+    "evidence": "Opened holder shop homepage, pediatric category listing 萬壽商標七厘散、WAN SHOU BO YING DAN、WAN SHOU BAT PO KENG FOONG SAN、WAN SHOU HUI CHUN TAN、WAN SHOU HOU TSAO SAN. Opened product pages for 萬壽商標保嬰丹、回春丹、八寶驚風散 and 猴棗散; bodies named 萬壽商標 and 香港製造. Opened bodies did not print HKC/HKP numbers.",
+    "notes": "Official holder shop. Unique trademark/name match to samples 保嬰丹 HKC-05692、回春丹 HKC-05711、八寶驚風散 HKC-05716. Search snippets had shown HKP-05692 / HKP-05711 / HKC-05716; opened bodies did not show those numbers."
+  },
+  {
+    "brand": "寶鼎牌",
+    "count": 5,
+    "holders": [
+      ["香港回春堂中藥廠 (美國草藥研究有限公司經營)", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hkhuichuntang.com/",
+    "evidence": "Opened holder shop. Search of hkhuichuntang.com found no 寶鼎牌 pages. Batch samples are 保嬰丹、七厘散、八寶驚風散 under 寶鼎牌.",
+    "notes": "Holder shop exists, but this trademark was not found."
+  },
+  {
+    "brand": "玉林牌",
+    "count": 5,
+    "holders": [
+      ["仁泰葯業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.chinayulin.com/Home/Index/goodsWorld.html",
+    "evidence": "HK holder 仁泰葯業 had no official product website; directory listed Facebook only. Opened mainland manufacturer catalog https://www.chinayulin.com/Home/Index/goodsWorld.html listing 正骨水、濕毒清胶囊、蛤蚧大补丸, matching batch sample names. Page did not print HK HKC numbers. Mainland 正骨水 packs listed 12/30/45/88 ml.",
+    "notes": "Manufacturer site opened, but HK holder is distributor 仁泰葯業 and pack/registration matching needs review. Facebook and retailer pages were not treated as official HK brand sites."
+  },
+  {
+    "brand": "香港和康堂",
+    "count": 5,
+    "holders": [
+      ["百健堂製藥(香港)有限公司", 4],
+      ["健力(股份)貿易有限公司", 1]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 香港和康堂 with both holders. Hits were registries and third-party pCm databases. No official brand or manufacturer product website found.",
+    "notes": "Two holders, same pattern as 香港鄭富堂 / 香港健康園."
+  },
+  {
+    "brand": "黃立光",
+    "count": 5,
+    "holders": [
+      ["黃立光葯業有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 黃立光葯業 and Wong Lap Kwong. Hits were HKTDC exhibitor pages, company registries, yellow pages and Mannings retail listings. Directory recorded website N.A. No official company website found.",
+    "notes": "Retailer product pages were not treated as official brand sites."
+  },
+  {
+    "brand": "香港健康園",
+    "count": 5,
+    "holders": [
+      ["百健堂製藥(香港)有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 香港健康園 and 百健堂製藥. Hits were registries and third-party pCm databases. No official product website found.",
+    "notes": "Same holder as 香港鄭富堂 and 香港和康堂."
+  },
+  {
+    "brand": "星加坡虎王標龍騰虎躍十三蛇",
+    "count": 5,
+    "holders": [
+      ["星加坡魚尾獅(國際)藥油廠", 5]
+    ],
+    "status": "可用",
+    "url": "https://singapore-merlion.com/collections/%E8%99%8E%E7%8E%8B%E6%A8%99",
+    "evidence": "Opened manufacturer homepage https://singapore-merlion.com/ and 虎王標 collection listing 正黑鬼油、千里追風油、魚尾獅油、紅花油、活絡油. Opened product page 星加坡 虎王標 龍騰虎躍十三蛇 活絡油; body named manufacturer 星加坡魚尾獅(國際)藥油廠 and 38毫升, matching batch sample 活絡油 HKC-11098. Opened body did not print the HKC number; image filename contained HKC-11098.",
+    "notes": "Official manufacturer site. Unique trademark/name match. Search snippet had shown HKC-11098; opened body did not show that number."
+  },
+  {
+    "brand": "星加坡星標龍吟十八虎",
+    "count": 5,
+    "holders": [
+      ["星加坡魚尾獅(國際)藥油廠", 5]
+    ],
+    "status": "可用",
+    "url": "https://singapore-merlion.com/collections/star-%E6%98%9F%E6%A8%99-%E9%BE%8D%E5%90%9F%E5%8D%81%E5%85%AB%E8%99%8E",
+    "evidence": "Opened 星標 龍吟十八虎 collection listing 鎮痛正黑鬼油、鎮痛紅花油、強力萬應千里追風油、鎮痛活絡油. Opened product page 星標 龍吟十八虎 鎮痛正黑鬼油; body named manufacturer 星加坡魚尾獅(國際)藥油廠. Opened body did not print HKC-11091; image filename contained HKC-11091.",
+    "notes": "Official manufacturer site. Unique trademark/name match to samples 正黑鬼油 HKC-11091、強力萬應千里追風油 HKC-11096、紅花油 HKC-11114. Search snippets had shown those HKC numbers; opened bodies did not show them."
+  },
+  {
+    "brand": "星加坡追風虎標",
+    "count": 5,
+    "holders": [
+      ["星加坡魚尾獅(國際)藥油廠", 5]
+    ],
+    "status": "可用",
+    "url": "https://singapore-merlion.com/products/wind-chasing-tiger-label-thousand-mile-wind-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E8%BF%BD%E9%A2%A8%E8%99%8E%E6%A8%99%E5%8D%83%E9%87%8C%E8%BF%BD%E9%A2%A8%E6%B2%B9",
+    "evidence": "Opened 追風虎標 collection listing 鎮痛黑鬼油、鎮痛紅花油、千里追風油. Opened product page 追風虎標 千里追風油; body named manufacturer 星加坡魚尾獅(國際)藥油廠 and 38毫升, matching batch sample 千里追風油 HKC-11111. Opened body did not print the HKC number; image filename contained HKC-11111.",
+    "notes": "Official manufacturer site. Unique trademark/name match. Search snippet had shown HKC-11111; opened body did not show that number."
+  },
+  {
+    "brand": "南聯",
+    "count": 5,
+    "holders": [
+      ["香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)", 5]
+    ],
+    "status": "可用",
+    "url": "https://www.hungwin.hk/%E5%8D%97%E8%81%AF%E8%BF%BD%E9%A2%A8%E9%80%8F%E9%AA%A8%E4%B8%B8-1x60%E7%B2%92%E8%A3%9D",
+    "evidence": "Opened holder shop homepage and product page 南聯追風透骨丸 (1x60粒裝). Body named brand 南聯 and holder 香港濟眾堂中藥廠(鴻運貿易(國際)有限公司經營), matching batch sample 追風透骨丸 HKC-11544. Opened body did not print HKC-11544. About page names 南聯優質產品系列.",
+    "notes": "Official holder shop. Unique brand/name/holder match. Search snippet had shown HKC-11544; opened body did not show that number. Samples 特效通血丸 and 追風透骨活絡油 were not opened as separate pages."
+  },
+  {
+    "brand": "鳳凰藥業集團",
+    "count": 5,
+    "holders": [
+      ["鳳凰藥業集團香港有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.fohow.com/zh-Hant/",
+    "evidence": "Opened FOHOW / 鳳凰製藥集團 homepage https://www.fohow.com/zh-Hant/ and product pavilion https://www.fohow.com/zh-Hant/products/. Pavilion lists wellness series and FOHOW oral liquid, not HK pCm samples 宮寧康顆粒、雙活止痛酊、複方穿心蓮片.",
+    "notes": "Group site found, but HK registered products were not matched. HK company 鳳凰藥業集團香港有限公司 has no separate product site. Brand/holder boundary with FOHOW needs review."
+  },
+  {
+    "brand": "黃道益",
+    "count": 5,
+    "holders": [
+      ["黃道益活絡油有限公司", 5]
+    ],
+    "status": "可用",
+    "url": "https://www.wongtoyick.com.hk/",
+    "evidence": "Opened official homepage https://www.wongtoyick.com.hk/. Body listed 香港版HKC 中成藥註冊編號 HKC-01668 and holder 黃道益活絡油有限公司. Opened product page https://www.wongtoyick.com.hk/tc/product/ for 黃道益活絡油; that page described functions and usage but did not repeat the HKC number.",
+    "notes": "Homepage reconfirmed HKC-01668. Batch samples are 活絡油(配方 III) HKC-16751、活絡油(配方II) HKC-17520、活絡油(配方 IV) HKC-18001; those formula pages were not listed on the opened site."
+  },
+  {
+    "brand": "余三虎金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop and brand pages. 余三虎金裝萬應 was not listed.",
+    "notes": "Holder site found; this trademark was not located on the shop."
+  }
+]

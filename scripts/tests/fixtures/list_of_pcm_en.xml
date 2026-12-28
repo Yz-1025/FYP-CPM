@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmdListOfProprietaryChineseMedicine>
+  <contents>
+    <pcm productName="YANG YIN QING FEI" productTM="GREAT WALL BRAND" regHolderApplicant="MING WAH (H.K.) ENTERPRISE LIMITED" pcmNo="HKC-00008" first_issue_date="2008-03-31">
+      <dosage_forms>
+        <dosage id="1" dosage_form_id="12" dosage_form="syrup" active_label="ONLY DISPLAYED IN CHINESE VERSION">
+          <packings>
+            <packing id="01" desc="1 bottle per box, 120ml per bottle" />
+          </packings>
+        </dosage>
+      </dosage_forms>
+      <combined_dosage />
+    </pcm>
+    <pcm productName="SAMPLE PILLS" productTM="SAMPLE BRAND" regHolderApplicant="SAMPLE LIMITED" pcmNo="HKC-00009" first_issue_date="2009-01-01">
+      <dosage_forms>
+        <dosage id="1" dosage_form_id="1" dosage_form="pill" active_label="ONLY DISPLAYED IN CHINESE VERSION">
+          <packings>
+            <packing id="01" desc="10 pills per bottle" />
+            <packing id="02" desc="20 pills per bottle" />
+          </packings>
+        </dosage>
+      </dosage_forms>
+      <combined_dosage />
+    </pcm>
+  </contents>
+</cmdListOfProprietaryChineseMedicine>

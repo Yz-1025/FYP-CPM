@@ -1,0 +1,2440 @@
+{
+  "generated_from": "master_classification.json",
+  "note": "本輪暫停長尾抽樣；可用僅表示官方產品頁可對照，非全庫 HKC 核實。",
+  "counts": {
+    "usable_brands": 122,
+    "usable_brand_products": 2280,
+    "usable_holders": 95,
+    "usable_holder_products": 4743,
+    "no_trademark_usable_holders": 32,
+    "no_trademark_usable_products": 804
+  },
+  "brands": [
+    {
+      "brand": "農本方",
+      "count": 385,
+      "url": "https://www.purapharm.com/zh-hant/product/nongs-flu-formula-yin-qiao-san/",
+      "source": "audited",
+      "holders": [
+        [
+          "農本方有限公司",
+          308
+        ],
+        [
+          "培力(香港)健康產品有限公司",
+          35
+        ],
+        [
+          "香港生物科技研究院有限公司",
+          30
+        ],
+        [
+          "科達藥業有限公司",
+          12
+        ]
+      ]
+    },
+    {
+      "brand": "漢立方",
+      "count": 209,
+      "url": "https://www.hftcm.com/product_compound.php",
+      "source": "audited",
+      "holders": [
+        [
+          "漢方醫藥有限公司",
+          209
+        ]
+      ]
+    },
+    {
+      "brand": "海天",
+      "count": 91,
+      "url": "https://www.hoitin2u.com/ht_zh_hk/h0003",
+      "source": "audited",
+      "holders": [
+        [
+          "香港海天濃縮中藥有限公司",
+          91
+        ]
+      ]
+    },
+    {
+      "brand": "海天牌",
+      "count": 74,
+      "url": "https://www.hoitin2u.com/ht_zh_hk/concentrated-chinese-medicine/brands-hoitin",
+      "source": "audited",
+      "holders": [
+        [
+          "香港海天濃縮中藥有限公司",
+          74
+        ]
+      ]
+    },
+    {
+      "brand": "位元堂",
+      "count": 68,
+      "url": "https://www.wyteshop.com/SalePage/Index/517500",
+      "source": "audited",
+      "holders": [
+        [
+          "位元堂藥廠有限公司",
+          68
+        ]
+      ]
+    },
+    {
+      "brand": "林淦生",
+      "count": 65,
+      "url": "https://lamkamsang.com/product/ovarin/",
+      "source": "audited",
+      "holders": [
+        [
+          "歐美製藥廠有限公司",
+          65
+        ]
+      ]
+    },
+    {
+      "brand": "華順",
+      "count": 64,
+      "url": "http://www.wahshunhk.com/Product.aspx",
+      "source": "audited",
+      "holders": [
+        [
+          "華順藥業有限公司",
+          64
+        ]
+      ]
+    },
+    {
+      "brand": "馬百良",
+      "count": 55,
+      "url": "https://www.mapakleung.com/index.php?product_id=140&route=product%2Fproduct",
+      "source": "audited",
+      "holders": [
+        [
+          "馬百良葯廠有限公司",
+          55
+        ]
+      ]
+    },
+    {
+      "brand": "余仁生",
+      "count": 49,
+      "url": "https://shop.euyansang.com.hk/SalePage/Index/2781",
+      "source": "audited",
+      "holders": [
+        [
+          "余仁生(香港)有限公司",
+          48
+        ],
+        [
+          "余仁生藥業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "陳李濟 杏和堂",
+      "count": 48,
+      "url": "https://www.chanlichai.com.hk/index.php?product_id=23&route=product%2Fproduct",
+      "source": "audited",
+      "holders": [
+        [
+          "香港陳李濟藥廠有限公司",
+          48
+        ]
+      ]
+    },
+    {
+      "brand": "濟眾堂",
+      "count": 38,
+      "url": "https://hungwin.hk/%E6%BF%9F%E7%9C%BE%E5%A0%82%E7%89%B9%E6%95%88%E8%BF%BD%E9%A2%A8%E9%80%8F%E9%AA%A8%E4%B8%B8-1x60%E7%B2%92%E8%A3%9D",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          36
+        ],
+        [
+          "鴻運貿易(國際)有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "金鷗牌",
+      "count": 36,
+      "url": "https://winghongmedicine.com/product/%e9%b1%b7%e9%ad%9a%e5%95%86%e6%a8%99%e9%a0%86%e6%b0%a3%e4%b8%b8100%e7%89%87/",
+      "source": "audited",
+      "holders": [
+        [
+          "永康醫藥公司 (冠豐資源有限公司經營)",
+          35
+        ],
+        [
+          "香港忠信製藥廠",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "百痛敵",
+      "count": 35,
+      "url": "https://king-crown.com/product/hkc-10496/",
+      "source": "audited",
+      "holders": [
+        [
+          "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+          34
+        ],
+        [
+          "星加坡南洋製藥廠有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "衍生",
+      "count": 32,
+      "url": "https://www.hinsang.com.hk/products/hin-sang-deluxe-appetizing-tea-granules",
+      "source": "audited",
+      "holders": [
+        [
+          "太和堂製藥(香港)有限公司",
+          32
+        ]
+      ]
+    },
+    {
+      "brand": "濟生堂",
+      "count": 31,
+      "url": "https://www.chaisentomg.com/zh-hant/products/chaisentomg-medicated-chanle-chiu-fung-oil-38ml",
+      "source": "audited",
+      "holders": [
+        [
+          "濟生堂製藥廠有限公司",
+          31
+        ]
+      ]
+    },
+    {
+      "brand": "京都念慈菴",
+      "count": 30,
+      "url": "https://www.ninjiom.com/products/pei-pa-koa-series",
+      "source": "audited",
+      "holders": [
+        [
+          "京都念慈菴總廠有限公司",
+          30
+        ]
+      ]
+    },
+    {
+      "brand": "仁濟堂",
+      "count": 26,
+      "url": "https://lypmedicine.com/product/hkp-01946%ef%bc%bb%e4%bb%81%e6%bf%9f%e5%a0%82%ef%bc%bd%e7%b2%be%e8%a3%bd%e5%bc%b7%e5%8a%9b%e5%a4%a9%e5%96%9c%e4%b8%b8/",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          25
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "寶生堂",
+      "count": 26,
+      "url": "https://www.hungwin.hk/%E5%AF%B6%E7%94%9F%E5%A0%82%E5%89%8D%E5%88%97%E9%9D%88-280-%E7%B2%92%E8%A3%9D",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          25
+        ],
+        [
+          "鴻運貿易(國際)有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "千草堂",
+      "count": 25,
+      "url": "https://www.hkcct.com.hk/products/cct-zhengchangwan",
+      "source": "audited",
+      "holders": [
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          25
+        ]
+      ]
+    },
+    {
+      "brand": "德泰堂",
+      "count": 25,
+      "url": "https://www.takthaitong.com.hk/product_01.html",
+      "source": "audited",
+      "holders": [
+        [
+          "德泰堂中藥廠有限公司",
+          25
+        ]
+      ]
+    },
+    {
+      "brand": "永春堂",
+      "count": 24,
+      "url": "https://lypmedicine.com/product/hkp-14525%ef%bc%bb%e6%b0%b8%e6%98%a5%e5%a0%82%ef%bc%bd%e5%a4%a9%e9%ba%bb%e4%b8%b8/",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          23
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "鴻運",
+      "count": 24,
+      "url": "https://www.hungwin.hk/%E9%B4%BB%E9%81%8B%E7%89%8C%E7%99%BE%E8%8D%89%E6%B2%B9-1x40ml",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          23
+        ],
+        [
+          "鴻運貿易(國際)有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "香港永明製藥",
+      "count": 21,
+      "url": "https://www.wmm.com.hk/products/info.html?id=214",
+      "source": "audited",
+      "holders": [
+        [
+          "永明公司 (永盛國際企業有限公司經營)",
+          21
+        ]
+      ]
+    },
+    {
+      "brand": "珊瑚牌",
+      "count": 20,
+      "url": "http://www.hysan-pharm.com/product.php?CategoryID=9&Language=chi&ProductID=50",
+      "source": "audited",
+      "holders": [
+        [
+          "海山堂藥業有限公司",
+          20
+        ]
+      ]
+    },
+    {
+      "brand": "海山牌",
+      "count": 19,
+      "url": "http://www.hysan-pharm.com/product.php?CategoryID=1&Language=chi&ProductID=7",
+      "source": "audited",
+      "holders": [
+        [
+          "海山堂藥業有限公司",
+          17
+        ],
+        [
+          "何知我製藥廠 (鼎發貿易有限公司經營)",
+          1
+        ],
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "爾康堂",
+      "count": 19,
+      "url": "https://canhealth-pharm.com/3wlpj7JBo1KO?product_id=930&id=84347",
+      "source": "audited",
+      "holders": [
+        [
+          "康溢醫藥有限公司",
+          19
+        ]
+      ]
+    },
+    {
+      "brand": "金蝠牌",
+      "count": 19,
+      "url": "https://king-crown.com/product-category/brand/golden-bat/",
+      "source": "audited",
+      "holders": [
+        [
+          "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+          19
+        ]
+      ]
+    },
+    {
+      "brand": "嶺南",
+      "count": 18,
+      "url": "http://lingnam.hk/index.php/tc/products/lingnam/item/lingnam-5",
+      "source": "audited",
+      "holders": [
+        [
+          "嶺南藥廠(香港)有限公司",
+          18
+        ]
+      ]
+    },
+    {
+      "brand": "怡安堂",
+      "count": 18,
+      "url": "https://www.yeeontong.com.hk/07465",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          18
+        ]
+      ]
+    },
+    {
+      "brand": "恒昌隆",
+      "count": 18,
+      "url": "https://hk-hcl.com/product/燕窩蟲草養陰寶200克裝",
+      "source": "audited",
+      "holders": [
+        [
+          "恒昌隆藥品有限公司",
+          18
+        ]
+      ]
+    },
+    {
+      "brand": "永明製藥",
+      "count": 18,
+      "url": "https://www.wmm.com.hk/products",
+      "source": "audited",
+      "holders": [
+        [
+          "永明公司 (永盛國際企業有限公司經營)",
+          17
+        ],
+        [
+          "華達藥業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "東大",
+      "count": 17,
+      "url": "https://www.chaisentomg.com/products/east-great-cazebo",
+      "source": "audited",
+      "holders": [
+        [
+          "濟生堂製藥廠有限公司",
+          14
+        ],
+        [
+          "東大藥業公司",
+          2
+        ],
+        [
+          "東方國際保健品有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "寶和堂",
+      "count": 16,
+      "url": "https://www.hkpowotong.com/產品目錄",
+      "source": "audited",
+      "holders": [
+        [
+          "寶和堂製藥廠有限公司",
+          15
+        ],
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "金城牌",
+      "count": 16,
+      "url": "https://lypmedicine.com/product/hkp-10556［金城牌］抗骨增生丸",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          14
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ],
+        [
+          "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "長城牌",
+      "count": 16,
+      "url": "https://www.mingwahshop.com/product/長城牌養陰清肺糖漿/",
+      "source": "audited",
+      "holders": [
+        [
+          "明華(香港)企業有限公司",
+          13
+        ],
+        [
+          "美利加藥廠有限公司",
+          1
+        ],
+        [
+          "國源國藥(香港)製藥集團有限公司",
+          1
+        ],
+        [
+          "東信貿易公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "馮榮太",
+      "count": 16,
+      "url": "https://www.wingsundrugfty.com/product/馮榮太萬應骨刺膏",
+      "source": "audited",
+      "holders": [
+        [
+          "香港榮燊製藥廠 (長江貿易公司經營)",
+          16
+        ]
+      ]
+    },
+    {
+      "brand": "同興隆",
+      "count": 15,
+      "url": "https://hungwin.hk/同興隆",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          14
+        ],
+        [
+          "鴻運貿易(國際)有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "永濟堂",
+      "count": 15,
+      "url": "https://lypmedicine.com/product-category/永濟堂/",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          14
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "陳老二",
+      "count": 15,
+      "url": "https://chanloyi.com/product/birds-nest-liver-care-capsule/",
+      "source": "audited",
+      "holders": [
+        [
+          "香港陳老二藥廠有限公司",
+          15
+        ]
+      ]
+    },
+    {
+      "brand": "德國皇",
+      "count": 14,
+      "url": "https://king-crown.com/product/hkc-04314",
+      "source": "audited",
+      "holders": [
+        [
+          "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+          14
+        ]
+      ]
+    },
+    {
+      "brand": "怡安堂星加坡大力猴",
+      "count": 14,
+      "url": "https://www.yeeontong.com.hk/yeeontong-pingonoil",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          14
+        ]
+      ]
+    },
+    {
+      "brand": "真龍",
+      "count": 14,
+      "url": "https://www.chunlung.com/products/真龍骨刺靈油",
+      "source": "audited",
+      "holders": [
+        [
+          "真龍藥業公司",
+          14
+        ]
+      ]
+    },
+    {
+      "brand": "陳李濟  杏和堂",
+      "count": 14,
+      "url": "https://www.chanlichai.com.hk/index.php?product_id=12&route=product%2Fproduct",
+      "source": "audited",
+      "holders": [
+        [
+          "香港陳李濟藥廠有限公司",
+          14
+        ]
+      ]
+    },
+    {
+      "brand": "龍德牌",
+      "count": 14,
+      "url": "https://lypmedicine.com/product/hkp-10559［龍德牌］六味地黃丸",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          13
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "公牛牌",
+      "count": 13,
+      "url": "https://hungwin.hk/%E5%85%AC%E7%89%9B%E7%89%8C%E9%A2%A8%E7%97%9B%E6%B4%BB%E7%B5%A1%E6%AD%A2%E7%97%9B%E8%86%8F-1x10%E7%89%87%E8%A3%9D-2%E7%9B%92",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          10
+        ],
+        [
+          "鴻運貿易(國際)有限公司",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "怡樂堂",
+      "count": 13,
+      "url": "https://www.yeeontong.com.hk/%E6%80%A1%E6%A8%82%E5%A0%82",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          13
+        ]
+      ]
+    },
+    {
+      "brand": "星洲",
+      "count": 12,
+      "url": "https://singaporemedicine.com.hk/product/hkc-01934/",
+      "source": "audited",
+      "holders": [
+        [
+          "星洲藥業",
+          11
+        ],
+        [
+          "浦泰有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "百源堂",
+      "count": 12,
+      "url": "https://www.pakyuentong.com/pills/yeunggonyuen",
+      "source": "audited",
+      "holders": [
+        [
+          "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+          12
+        ]
+      ]
+    },
+    {
+      "brand": "蜈蚣王標蜈蚣王",
+      "count": 12,
+      "url": "https://www.yeeontong.com.hk/ru-wosokoil",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          12
+        ]
+      ]
+    },
+    {
+      "brand": "京壇牌",
+      "count": 11,
+      "url": "https://lypmedicine.com/product/hkp-14553%ef%bc%bb%e4%ba%ac%e5%a3%87%e7%89%8c%ef%bc%bd%e8%8a%b1%e8%9b%87%e8%a7%a3%e7%99%a2%e4%b8%b8/",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          11
+        ]
+      ]
+    },
+    {
+      "brand": "杏明堂",
+      "count": 11,
+      "url": "https://www.hkcct.com.hk/products/hmt-agastachis-pill",
+      "source": "audited",
+      "holders": [
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          11
+        ]
+      ]
+    },
+    {
+      "brand": "真威龍",
+      "count": 11,
+      "url": "http://waifat.com.hk/product_details.php-45.html",
+      "source": "audited",
+      "holders": [
+        [
+          "華星製藥有限公司",
+          11
+        ]
+      ]
+    },
+    {
+      "brand": "笑佛牌",
+      "count": 11,
+      "url": "http://shop.merika.com.hk/index.php?manufacturer_id=10&route=product%2Fmanufacturer%2Finfo",
+      "source": "audited",
+      "holders": [
+        [
+          "美利加藥廠有限公司",
+          8
+        ],
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          2
+        ],
+        [
+          "華達藥業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "黎氏藥業",
+      "count": 11,
+      "url": "https://laismedicine.com/bmhClass/%E7%94%A2%E5%93%81%E7%B0%A1%E4%BB%8B.htm",
+      "source": "audited",
+      "holders": [
+        [
+          "黎昇中藥廠有限公司",
+          11
+        ]
+      ]
+    },
+    {
+      "brand": "何濟公",
+      "count": 10,
+      "url": "https://hochaikung.com.hk/%e4%bd%95%e6%bf%9f%e5%85%ac%e6%9d%9c%e9%b5%91%e6%ad%a2%e5%92%b3%e9%9c%b2/",
+      "source": "audited",
+      "holders": [
+        [
+          "康溢醫藥有限公司",
+          7
+        ],
+        [
+          "歐化藥業(香港)有限公司",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "公益",
+      "count": 10,
+      "url": "http://www.lingnam.hk/index.php/tc/products/koong-yick/item/koungyick-4",
+      "source": "audited",
+      "holders": [
+        [
+          "嶺南藥廠(香港)有限公司",
+          10
+        ]
+      ]
+    },
+    {
+      "brand": "順心堂",
+      "count": 10,
+      "url": "https://www.winghonghk.com/index.php?c=category&id=27",
+      "source": "audited",
+      "holders": [
+        [
+          "香港永康製藥有限公司",
+          10
+        ]
+      ]
+    },
+    {
+      "brand": "南洋星加坡怡樂堂",
+      "count": 9,
+      "url": "https://www.yeeontong.com.hk/yeelok-redoil",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          9
+        ]
+      ]
+    },
+    {
+      "brand": "回春堂",
+      "count": 9,
+      "url": "https://www.hkhuichuntang.com/products/12s-%E5%9B%9E%E6%98%A5%E5%A0%82%E4%BA%94%E5%AF%B6%E6%95%A3",
+      "source": "audited",
+      "holders": [
+        [
+          "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+          6
+        ],
+        [
+          "東方國際保健品有限公司",
+          2
+        ],
+        [
+          "歐化藥業(香港)有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "培力",
+      "count": 9,
+      "url": "https://eshop.purapharm.com/zh-hans/products/liver-formula",
+      "source": "audited",
+      "holders": [
+        [
+          "香港生物科技研究院有限公司",
+          6
+        ],
+        [
+          "科達藥業有限公司",
+          2
+        ],
+        [
+          "培力(香港)健康產品有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "壽康堂",
+      "count": 9,
+      "url": "https://lypmedicine.com/product/hkp-01740%ef%bc%bb%e5%a3%bd%e5%ba%b7%e5%a0%82%ef%bc%bd%e7%b2%be%e8%a3%bd%e5%bc%ba%e5%8a%9b%e5%a4%a9%e5%96%9c%e4%b8%b8/",
+      "source": "audited",
+      "holders": [
+        [
+          "北京製藥廠 (聯益葯業有限公司經營)",
+          8
+        ],
+        [
+          "聯益葯業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "德國草藥",
+      "count": 9,
+      "url": "https://www.hkcct.com.hk/products/ghp-potenzagy",
+      "source": "audited",
+      "holders": [
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          9
+        ]
+      ]
+    },
+    {
+      "brand": "龍虎豹",
+      "count": 9,
+      "url": "https://singaporemedicine.com.hk/product/hkc-01264/",
+      "source": "audited",
+      "holders": [
+        [
+          "星洲藥業",
+          8
+        ],
+        [
+          "華星製藥有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "寶珠牌",
+      "count": 8,
+      "url": "https://www.hungwin.hk/%E5%AF%B6%E7%8F%A0%E7%89%8C%E6%8E%92%E6%AF%92%E7%BE%8E%E9%A1%8F%E5%AF%B6-60%E7%B2%92",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "百草堂有限公司",
+      "count": 8,
+      "url": "https://winsorhealth.com/%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A/",
+      "source": "audited",
+      "holders": [
+        [
+          "百草堂有限公司",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "神威藥業",
+      "count": 8,
+      "url": "https://www.shineway.com.hk/sc/products_dosage.aspx",
+      "source": "audited",
+      "holders": [
+        [
+          "中國神威藥業(香港)有限公司",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "種福堂",
+      "count": 8,
+      "url": "https://www.sinohk.com/product/%e6%a1%82%e6%9e%9d%e8%8c%af%e8%8b%93%e8%86%a0%e5%9b%8a/",
+      "source": "audited",
+      "holders": [
+        [
+          "傲然藥業(香港)有限公司",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "維特健靈",
+      "count": 8,
+      "url": "https://www.vitagreen.com/products/30-21",
+      "source": "audited",
+      "holders": [
+        [
+          "維特健靈大藥廠",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "華觀堂正宗張真人",
+      "count": 8,
+      "url": "https://www.yeeontong.com.hk/index.php?product_id=307&route=product%2Fproduct",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          8
+        ]
+      ]
+    },
+    {
+      "brand": "靈芝堂",
+      "count": 8,
+      "url": "http://shop.merika.com.hk/index.php?product_id=82&route=product%2Fproduct",
+      "source": "audited",
+      "holders": [
+        [
+          "美利加藥廠有限公司",
+          5
+        ],
+        [
+          "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+          1
+        ],
+        [
+          "百健堂製藥(香港)有限公司",
+          1
+        ],
+        [
+          "國源國藥(香港)製藥集團有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "茶花牌",
+      "count": 7,
+      "url": "https://kianhinleong.com.hk/product_details?id=hkc00116-40g",
+      "source": "audited",
+      "holders": [
+        [
+          "建興隆葯業有限公司",
+          7
+        ]
+      ]
+    },
+    {
+      "brand": "金杯牌",
+      "count": 7,
+      "url": "https://www.hungwin.hk/%E9%87%91%E6%9D%AF%E7%89%8C%E7%B4%94%E6%AD%A3%E7%B4%94%E6%AD%A3%E7%8F%8D%E7%8F%A0%E6%9C%AB-6%E5%B0%8F%E7%93%B61%E7%9B%92",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          7
+        ]
+      ]
+    },
+    {
+      "brand": "吉星堂",
+      "count": 6,
+      "url": "https://www.keyspeutic.com/products/strengthening-pills-for-stomach",
+      "source": "audited",
+      "holders": [
+        [
+          "吉星堂有限公司",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "太和洞",
+      "count": 6,
+      "url": "https://www.taiwotung.com/products/%E3%80%90%E5%A4%AA%E5%92%8C%E6%B4%9E%E3%80%91%E8%85%8E%E8%99%A7%E4%B8%B83%E6%A8%BD%E8%A3%9D",
+      "source": "audited",
+      "holders": [
+        [
+          "太和洞藥廠有限公司",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡白虎標青龍白虎十三蛇",
+      "count": 6,
+      "url": "https://singapore-merlion.com/products/white-tiger-label-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E7%99%BD%E8%99%8E%E6%A8%99%E9%9D%92%E9%BE%8D%E7%99%BD%E8%99%8E%E5%8D%81%E4%B8%89%E8%9B%87%E6%B4%BB%E7%B5%A1%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡魚尾獅",
+      "count": 6,
+      "url": "https://singapore-merlion.com/products/merlion-label-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E9%AD%9A%E5%B0%BE%E7%8D%85%E6%B4%BB%E7%B5%A1%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡龍王標",
+      "count": 6,
+      "url": "https://singapore-merlion.com/products/dragon-king-label-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E9%BE%8D%E7%8E%8B%E6%A8%99%E6%B4%BB%E7%B5%A1%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "東健牌",
+      "count": 6,
+      "url": "http://tongune.com/index.php/r-202.html",
+      "source": "audited",
+      "holders": [
+        [
+          "東衍(香港)有限公司",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "綠養坊",
+      "count": 6,
+      "url": "https://www.nutrigreen.com/products/liver",
+      "source": "audited",
+      "holders": [
+        [
+          "香港生物科技研究院有限公司",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "美國寶",
+      "count": 6,
+      "url": "https://king-crown.com/product-category/brand/usa-pool/",
+      "source": "audited",
+      "holders": [
+        [
+          "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+          6
+        ]
+      ]
+    },
+    {
+      "brand": "虎",
+      "count": 6,
+      "url": "https://www.tigerbalm.com/hk/product/tiger-balm-white-ointment/",
+      "source": "audited",
+      "holders": [
+        [
+          "虎豹兄弟國際(香港)有限公司",
+          4
+        ],
+        [
+          "虎標萬金油(香港)有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "南聯",
+      "count": 5,
+      "url": "https://www.hungwin.hk/%E5%8D%97%E8%81%AF%E8%BF%BD%E9%A2%A8%E9%80%8F%E9%AA%A8%E4%B8%B8-1x60%E7%B2%92%E8%A3%9D",
+      "source": "audited",
+      "holders": [
+        [
+          "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡星標龍吟十八虎",
+      "count": 5,
+      "url": "https://singapore-merlion.com/collections/star-%E6%98%9F%E6%A8%99-%E9%BE%8D%E5%90%9F%E5%8D%81%E5%85%AB%E8%99%8E",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡虎王標龍騰虎躍十三蛇",
+      "count": 5,
+      "url": "https://singapore-merlion.com/collections/%E8%99%8E%E7%8E%8B%E6%A8%99",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡追風虎標",
+      "count": 5,
+      "url": "https://singapore-merlion.com/products/wind-chasing-tiger-label-thousand-mile-wind-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E8%BF%BD%E9%A2%A8%E8%99%8E%E6%A8%99%E5%8D%83%E9%87%8C%E8%BF%BD%E9%A2%A8%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "永明",
+      "count": 5,
+      "url": "https://wmm.com.hk/products?id=108",
+      "source": "audited",
+      "holders": [
+        [
+          "永明公司 (永盛國際企業有限公司經營)",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "獅馬龍",
+      "count": 5,
+      "url": "https://shimalong.hk/portfolio/smlslqfy",
+      "source": "audited",
+      "holders": [
+        [
+          "英吉利製葯廠有限公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "白猴牌",
+      "count": 5,
+      "url": "https://www.chunlung.com/products/%E7%99%BD%E7%8C%B4%E7%89%8C%E8%A1%80%E7%AB%AD%E7%B3%BB%E5%88%97%E6%B4%BB%E7%B5%A1%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "真龍藥業公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "萬壽商標",
+      "count": 5,
+      "url": "https://www.hkhuichuntang.com/products/10s-wan-shou-bo-ying-dan",
+      "source": "audited",
+      "holders": [
+        [
+          "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "金虎頭",
+      "count": 5,
+      "url": "https://singaporemedicine.com.hk/product/hkc-04461/",
+      "source": "audited",
+      "holders": [
+        [
+          "星洲藥業",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "馬世良堂",
+      "count": 5,
+      "url": "https://masaileungtong.hk/",
+      "source": "audited",
+      "holders": [
+        [
+          "香港馬世良堂製藥有限公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "馬克博士",
+      "count": 5,
+      "url": "https://hungwin.hk/%E5%BE%B7%E5%9C%8B%E5%88%A9%E8%86%BD%E7%B4%A0-1x60%E7%B2%92%E8%A3%9D",
+      "source": "audited",
+      "holders": [
+        [
+          "鴻運貿易(國際)有限公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "黃道益",
+      "count": 5,
+      "url": "https://www.wongtoyick.com.hk/",
+      "source": "audited",
+      "holders": [
+        [
+          "黃道益活絡油有限公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "黃飛鴻",
+      "count": 5,
+      "url": "http://shop.merika.com.hk/index.php?manufacturer_id=15&route=product%2Fmanufacturer%2Finfo",
+      "source": "audited",
+      "holders": [
+        [
+          "美利加藥廠有限公司",
+          5
+        ]
+      ]
+    },
+    {
+      "brand": "克療痰",
+      "count": 4,
+      "url": "https://www.chaisentomg.com/zh-hant/products/hak-liu-tam-convenient-30-packs",
+      "source": "audited",
+      "holders": [
+        [
+          "濟生堂製藥廠有限公司",
+          4
+        ]
+      ]
+    },
+    {
+      "brand": "學者靈芝",
+      "count": 4,
+      "url": "https://shop.wellsoon.hk/collections/學者靈芝",
+      "source": "extra",
+      "holders": [
+        [
+          "和順堂(國際)醫藥有限公司",
+          4
+        ]
+      ]
+    },
+    {
+      "brand": "漢生堂",
+      "count": 4,
+      "url": "https://www.hanshengtang.com/%E7%94%A2%E5%93%81",
+      "source": "extra",
+      "holders": [
+        [
+          "漢生堂藥業有限公司",
+          4
+        ]
+      ]
+    },
+    {
+      "brand": "雷春堂",
+      "count": 4,
+      "url": "https://www.yeeontong.com.hk/yeeontong-product",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          4
+        ]
+      ]
+    },
+    {
+      "brand": "南山堂",
+      "count": 3,
+      "url": "https://www.namshantong.com.hk/medicines",
+      "source": "extra",
+      "holders": [
+        [
+          "南山堂中醫跌打",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "南洋星加坡誠濟堂",
+      "count": 3,
+      "url": "https://singapore-merlion.com/products/shing-chai-tong-label-hua-tuo-medicated-oil-%E5%8D%97%E6%B4%8B%E6%98%9F%E5%8A%A0%E5%9D%A1%E8%AA%A0%E6%BF%9F%E5%A0%82%E6%95%91%E6%80%A5%E5%8D%83%E9%87%8C%E8%8F%AF%E9%99%80%E6%B2%B9",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "天字牌",
+      "count": 3,
+      "url": "https://www.pakyuentong.com/liniment/hungfayau",
+      "source": "audited",
+      "holders": [
+        [
+          "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "班中八和堂",
+      "count": 3,
+      "url": "https://pcpwt.store/shop/",
+      "source": "extra",
+      "holders": [
+        [
+          "班中八和堂(香港)有限公司",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "羚羊牌",
+      "count": 3,
+      "url": "https://www.hkhuichuntang.com/products/10s-%E7%BE%9A%E7%BE%8A%E7%89%8C%E6%A5%B5%E5%93%81%E7%8F%8D%E7%8F%A0%E6%9C%AB",
+      "source": "audited",
+      "holders": [
+        [
+          "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "茂隆",
+      "count": 3,
+      "url": "http://www.lingnam.hk/index.php/tc/products/mau-lung/item/ml-1",
+      "source": "audited",
+      "holders": [
+        [
+          "嶺南藥廠(香港)有限公司",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "協通事業",
+      "count": 2,
+      "url": "https://kyotsujigyo.net/products/vitalifex",
+      "source": "audited",
+      "holders": [
+        [
+          "協通事業有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "南洋星加坡雙虎標",
+      "count": 2,
+      "url": "https://singapore-merlion.com/search?q=%E9%9B%99%E8%99%8E%E6%A8%99",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "唐太宗",
+      "count": 2,
+      "url": "https://www.tongtaichung.com.hk/",
+      "source": "extra",
+      "holders": [
+        [
+          "歐化藥業(香港)有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "姑嫂牌",
+      "count": 2,
+      "url": "http://www.tstmc.com.hk/product.php?ID=4",
+      "source": "audited",
+      "holders": [
+        [
+          "香港天壽堂藥行有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "平安",
+      "count": 2,
+      "url": "https://pingonointment.net/",
+      "source": "audited",
+      "holders": [
+        [
+          "平安膏有限公司",
+          1
+        ],
+        [
+          "東方國際保健品有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "日本威力",
+      "count": 2,
+      "url": "https://www.yeeontong.com.hk/Medicine",
+      "source": "audited",
+      "holders": [
+        [
+          "順升實業有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡千里虎標",
+      "count": 2,
+      "url": "https://singapore-merlion.com/search?q=千里虎",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "星加坡江師父",
+      "count": 2,
+      "url": "https://singapore-merlion.com/search?q=江師父",
+      "source": "audited",
+      "holders": [
+        [
+          "星加坡魚尾獅(國際)藥油廠",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "林利源",
+      "count": 2,
+      "url": "https://www.pakyuentong.com/powder/boyingdan",
+      "source": "audited",
+      "holders": [
+        [
+          "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "正安堂",
+      "count": 2,
+      "url": "https://chingontong.com/product1.html",
+      "source": "extra",
+      "holders": [
+        [
+          "香港正安堂藥廠有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "百源堂/葉天士",
+      "count": 2,
+      "url": "https://www.pakyuentong.com/liniment/gampaiyau",
+      "source": "audited",
+      "holders": [
+        [
+          "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "虎標",
+      "count": 2,
+      "url": "https://www.tigerbalm.com/hk/product/",
+      "source": "audited",
+      "holders": [
+        [
+          "虎豹兄弟國際(香港)有限公司",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "健絡通",
+      "count": 1,
+      "url": "https://herbalgy.com/",
+      "source": "extra",
+      "holders": [
+        [
+          "黃氏國際藥業有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "大佛喉露",
+      "count": 1,
+      "url": "https://megahong.com.hk/products.php",
+      "source": "extra",
+      "holders": [
+        [
+          "美加康醫藥保健公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "大佛水",
+      "count": 1,
+      "url": "https://megahong.com.hk/products.php",
+      "source": "extra",
+      "holders": [
+        [
+          "美加康醫藥保健公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "潘高壽",
+      "count": 1,
+      "url": "http://pgshk.com/tc/product.php",
+      "source": "extra",
+      "holders": [
+        [
+          "潘高壽",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "目經",
+      "count": 1,
+      "url": "https://www.thshkshop.com/%E7%9B%AE%E7%B6%93%E7%9C%BC%E8%97%A5%E6%B0%B4",
+      "source": "extra",
+      "holders": [
+        [
+          "瑞士綠寶大藥廠有限公司",
+          1
+        ]
+      ]
+    },
+    {
+      "brand": "飛鷹",
+      "count": 1,
+      "url": "https://www.eaglemedicatedoil.com.hk/",
+      "source": "extra",
+      "holders": [
+        [
+          "景豐香港貿易有限公司",
+          1
+        ]
+      ]
+    }
+  ],
+  "holders": [
+    {
+      "holder": "順升實業有限公司",
+      "count": 533,
+      "url": "https://www.yeeontong.com.hk/",
+      "evidence": "怡安堂官方網店可打開，有產品頁。"
+    },
+    {
+      "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+      "count": 391,
+      "url": "https://hungwin.hk/",
+      "evidence": "鴻運／濟眾堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "星洲藥業",
+      "count": 374,
+      "url": "https://singaporemedicine.com.hk/",
+      "evidence": "星洲藥業官網可打開，有產品頁。"
+    },
+    {
+      "holder": "北京製藥廠 (聯益葯業有限公司經營)",
+      "count": 344,
+      "url": "https://lypmedicine.com/shop/",
+      "evidence": "聯益藥業商店可打開，有產品頁。"
+    },
+    {
+      "holder": "農本方有限公司",
+      "count": 312,
+      "url": "https://eshop.purapharm.com/",
+      "evidence": "培力官方網店可打開，有農本方產品頁。"
+    },
+    {
+      "holder": "美利加藥廠有限公司",
+      "count": 275,
+      "url": "http://shop.merika.com.hk/",
+      "evidence": "美利加商店可打開，有部分品牌目錄。"
+    },
+    {
+      "holder": "康溢醫藥有限公司",
+      "count": 230,
+      "url": "https://canhealth-pharm.com/products.html",
+      "evidence": "康溢官網可打開爾康堂產品頁。"
+    },
+    {
+      "holder": "漢方醫藥有限公司",
+      "count": 209,
+      "url": "https://www.hftcm.com/",
+      "evidence": "漢立方官網產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "永明公司 (永盛國際企業有限公司經營)",
+      "count": 184,
+      "url": "https://www.wmm.com.hk/products",
+      "evidence": "永明官網產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "香港海天濃縮中藥有限公司",
+      "count": 166,
+      "url": "https://www.hoitin2u.com/",
+      "evidence": "海天官網可打開，產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "太和堂製藥(香港)有限公司",
+      "count": 127,
+      "url": "https://www.hinsang.com.hk/",
+      "evidence": "衍生官網可打開，有產品頁。"
+    },
+    {
+      "holder": "鴻運貿易(國際)有限公司",
+      "count": 126,
+      "url": "https://hungwin.hk/",
+      "evidence": "鴻運官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+      "count": 122,
+      "url": "https://www.hkcct.com.hk/",
+      "evidence": "千草堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+      "count": 107,
+      "url": "https://www.hkhuichuntang.com/",
+      "evidence": "回春堂網店可打開，有產品頁。"
+    },
+    {
+      "holder": "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+      "count": 79,
+      "url": "https://king-crown.com/",
+      "evidence": "皇冠官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港生物科技研究院有限公司",
+      "count": 77,
+      "url": "https://www.nutrigreen.com/",
+      "evidence": "綠養坊官網可打開，有產品頁。"
+    },
+    {
+      "holder": "位元堂藥廠有限公司",
+      "count": 68,
+      "url": "https://www.wyteshop.com/",
+      "evidence": "位元堂網店產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "歐美製藥廠有限公司",
+      "count": 65,
+      "url": "https://lamkamsang.com/",
+      "evidence": "林淦生官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港陳李濟藥廠有限公司",
+      "count": 62,
+      "url": "https://www.chanlichai.com.hk/",
+      "evidence": "香港陳李濟官網可打開，有產品頁。"
+    },
+    {
+      "holder": "培力(香港)健康產品有限公司",
+      "count": 56,
+      "url": "https://eshop.purapharm.com/",
+      "evidence": "培力官方網店可打開。"
+    },
+    {
+      "holder": "維特健靈大藥廠",
+      "count": 55,
+      "url": "https://www.vitagreen.com/",
+      "evidence": "維特健靈官網可打開，有產品頁。"
+    },
+    {
+      "holder": "馬百良葯廠有限公司",
+      "count": 55,
+      "url": "https://www.mapakleung.com/",
+      "evidence": "馬百良官網可打開，有產品頁。"
+    },
+    {
+      "holder": "星加坡魚尾獅(國際)藥油廠",
+      "count": 52,
+      "url": "https://singapore-merlion.com/",
+      "evidence": "魚尾獅官網可打開，有中成藥註冊產品目錄。"
+    },
+    {
+      "holder": "余仁生(香港)有限公司",
+      "count": 51,
+      "url": "https://shop.euyansang.com.hk/",
+      "evidence": "余仁生網店可打開，有產品頁。"
+    },
+    {
+      "holder": "濟生堂製藥廠有限公司",
+      "count": 50,
+      "url": "https://www.chaisentomg.com/",
+      "evidence": "濟生堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "海山堂藥業有限公司",
+      "count": 47,
+      "url": "http://www.hysan-pharm.com/",
+      "evidence": "海山堂官網可打開，有產品目錄。"
+    },
+    {
+      "holder": "嶺南藥廠(香港)有限公司",
+      "count": 45,
+      "url": "http://www.lingnam.hk/",
+      "evidence": "嶺南官網可打開，有產品頁。"
+    },
+    {
+      "holder": "永康醫藥公司 (冠豐資源有限公司經營)",
+      "count": 35,
+      "url": "https://winghongmedicine.com/",
+      "evidence": "永康醫藥官網可打開，有產品目錄。"
+    },
+    {
+      "holder": "北京同仁堂國藥有限公司",
+      "count": 32,
+      "url": "https://eshop.tongrentangcm.com/",
+      "evidence": "同仁堂國藥網店可打開，有產品頁。"
+    },
+    {
+      "holder": "京都念慈菴總廠有限公司",
+      "count": 31,
+      "url": "https://www.ninjiom.com/",
+      "evidence": "念慈菴官網可打開，有產品系列頁。"
+    },
+    {
+      "holder": "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+      "count": 26,
+      "url": "https://www.pakyuentong.com/",
+      "evidence": "百源堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "德泰堂中藥廠有限公司",
+      "count": 25,
+      "url": "https://www.takthaitong.com.hk/",
+      "evidence": "德泰堂官網產品頁可打開。"
+    },
+    {
+      "holder": "真龍藥業公司",
+      "count": 25,
+      "url": "https://www.chunlung.com/",
+      "evidence": "真龍官網可打開，有產品頁。"
+    },
+    {
+      "holder": "恒昌隆藥品有限公司",
+      "count": 18,
+      "url": "https://hk-hcl.com/",
+      "evidence": "恒昌隆網店可打開，有產品頁。"
+    },
+    {
+      "holder": "李衆勝堂(集團)有限公司",
+      "count": 16,
+      "url": "https://pochaipills.com/",
+      "evidence": "保濟丸官網品質保證頁可讀到 HKC-00232。"
+    },
+    {
+      "holder": "聯益葯業有限公司",
+      "count": 16,
+      "url": "https://lypmedicine.com/shop/",
+      "evidence": "聯益商店可打開。"
+    },
+    {
+      "holder": "香港榮燊製藥廠 (長江貿易公司經營)",
+      "count": 16,
+      "url": "https://www.wingsundrugfty.com/",
+      "evidence": "馮榮太／榮燊官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港永康製藥有限公司",
+      "count": 16,
+      "url": "https://www.winghonghk.com/",
+      "evidence": "永康製藥官網可打開，有順心堂目錄。"
+    },
+    {
+      "holder": "寶和堂製藥廠有限公司",
+      "count": 15,
+      "url": "https://www.hkpowotong.com/",
+      "evidence": "寶和堂官網可打開，產品目錄有 HKC。"
+    },
+    {
+      "holder": "明華(香港)企業有限公司",
+      "count": 15,
+      "url": "https://www.mingwahshop.com/",
+      "evidence": "明華網店可打開，長城牌產品頁可讀到註冊編號。"
+    },
+    {
+      "holder": "香港陳老二藥廠有限公司",
+      "count": 15,
+      "url": "https://chanloyi.com/",
+      "evidence": "陳老二官網可打開，有產品頁。"
+    },
+    {
+      "holder": "和興白花油藥廠有限公司",
+      "count": 13,
+      "url": "https://www.whiteflower.com/",
+      "evidence": "白花油官網與網店可打開，有產品頁。"
+    },
+    {
+      "holder": "黎昇中藥廠有限公司",
+      "count": 11,
+      "url": "https://laismedicine.com/",
+      "evidence": "黎氏藥業官網產品頁可讀到 HKC-00266。"
+    },
+    {
+      "holder": "英吉利製葯廠有限公司",
+      "count": 10,
+      "url": "https://shimalong.hk/",
+      "evidence": "獅馬龍官網可打開，有產品頁。"
+    },
+    {
+      "holder": "健絡通藥業有限公司",
+      "count": 9,
+      "url": "https://herbalgy.com/",
+      "evidence": "健絡通官網可打開，有產品頁。"
+    },
+    {
+      "holder": "中國神威藥業(香港)有限公司",
+      "count": 8,
+      "url": "https://www.shineway.com.hk/",
+      "evidence": "神威香港網站可打開，有產品目錄。"
+    },
+    {
+      "holder": "傲然藥業(香港)有限公司",
+      "count": 8,
+      "url": "https://www.sinohk.com/",
+      "evidence": "中港醫藥／種福堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "建興隆葯業有限公司",
+      "count": 8,
+      "url": "https://kianhinleong.com.hk/",
+      "evidence": "建興隆官網可打開，有茶花牌產品頁。"
+    },
+    {
+      "holder": "百草堂有限公司",
+      "count": 8,
+      "url": "https://winsorhealth.com/",
+      "evidence": "百草堂有限公司官網可打開，有產品頁。"
+    },
+    {
+      "holder": "黃道益活絡油有限公司",
+      "count": 7,
+      "url": "https://www.wongtoyick.com.hk/",
+      "evidence": "官網可讀到 HKC-01668。"
+    },
+    {
+      "holder": "吉星堂有限公司",
+      "count": 6,
+      "url": "https://www.keyspeutic.com/",
+      "evidence": "吉星堂官網可打開，產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "太和洞藥廠有限公司",
+      "count": 6,
+      "url": "https://www.taiwotung.com/",
+      "evidence": "太和洞官網可打開，有產品頁。"
+    },
+    {
+      "holder": "東衍(香港)有限公司",
+      "count": 6,
+      "url": "http://tongune.com/",
+      "evidence": "東健牌官網可打開，有產品頁。"
+    },
+    {
+      "holder": "虎豹兄弟國際(香港)有限公司",
+      "count": 6,
+      "url": "https://www.tigerbalm.com/hk/",
+      "evidence": "虎標香港官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港紫花油大藥廠有限公司",
+      "count": 6,
+      "url": "https://www.hkzihua.com/",
+      "evidence": "紫花油官網可打開。"
+    },
+    {
+      "holder": "和順堂(國際)醫藥有限公司",
+      "count": 4,
+      "url": "https://shop.wellsoon.hk/",
+      "evidence": "搜尋「和順堂(國際)醫藥有限公司 學者靈芝 香港 官網」，找到 wellsoon.hk 及 shop.wellsoon.hk。已打開聯絡頁：寫明和順堂（國際）醫藥有限公司。已打開純靈芝孢子粉、純靈芝孢子油、靈芝精華、紫雲赤芝精華產品頁，品名與庫內 all_names 一致。產品頁未見 HKC 編號，但品名獨特可對上。"
+    },
+    {
+      "holder": "國際製藥廠有限公司",
+      "count": 4,
+      "url": "http://www.nationalpharma.com/product_list.php?tid=2",
+      "evidence": "搜尋「國際製藥廠有限公司 香港 強力安拿痛靈清香膏 官網」，找到 www.nationalpharma.com。已打開產品列表：強力安拿痛靈清香膏 H.K.REG.NO: HKP-12408、消百痛强力摩擦膏 HKP-12411、舒百痛强力摩擦膏 HKP-12412、安舒適平安膏 HKP-12413。編號數字與庫內 HKC-12408 / 12411 / 12412 / 12413 一致。已打開強力安拿痛靈清香膏詳情頁。"
+    },
+    {
+      "holder": "德翰貿易有限公司",
+      "count": 4,
+      "url": "https://www.teckaun.hk/",
+      "evidence": "搜尋「德翰貿易有限公司 香港 德安涼茶丸 官網」，找到 www.teckaun.hk。已打開首頁：寫明港澳總代理德翰貿易有限公司，產品表列出德安風痧濟急丸 HKC-03014、益安百中風痧丸 HKC-03013、德安涼茶丸 HKC-03012、德安肚痛疴嘔散 HKC-03016，與庫內四條記錄一致。"
+    },
+    {
+      "holder": "漢生堂藥業有限公司",
+      "count": 4,
+      "url": "https://www.hanshengtang.com/",
+      "evidence": "搜尋「漢生堂藥業有限公司 香港 資癸元陽 官網」，找到 www.hanshengtang.com。香港品牌發展局頁亦列出該網址。已打開首頁及中成藥產品頁：資癸女貞、資癸元陽、滋陰榮顏、養精壯本，與庫內 all_names 完全一致。頁面寫明漢生堂藥業有限公司在香港製造。產品頁未見 HKC，但四個品名獨特可對上。資癸元陽詳情頁 WebFetch 曾返回 301，改以首頁與產品列表核實。"
+    },
+    {
+      "holder": "南山堂中醫跌打",
+      "count": 3,
+      "url": "https://www.namshantong.com.hk/",
+      "evidence": "搜尋「南山堂中醫跌打 香港 南山堂仙翁油 官網」，找到 www.namshantong.com.hk。已打開首頁、註冊中成藥頁及仙翁油產品頁。藥品頁列出江志雄防炎解毒茶、仙翁牌藥浸靈 HKP-07955、南山堂仙翁油。搜尋摘要產品頁寫仙翁油 HKP-07953。編號數字與庫內 HKC-07953 / 07954 / 07955 對應。庫內茶品名為江志雄防感解毒茶，官網寫防炎解毒茶，主產品仙翁油與藥浸靈可對上。"
+    },
+    {
+      "holder": "班中八和堂(香港)有限公司",
+      "count": 3,
+      "url": "https://pcpwt.store/",
+      "evidence": "搜尋「班中八和堂(香港)有限公司 撻爛枱跌打丸 官網」。香港品牌發展局列出 www.panchungpatwotong.com；另有網店 pcpwt.store。panchungpatwotong.com WebFetch 為需 JavaScript 的空頁。已打開 pcpwt.store 首頁及救急華陀油 50ml 產品頁：首頁寫明班中八和堂(香港)有限公司，並印中成藥註冊編號 HKC-08999，與庫內救急華陀油一致。"
+    },
+    {
+      "holder": "協通事業有限公司",
+      "count": 2,
+      "url": "https://kyotsujigyo.net/products/vitalifex",
+      "evidence": "Searched 協通事業有限公司 肝腎力 養肝力 香港 官網. Opened kyotsujigyo.net product pages and vitalifex.com. 肝腎力 page shows 香港註冊中成藥編號 HKC-18123. 養肝力 page shows HKC-18124. Site names 協通事業 / Kyotsujigyo Ltd."
+    },
+    {
+      "holder": "山洋企業有限公司",
+      "count": 2,
+      "url": "https://sealand-hk.com/shop/",
+      "evidence": "Searched 山洋企業有限公司 慶康 雲芝糖肽精華 香港 官網. Opened sealand-hk.com homepage, shop, and contact page. Contact page names Sealand Enterprises Ltd. Shop lists 雲芝糖肽PSP精華 60/300粒, matching 雲芝糖肽精華 and pack sizes. Homepage snippet mentioned HKC-07947 for the 保健 line; fetched shop body did not print HKC-16425."
+    },
+    {
+      "holder": "平安膏有限公司",
+      "count": 2,
+      "url": "https://pingonointment.net/",
+      "evidence": "鄒健平安膏官網可讀到 HKC-00009。"
+    },
+    {
+      "holder": "東大藥業公司",
+      "count": 2,
+      "url": "https://www.chaisentomg.com/products/east-great-menthol-ointment",
+      "evidence": "Searched 東大藥業公司 東大強力薄荷膏 香港 官網 and EAST GREAT MENTHOL OINTMENT chaisentomg HKC. Opened chaisentomg.com and the menthol ointment product page. About page says 濟生堂 was formerly 東大藥業公司. Product page shows Registration Number HKC-10851, 85g, matching 東大強力薄荷膏."
+    },
+    {
+      "holder": "潘高壽",
+      "count": 2,
+      "url": "http://pgshk.com/",
+      "evidence": "潘高壽香港官網可打開，有產品頁。"
+    },
+    {
+      "holder": "美加康醫藥保健公司",
+      "count": 2,
+      "url": "https://megahong.com.hk/products.php",
+      "evidence": "Searched 美加康醫藥保健公司 大佛喉露 香港 官網 and 大佛喉露 HKC-07183. Opened https://megahong.com.hk/products.php. Page is titled 美加康醫藥保健公司 and lists 大佛水 and 大佛喉露 with 香港衛生署中成藥註冊編號 HKC-07184 and HKC-07183."
+    },
+    {
+      "holder": "虎標萬金油(香港)有限公司",
+      "count": 2,
+      "url": "https://www.tigerbalm.com/hk/",
+      "evidence": "虎標香港官網可打開。"
+    },
+    {
+      "holder": "香港吳錫奎日本整脊醫藥學會有限公司",
+      "count": 2,
+      "url": "https://www.ngshekkwai.com/neck-comfort",
+      "evidence": "Searched 香港吳錫奎日本整脊醫藥學會 皇城牌 頸適安 官網. Opened https://www.ngshekkwai.com/ and /neck-comfort. Site names 香港吳錫奎日本整脊醫藥學會有限公司 and products 羓雞丸及頸適安. Neck-comfort page shows HKP-02369, matching sample HKC-02369."
+    },
+    {
+      "holder": "香港天壽堂藥行有限公司",
+      "count": 2,
+      "url": "http://www.tstmc.com.hk/product.php?ID=4",
+      "evidence": "Searched 香港天壽堂藥行有限公司 姑嫂牌 調經姑嫂丸 官網 and 天壽堂健腎丸 HKC-00964 tstmc.com.hk. Opened http://www.tstmc.com.hk/, product.php?ID=4 and ID=5. Official holder site. Detail pages name 天壽堂調經姑嫂丸 and 天壽堂姑嫂牌健腎丸. Search snippet for ID=4 showed HKC-00965, but the fetched body did not print the HKC number."
+    },
+    {
+      "holder": "香港正安堂藥廠有限公司",
+      "count": 2,
+      "url": "https://chingontong.com/",
+      "evidence": "正安堂官網產品頁可讀到 HKC-00011。"
+    },
+    {
+      "holder": "骨科三王牌研究製藥有限公司",
+      "count": 2,
+      "url": "https://triplekings.com.hk/product.htm",
+      "evidence": "Searched 骨科三王牌研究製藥有限公司 舊患骨刺王 官網. WebFetch of product.htm dropped the connection. Browser opened https://triplekings.com.hk/ and /product.htm. Official holder site. Catalog names 舊患骨刺王 and 新傷跌打王 with ingredients matching the samples. HKC numbers were not printed on the product page."
+    },
+    {
+      "holder": "龍發製藥(香港)有限公司",
+      "count": 2,
+      "url": "https://www.longfar.com.hk/products/beauty--healthy",
+      "evidence": "Searched 龍發製藥(香港)有限公司 排毒美顏寶 官網. First WebFetch of longfar.com.hk returned 500 and browser connection closed; retry of https://www.longfar.com.hk/ succeeded. Opened product page Beauty & Healthy, which states Transitional Reg. No. HKC-02573, matching 排毒美顏寶."
+    },
+    {
+      "holder": "余仁生藥業有限公司",
+      "count": 1,
+      "url": "https://shop.euyansang.com.hk/",
+      "evidence": "余仁生網店可打開。"
+    },
+    {
+      "holder": "保滋堂潘務菴",
+      "count": 1,
+      "url": "https://www.pochetong.com/products/xilie/bazhu_baodan_542419.html",
+      "evidence": "Searched 保滋堂潘務菴 保嬰丹 香港 官網. Opened https://www.pochetong.com/ and product pages. First fetch of bazhu_baodan_542419.html returned 500; retry succeeded. Pages are 保滋堂潘務菴有限公司, product 【八寶珠珀保嬰丹】, packing 每盒6袋 or 10袋. Search snippets showed HKP-03737 / HKC-03737, but the fetched page bodies this time did not print the number. Database name is 保嬰丹, brand 八寶珠珀保嬰丹, HKC-03737."
+    },
+    {
+      "holder": "利來藥業有限公司",
+      "count": 1,
+      "url": "https://loyaladv.com.hk/product_cat.php",
+      "evidence": "Searched 利來藥業有限公司 特靈辣椒膠布 香港 and site:loyaladv.com.hk. Opened loyaladv.com.hk homepage and product_cat.php. Official holder site. Catalog lists 特靈辣椒膠布 under 藥膏膠布. HKC-00154 was not printed on the catalog page."
+    },
+    {
+      "holder": "加聯國際有限公司",
+      "count": 1,
+      "url": "https://www.canited.com/zh/%e6%97%a5%e7%94%a2%e7%89%8c%e7%b4%94%e9%9d%88%e8%8a%9d/",
+      "evidence": "Searched 加聯國際有限公司 日產牌純靈芝 香港 官網. Opened https://www.canited.com/zh/日產牌純靈芝/. Page identifies 加聯國際 and 日產牌純靈芝（丸裝）, Hong Kong version ingredients, 每盒50包每包2粒. HKC-03560 was not printed on this page. japanesereishi.hk returned 403 and was not retried per tool limit; nipponkendai.com timed out. Search snippet of nipponkendai showed HKC-03560, but that number was not read from an opened page body."
+    },
+    {
+      "holder": "呂偉佳傷科通絡油有限公司",
+      "count": 1,
+      "url": "http://luiwaikaiherbaloil.com.hk/product.php",
+      "evidence": "Searched 呂偉佳傷科通絡油有限公司 通絡油 香港 官網. Opened http://luiwaikaiherbaloil.com.hk/product.php. Official site 呂偉佳傷科通絡油 describes the oil, usage and company. Search snippet of news.php showed H.K. REG: HKP-11624 and 呂偉佳傷科通絡油有限公司; the fetched product page itself did not print HKC-11624. Unique brand/product name matches the database record 通絡油 / 呂偉佳."
+    },
+    {
+      "holder": "寶人和五寶油葯酒廠",
+      "count": 1,
+      "url": "https://poyanwoo.com.hk/products.php",
+      "evidence": "Searched 寶人和五寶油葯酒廠 五寶油 香港 官網. Opened poyanwoo.com.hk and products.php. Official factory site. Product page states 寶人和五寶油 has 中成藥註冊編號 HKC-00141."
+    },
+    {
+      "holder": "寶芝堂藥業公司",
+      "count": 1,
+      "url": "https://www.bzt.com.hk/product-page/%E6%B4%BB%E7%B5%A1%E8%B7%8C%E6%89%93%E9%85%92-1%E6%94%AF%E8%A3%9D-1",
+      "evidence": "搜尋「寶芝堂藥業公司 香港 活絡跌打酒 官網」。打開 bzt.com.hk 產品頁，公司為寶芝堂藥業公司，產品名活絡跌打酒，包裝每瓶60毫升，與資料庫名稱、商標寶芝堂及公開包裝規格相符。頁面未印 HKC-18154，但產品名、品牌與持有人可唯一對上。"
+    },
+    {
+      "holder": "川豐公司",
+      "count": 1,
+      "url": "https://chinhonghk.com/",
+      "evidence": "Searched 川豐公司 甘桔喉糖片 香港 官網. Opened https://chinhonghk.com/. Site title CHIN HONG & CO. 川豐公司, text 川豐甘桔喉糖片 泰國GMP藥廠製造 香港註冊中成藥, contact WhatsApp/email. Fetched page image filename includes HKC-01632. Unique product name matches the database record."
+    },
+    {
+      "holder": "德榮藥業有限公司",
+      "count": 1,
+      "url": "https://www.luilit1964.com.hk/products/",
+      "evidence": "Searched 德榮藥業有限公司 呂烈跌打油 香港 官網. Opened https://www.luilit1964.com.hk/products/ and related 德榮藥業 pages. Product page titles 跌打油, prints 中成藥註冊編號 HKP-12567, manufacturer 德榮藥業有限公司 PM-2005-00009, sole agent 呂烈醫館. Database record is 呂烈跌打油 HKC-12567, brand 呂烈真像."
+    },
+    {
+      "holder": "日惠株式會社有限公司",
+      "count": 1,
+      "url": "https://www.mikei.hk/3packspromotion",
+      "evidence": "Searched 日惠株式會社 御惠牌 赤靈芝精華 香港 官網. Opened https://www.mikei.hk/ and https://www.mikei.hk/3packspromotion. Site is the Hong Kong official site of 日本【御惠牌】赤靈芝精華; footer names 亞太區總代理 日惠株式會社有限公司. Promo page prints 中成藥註冊編號 HKC-03562. nk1000.com returned 403; classification uses the opened mikei.hk pages."
+    },
+    {
+      "holder": "梁華藥業有限公司",
+      "count": 1,
+      "url": "http://www.leungwah.com.hk/",
+      "evidence": "Searched 梁華藥業有限公司 梁華按摩膏 香港 官網. Opened http://www.leungwah.com.hk/. Site is 梁華骨傷科醫館 / 梁華藥業有限公司 and lists 梁華按摩膏 with 香港中成藥註冊編號 HKC-03283, Hong Kong manufacture."
+    },
+    {
+      "holder": "泰山企業貿易公司 (T M LIN CO LTD經營)",
+      "count": 1,
+      "url": "https://taisan.com.hk/info-kyushin/kyushin-product/",
+      "evidence": "Searched 泰山企業貿易公司 T M LIN 救心 人字牌 香港 官網. Opened https://taisan.com.hk/ and https://taisan.com.hk/info-kyushin/kyushin-product/. Site is the authorized Hong Kong e-shop of 泰山企業貿易公司 for 日本人字牌救心 and prints 香港中成藥註冊編號 HKC-01123. Shop homepage lists 救心 50/100/200粒裝."
+    },
+    {
+      "holder": "湯紹聰跌打醫館藥業有限公司",
+      "count": 1,
+      "url": "https://www.bonesetter.com.hk/product.html",
+      "evidence": "Searched 湯紹聰跌打醫館藥業有限公司 佛笑油 香港 官網. Directory listed www.bonesetter.com.hk. Opened https://www.bonesetter.com.hk/product.html. Page is a 佛笑油 product detail with indications, method and cautions. HKC-03533 was not printed. Unique product/brand name 佛笑油 matches the only database record."
+    },
+    {
+      "holder": "炳翰(香港)企業有限公司",
+      "count": 1,
+      "url": "https://binghan.com.hk/",
+      "evidence": "Searched 炳翰(香港)企業有限公司 炳翰人蔘粉 官網. WebFetch of https://binghan.com.hk/ timed out; retry of http://binghan.com.hk/5 also timed out. Search snippets of the official pages show 炳翰人蔘粉 product copy, copyright 炳翰(香港)企業有限公司, and company-history text stating 香港中成藥註冊證明書編號 HKC-08676. Classification uses those search snippets because both fetches failed."
+    },
+    {
+      "holder": "細莊科技藥業有限公司",
+      "count": 1,
+      "url": "https://www.caichong.com.hk/online_shop/tc/",
+      "evidence": "搜尋「細莊科技藥業有限公司 香港 阿膠 福 官網」。打開官網首頁，公司名為細莊科技藥業有限公司，最新消息列出「福牌 山東阿膠」，並寫「中成藥產品編號 HKC16364」。資料庫為阿膠、商標福、HKC-16364。"
+    },
+    {
+      "holder": "美輝醫療器材有限公司",
+      "count": 1,
+      "url": "https://pain-relief.com.hk/770025.html",
+      "evidence": "Searched 美輝醫療器材有限公司 長壽牌 行血止痛膏藥膠布 官網. Opened https://pain-relief.com.hk/770025.html. Official e-shop of 美輝醫療器材有限公司 lists 長壽牌行血止痛膏藥膠布, ingredients matching the PCM, packing 5片/包, and prints 香港中成藥註冊編號 HKC-12062. Footer: 香港代理商及證書持有人 美輝醫療器材有限公司."
+    },
+    {
+      "holder": "蓬瀛仙館",
+      "count": 1,
+      "url": "https://www.fysk.org/chinesemedical-medicine/",
+      "evidence": "Searched 蓬瀛仙館 蓬瀛跌打酒 官網. Opened https://www.fysk.org/chinesemedical-medicine/. Official temple site. Page describes 蓬瀛跌打酒, registration under the Chinese Medicine Ordinance, and the Tuen Mun factory. Fetched body did not print HKC-00527."
+    },
+    {
+      "holder": "蜆殼藥行",
+      "count": 1,
+      "url": "https://shell-stomach.com.hk/hk/%E9%90%B5%E7%BD%90%E8%A3%9D/",
+      "evidence": "Searched 蜆殼藥行 香港 官網 胃散 蜆壳. Opened https://www.shell-stomach.com.hk/ and product page https://shell-stomach.com.hk/hk/%E9%90%B5%E7%BD%90%E8%A3%9D/. Site is branded Shell Medicine Company / 蜆壳胃散, lists 紙盒裝12包 and 鐵罐裝60克, ingredients 海螵蛸、石脂、丁香、大黄、薄荷, Hong Kong address 山道七至九號. HKC-02015 was not printed on the opened pages. Mannings/Watsons hits were ignored as retailers."
+    },
+    {
+      "holder": "長友國際貿易公司",
+      "count": 1,
+      "url": "https://www.ntc.hk/product/%e5%8f%83%e8%8a%b1%e6%b6%88%e6%b8%b4%e8%8c%b6/",
+      "evidence": "搜尋「長友國際貿易公司 香港 官網 參花消渴茶 德善」。打開官網 ntc.hk 產品頁，頁面標題為長友國際貿易公司，產品名參花消渴茶，並列出香港中成藥註冊編號 HKC-15670，與資料庫 HKC-15670、名稱參花消渴茶、商標德善相符。"
+    },
+    {
+      "holder": "香港中醫眼科中心藥廠",
+      "count": 1,
+      "url": "https://www.leehocheng-hk.net/",
+      "evidence": "Searched 香港中醫眼科中心藥廠 李賀誠 視脈通丸 官網. Opened https://www.leehocheng-hk.net/ and catalog page https://www.leehocheng-hk.net/myk7m1mD5nzE. Homepage lists 視脈通丸 among 李賀誠 ophthalmic preparations and says they passed transitional PCM registration. Catalog subpage lists other eye products but omitted 視脈通丸. HKC-01142 was not printed."
+    },
+    {
+      "holder": "香港千草堂醫藥有限公司",
+      "count": 1,
+      "url": "https://www.hkcct.com.hk/",
+      "evidence": "千草堂官網可打開。"
+    },
+    {
+      "holder": "香港貿易有限公司",
+      "count": 1,
+      "url": "https://yomeishu.hk/contact.php",
+      "evidence": "Searched 香港貿易有限公司 養命酒 官網 香港. Opened https://yomeishu.hk/, https://yomeishu.hk/yomeishu.php and https://yomeishu.hk/contact.php. Official Yomeishu Hong Kong site is operated by 養命酒製造株式會社. Contact page names 進口銷售商 香港貿易有限公司 and prints 中成藥註冊編號 HKC-02775. Product page is image-heavy; FAQ lists 1000mL/700mL sizes."
+    }
+  ],
+  "no_trademark_by_usable_holder": [
+    {
+      "holder": "星洲藥業",
+      "count": 328,
+      "status": "可用",
+      "url": "https://singaporemedicine.com.hk/",
+      "evidence": "星洲藥業官網可打開，有產品頁。"
+    },
+    {
+      "holder": "康溢醫藥有限公司",
+      "count": 136,
+      "status": "可用",
+      "url": "https://canhealth-pharm.com/products.html",
+      "evidence": "康溢官網可打開爾康堂產品頁。"
+    },
+    {
+      "holder": "鴻運貿易(國際)有限公司",
+      "count": 76,
+      "status": "可用",
+      "url": "https://hungwin.hk/",
+      "evidence": "鴻運官網可打開，有產品頁。"
+    },
+    {
+      "holder": "美利加藥廠有限公司",
+      "count": 57,
+      "status": "可用",
+      "url": "http://shop.merika.com.hk/",
+      "evidence": "美利加商店可打開，有部分品牌目錄。"
+    },
+    {
+      "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+      "count": 42,
+      "status": "可用",
+      "url": "https://hungwin.hk/",
+      "evidence": "鴻運／濟眾堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+      "count": 32,
+      "status": "可用",
+      "url": "https://www.hkhuichuntang.com/",
+      "evidence": "回春堂網店可打開，有產品頁。"
+    },
+    {
+      "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+      "count": 19,
+      "status": "可用",
+      "url": "https://www.hkcct.com.hk/",
+      "evidence": "千草堂官網可打開，有產品頁。"
+    },
+    {
+      "holder": "李衆勝堂(集團)有限公司",
+      "count": 13,
+      "status": "可用",
+      "url": "https://pochaipills.com/",
+      "evidence": "保濟丸官網品質保證頁可讀到 HKC-00232。"
+    },
+    {
+      "holder": "香港生物科技研究院有限公司",
+      "count": 12,
+      "status": "可用",
+      "url": "https://www.nutrigreen.com/",
+      "evidence": "綠養坊官網可打開，有產品頁。"
+    },
+    {
+      "holder": "永明公司 (永盛國際企業有限公司經營)",
+      "count": 10,
+      "status": "可用",
+      "url": "https://www.wmm.com.hk/products",
+      "evidence": "永明官網產品頁可讀到 HKC。"
+    },
+    {
+      "holder": "維特健靈大藥廠",
+      "count": 10,
+      "status": "可用",
+      "url": "https://www.vitagreen.com/",
+      "evidence": "維特健靈官網可打開，有產品頁。"
+    },
+    {
+      "holder": "健絡通藥業有限公司",
+      "count": 9,
+      "status": "可用",
+      "url": "https://herbalgy.com/",
+      "evidence": "健絡通官網可打開，有產品頁。"
+    },
+    {
+      "holder": "太和堂製藥(香港)有限公司",
+      "count": 8,
+      "status": "可用",
+      "url": "https://www.hinsang.com.hk/",
+      "evidence": "衍生官網可打開，有產品頁。"
+    },
+    {
+      "holder": "和興白花油藥廠有限公司",
+      "count": 7,
+      "status": "可用",
+      "url": "https://www.whiteflower.com/",
+      "evidence": "白花油官網與網店可打開，有產品頁。"
+    },
+    {
+      "holder": "北京製藥廠 (聯益葯業有限公司經營)",
+      "count": 6,
+      "status": "可用",
+      "url": "https://lypmedicine.com/shop/",
+      "evidence": "聯益藥業商店可打開，有產品頁。"
+    },
+    {
+      "holder": "海山堂藥業有限公司",
+      "count": 5,
+      "status": "可用",
+      "url": "http://www.hysan-pharm.com/",
+      "evidence": "海山堂官網可打開，有產品目錄。"
+    },
+    {
+      "holder": "國際製藥廠有限公司",
+      "count": 4,
+      "status": "可用",
+      "url": "http://www.nationalpharma.com/product_list.php?tid=2",
+      "evidence": "搜尋「國際製藥廠有限公司 香港 強力安拿痛靈清香膏 官網」，找到 www.nationalpharma.com。已打開產品列表：強力安拿痛靈清香膏 H.K.REG.NO: HKP-12408、消百痛强力摩擦膏 HKP-12411、舒百痛强力摩擦膏 HKP-12412、安舒適平安膏 HKP-12413。編號數字與庫內 HKC-12408 / 12411 / 12412 / 12413 一致。已打開強力安拿痛靈清香膏詳情頁。"
+    },
+    {
+      "holder": "嶺南藥廠(香港)有限公司",
+      "count": 4,
+      "status": "可用",
+      "url": "http://www.lingnam.hk/",
+      "evidence": "嶺南官網可打開，有產品頁。"
+    },
+    {
+      "holder": "德翰貿易有限公司",
+      "count": 4,
+      "status": "可用",
+      "url": "https://www.teckaun.hk/",
+      "evidence": "搜尋「德翰貿易有限公司 香港 德安涼茶丸 官網」，找到 www.teckaun.hk。已打開首頁：寫明港澳總代理德翰貿易有限公司，產品表列出德安風痧濟急丸 HKC-03014、益安百中風痧丸 HKC-03013、德安涼茶丸 HKC-03012、德安肚痛疴嘔散 HKC-03016，與庫內四條記錄一致。"
+    },
+    {
+      "holder": "農本方有限公司",
+      "count": 4,
+      "status": "可用",
+      "url": "https://eshop.purapharm.com/",
+      "evidence": "培力官方網店可打開，有農本方產品頁。"
+    },
+    {
+      "holder": "余仁生(香港)有限公司",
+      "count": 3,
+      "status": "可用",
+      "url": "https://shop.euyansang.com.hk/",
+      "evidence": "余仁生網店可打開，有產品頁。"
+    },
+    {
+      "holder": "香港紫花油大藥廠有限公司",
+      "count": 3,
+      "status": "可用",
+      "url": "https://www.hkzihua.com/",
+      "evidence": "紫花油官網可打開。"
+    },
+    {
+      "holder": "骨科三王牌研究製藥有限公司",
+      "count": 2,
+      "status": "可用",
+      "url": "https://triplekings.com.hk/product.htm",
+      "evidence": "Searched 骨科三王牌研究製藥有限公司 舊患骨刺王 官網. WebFetch of product.htm dropped the connection. Browser opened https://triplekings.com.hk/ and /product.htm. Official holder site. Catalog names 舊患骨刺王 and 新傷跌打王 with ingredients matching the samples. HKC numbers were not printed on the product page."
+    },
+    {
+      "holder": "黃道益活絡油有限公司",
+      "count": 2,
+      "status": "可用",
+      "url": "https://www.wongtoyick.com.hk/",
+      "evidence": "官網可讀到 HKC-01668。"
+    },
+    {
+      "holder": "利來藥業有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://loyaladv.com.hk/product_cat.php",
+      "evidence": "Searched 利來藥業有限公司 特靈辣椒膠布 香港 and site:loyaladv.com.hk. Opened loyaladv.com.hk homepage and product_cat.php. Official holder site. Catalog lists 特靈辣椒膠布 under 藥膏膠布. HKC-00154 was not printed on the catalog page."
+    },
+    {
+      "holder": "山洋企業有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://sealand-hk.com/shop/",
+      "evidence": "Searched 山洋企業有限公司 慶康 雲芝糖肽精華 香港 官網. Opened sealand-hk.com homepage, shop, and contact page. Contact page names Sealand Enterprises Ltd. Shop lists 雲芝糖肽PSP精華 60/300粒, matching 雲芝糖肽精華 and pack sizes. Homepage snippet mentioned HKC-07947 for the 保健 line; fetched shop body did not print HKC-16425."
+    },
+    {
+      "holder": "川豐公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://chinhonghk.com/",
+      "evidence": "Searched 川豐公司 甘桔喉糖片 香港 官網. Opened https://chinhonghk.com/. Site title CHIN HONG & CO. 川豐公司, text 川豐甘桔喉糖片 泰國GMP藥廠製造 香港註冊中成藥, contact WhatsApp/email. Fetched page image filename includes HKC-01632. Unique product name matches the database record."
+    },
+    {
+      "holder": "平安膏有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://pingonointment.net/",
+      "evidence": "鄒健平安膏官網可讀到 HKC-00009。"
+    },
+    {
+      "holder": "梁華藥業有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "http://www.leungwah.com.hk/",
+      "evidence": "Searched 梁華藥業有限公司 梁華按摩膏 香港 官網. Opened http://www.leungwah.com.hk/. Site is 梁華骨傷科醫館 / 梁華藥業有限公司 and lists 梁華按摩膏 with 香港中成藥註冊編號 HKC-03283, Hong Kong manufacture."
+    },
+    {
+      "holder": "英吉利製葯廠有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://shimalong.hk/",
+      "evidence": "獅馬龍官網可打開，有產品頁。"
+    },
+    {
+      "holder": "順升實業有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://www.yeeontong.com.hk/",
+      "evidence": "怡安堂官方網店可打開，有產品頁。"
+    },
+    {
+      "holder": "香港貿易有限公司",
+      "count": 1,
+      "status": "可用",
+      "url": "https://yomeishu.hk/contact.php",
+      "evidence": "Searched 香港貿易有限公司 養命酒 官網 香港. Opened https://yomeishu.hk/, https://yomeishu.hk/yomeishu.php and https://yomeishu.hk/contact.php. Official Yomeishu Hong Kong site is operated by 養命酒製造株式會社. Contact page names 進口銷售商 香港貿易有限公司 and prints 中成藥註冊編號 HKC-02775. Product page is image-heavy; FAQ lists 1000mL/700mL sizes."
+    }
+  ]
+}

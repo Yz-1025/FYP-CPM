@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmdListOfProprietaryChineseMedicine>
+  <contents>
+    <pcm productName="養陰清肺糖漿" productTM="長城牌" regHolderApplicant="明華(香港)企業有限公司" pcmNo="HKC-00008" first_issue_date="2008-03-31">
+      <dosage_forms>
+        <dosage id="1" dosage_form_id="12" dosage_form="糖漿劑" active_label="地黃，玄參，麥冬，牡丹皮，川貝母，白芍等">
+          <packings>
+            <packing id="01" desc="每盒1瓶，每瓶120毫升" />
+          </packings>
+        </dosage>
+      </dosage_forms>
+      <combined_dosage />
+    </pcm>
+    <pcm productName="樣品丸" productTM="樣品牌" regHolderApplicant="樣品有限公司" pcmNo="HKC-00009" first_issue_date="2009-01-01">
+      <dosage_forms>
+        <dosage id="1" dosage_form_id="1" dosage_form="丸劑" active_label="當歸，川芎">
+          <packings>
+            <packing id="01" desc="每瓶10粒" />
+            <packing id="02" desc="每瓶20粒" />
+          </packings>
+        </dosage>
+      </dosage_forms>
+      <combined_dosage />
+    </pcm>
+  </contents>
+</cmdListOfProprietaryChineseMedicine>

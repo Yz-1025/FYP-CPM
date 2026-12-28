@@ -13,5 +13,6 @@ Hong Kong Chinese Patent Medicine (CPM) unified database and web front-end (FYP)
 1. Copy `.env.example` to `.env` and set `COSMOS_CONNECTION_STRING`.
 2. Backend: `cd backend` → `npm install` → `npm start` (port 5000).
 3. Frontend: `cd frontend` → `npm install` → `npm run dev`.
+4. Official daily sync: `cd scripts` → `python backup_cpm.py` → `python sync_official_xml.py`.
 
 See `docs/AZURE_COSMOS_SETUP.md` and `docs/DATA_MODEL.md`.

@@ -4,7 +4,9 @@ dist/
 .DS_Store
 *.log
 frontend/dist/
-scripts/
 _extracted_*.txt
 __pycache__/
 *.pyc
+data/official/
+data/backups/
+.pytest_cache/

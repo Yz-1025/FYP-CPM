@@ -1,0 +1,24 @@
+[
+  {
+    "brand": "星獅金裝萬應",
+    "count": 5,
+    "holders": [
+      ["順升實業有限公司", 5]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/",
+    "evidence": "Opened 順升 official shop https://www.yeeontong.com.hk/, company page https://www.yeeontong.hk/, and 怡樂堂 brand page. Listed brands included 怡安堂、怡樂堂、蜈蚣王. 星獅金裝萬應 was not listed. megagood.hk returned Cloudflare 403.",
+    "notes": "Holder site found; this trademark and samples 複方莪朮油 / 複方正紅花油 / 驅風油 were not located on the shop."
+  },
+  {
+    "brand": "歐美藥業",
+    "count": 5,
+    "holders": [
+      ["歐美藥業集團有限公司", 5]
+    ],
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 歐美藥業集團有限公司. Hits were company registries and third-party pCm databases. Directory pages showed no official website. No official product website found.",
+    "notes": "Batch samples include 保嬰丹 HKC-17954、天黃猴棗散 HKC-17946、救心金丸 HKC-17955. 余仁生 保嬰丹 is a different holder and was ignored."
+  }
+]

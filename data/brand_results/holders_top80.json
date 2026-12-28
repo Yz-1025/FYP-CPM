@@ -1,0 +1,642 @@
+[
+  {
+    "holder": "順升實業有限公司",
+    "count": 533,
+    "status": "可用",
+    "url": "https://www.yeeontong.com.hk/yeeontong-pingonoil",
+    "evidence": "已打開怡安堂官方網店產品頁「怡安堂大力猴四季平安油 35ml」，頁面寫中成藥註冊證明書持有人：順升實業有限公司。",
+    "notes": "官方購物網站產品頁可打開。"
+  },
+  {
+    "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+    "count": 391,
+    "status": "可用",
+    "url": "https://www.hungwin.hk/chichuntang",
+    "evidence": "已打開鴻運貿易官網濟眾堂目錄，列出濟眾堂艾油、姑嫂丸、海狗丸等，並寫證明書持有人：香港濟眾堂中藥廠(鴻運貿易(國際)有限公司經營)。",
+    "notes": "持有人經營公司官網有產品目錄。"
+  },
+  {
+    "holder": "星洲藥業",
+    "count": 374,
+    "status": "可用",
+    "url": "https://singaporemedicine.com.hk/shop/",
+    "evidence": "已打開星洲藥業商店目錄，列出星洲南洋獅子王藥油、星洲千里追風油等，頁尾寫星洲藥業及荃灣地址。",
+    "notes": "官方商店目錄可打開。"
+  },
+  {
+    "holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "count": 344,
+    "status": "可用",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "已打開聯益藥業商店，列出仁濟堂、永春堂、京檀牌等產品。關於我們頁寫香港北京製藥廠由聯益藥業有限公司經營。",
+    "notes": "經營公司官網商店可打開。"
+  },
+  {
+    "holder": "華星製藥有限公司",
+    "count": 335,
+    "status": "可用",
+    "url": "http://waifat.com.hk/product_details.php.html?category_id=15&item_id=99",
+    "evidence": "已打開華星製藥產品類別頁 https://zh.wahsing.hk/product，以及集團姊妹公司威發藥業產品頁「紫花油」。華星簡介寫屬威發藥業集團，並持有紫花油商標。",
+    "notes": "持有人官網有產品類別頁；具體產品詳情在集團姊妹公司威發網站。"
+  },
+  {
+    "holder": "農本方有限公司",
+    "count": 312,
+    "status": "可用",
+    "url": "https://eshop.purapharm.com/en/products/radix-puerariae-lobatae",
+    "evidence": "已打開培力官方網店產品頁「農本方濃縮中藥配方顆粒 葛根 200克」，寫香港中成藥註冊編號 HKC-08028。農本方有限公司為培力集團全資附屬公司。",
+    "notes": "集團官方網店產品頁可打開。"
+  },
+  {
+    "holder": "歐化藥業(香港)有限公司",
+    "count": 287,
+    "status": "可用",
+    "url": "https://www.eaglemedicatedoil.com.hk/%e6%88%90%e4%bb%bd%e5%8f%8a%e5%8a%9f%e6%95%88/",
+    "evidence": "已打開飛鷹活絡油官網成份功效頁，列出三七、紅花、四生配方等。頁尾版權為歐化藥業(香港)有限公司。",
+    "notes": "持有人品牌官網有產品成份功效頁。"
+  },
+  {
+    "holder": "美利加藥廠有限公司",
+    "count": 275,
+    "status": "可用",
+    "url": "http://shop.merika.com.hk/index.php?path=81&route=product%2Fcategory",
+    "evidence": "已打開美然康商城目錄，列出笑佛牌金裝破痛油、黃飛鴻活絡油等。公司官網 merika.com.hk 寫 Merika Medicine Factory Limited。",
+    "notes": "持有人商店目錄可打開。"
+  },
+  {
+    "holder": "星加坡鴻威藥業公司",
+    "count": 263,
+    "status": "不可用",
+    "url": "https://spheadway.com/",
+    "evidence": "搜尋指向金波士／鴻威官網 spheadway.com。本次 WebFetch 產品頁 404，首頁 404；瀏覽器遇到 ERR_CERT_DATE_INVALID，未能打開任何產品或目錄頁。",
+    "notes": "候選官網目前無法打開。萬寧／屈臣氏頁面不作官方來源。"
+  },
+  {
+    "holder": "康溢醫藥有限公司",
+    "count": 230,
+    "status": "不可用",
+    "url": "https://canhealth-pharm.com/",
+    "evidence": "已打開康溢醫藥官網首頁，產品區顯示「暫無數據」。產品分類頁 products.html 本次讀取逾時。網站以代工及註冊顧問為主。",
+    "notes": "官網存在但沒有可核對的產品頁。"
+  },
+  {
+    "holder": "漢方醫藥有限公司",
+    "count": 209,
+    "status": "可用",
+    "url": "https://www.hftcm.com/product.php?category=f5ffce99-1f02-11ef-81c4-560003a27fbf",
+    "evidence": "已打開漢方醫藥官網品牌商品目錄，列出《漢立方》大青龍顆粒、藿香正氣散、小柴胡湯等。頁尾寫漢方醫藥有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "萃健貿易發展有限公司",
+    "count": 190,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見公司登記及註冊資料庫。未找到萃健貿易發展有限公司官方產品網站。",
+    "notes": "無官方產品網站。tcmhongkong.com 不作官方來源。"
+  },
+  {
+    "holder": "永明公司 (永盛國際企業有限公司經營)",
+    "count": 184,
+    "status": "可用",
+    "url": "https://www.wmm.com.hk/products",
+    "evidence": "已打開永明醫藥集團官網產品目錄，列出永明【神盾】海狗丸，並寫中成藥註冊編號 HKC-13995。首頁寫集團前身香港永盛國際企業有限公司（永明公司）。",
+    "notes": "官網購藥頁主要導向第三方平台，但產品目錄頁可打開。"
+  },
+  {
+    "holder": "浦泰有限公司",
+    "count": 171,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見公司登記及註冊資料。未找到浦泰有限公司官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "香港海天濃縮中藥有限公司",
+    "count": 166,
+    "status": "可用",
+    "url": "https://www.hoitin2u.com/ht_zh_hk/h0003",
+    "evidence": "已打開海天官網產品頁「九味羌活湯」，寫中成藥註冊編號 HKC-11467。頁尾版權為香港海天濃縮中藥有限公司。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "百健堂製藥(香港)有限公司",
+    "count": 165,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見黃頁、公司登記及註冊資料。未找到百健堂製藥(香港)有限公司官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "景豐香港貿易有限公司",
+    "count": 137,
+    "status": "可用",
+    "url": "http://www.gainful.hk/products.html",
+    "evidence": "已打開景豐官網產品系列頁，列出腱骼寶、維纖寶等。聯絡頁寫景豐香港貿易有限公司。",
+    "notes": "官網產品以健康食品為主，未列出樣本活絡油、千里追風油。"
+  },
+  {
+    "holder": "太和堂製藥(香港)有限公司",
+    "count": 127,
+    "status": "可用",
+    "url": "https://www.hinsang.com.hk/products/hin-sang-deluxe-appetizing-tea-granules",
+    "evidence": "已打開衍生官方網店產品頁「衍生至尊精裝七星茶顆粒沖劑」，寫 HKC-16596。衍生集團年報列太和堂製藥(香港)有限公司為全資附屬公司，太和堂為集團中成藥品牌。",
+    "notes": "持有人本身無獨立官網，產品見於母公司衍生官方網店。"
+  },
+  {
+    "holder": "鴻運貿易(國際)有限公司",
+    "count": 126,
+    "status": "可用",
+    "url": "https://www.hungwin.hk/chichuntang",
+    "evidence": "已打開鴻運貿易官網濟眾堂產品目錄。頁尾版權為 Hung Win Trading (Medical) Company Limited。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+    "count": 122,
+    "status": "可用",
+    "url": "https://www.hkcct.com.hk/categories/cct",
+    "evidence": "已打開千草堂官網品牌目錄，列出千草堂氣香健胃整腸丸、白鳳丸、六味地黃丸等。頁尾寫 Hong Kong Chien Cao Tong Medical Ltd。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "東方國際保健品有限公司",
+    "count": 114,
+    "status": "可用",
+    "url": "https://www.hkdrhealth.com/products",
+    "evidence": "已打開健康博士網店產品目錄，列出消腫透骨膏、正德堂龜苓祛濕王、生春堂千里追風油等。頁尾版權為 ORIENTAL INTERNATIONAL HEALTH PRODUCTS COMPANY LIMITED。",
+    "notes": "持有人官方網店產品目錄可打開。"
+  },
+  {
+    "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+    "count": 107,
+    "status": "可用",
+    "url": "https://www.hkhuichuntang.com/products/100s-hui-chun-tang-jin-zhang-refined-niuhuang-jie-du-pian",
+    "evidence": "已打開香港回春堂網店產品頁「回春堂金裝精製牛黃解毒片」，列出功能主治及成分。",
+    "notes": "網店同時售賣其他保健品牌。"
+  },
+  {
+    "holder": "百草堂(香港)中草藥製造商有限公司",
+    "count": 103,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見公司登記、貿發網及註冊資料。winsorhealth.com 屬另一間百草堂有限公司，產品為雲芝精華、肺特靈等，並非本持有人。",
+    "notes": "勿與百草堂有限公司官網混淆。"
+  },
+  {
+    "holder": "泉昌有限公司",
+    "count": 99,
+    "status": "不可用",
+    "url": "https://www.chuanchiong.com.hk/",
+    "evidence": "搜尋指向泉昌官網 chuanchiong.com.hk，摘要列出同仁堂產品。本次 WebFetch 逾時，瀏覽器 ERR_CONNECTION_CLOSED，未能打開首頁或產品頁。",
+    "notes": "候選官網目前無法打開。HKTVmall 不作官方來源。"
+  },
+  {
+    "holder": "陳日興制葯廠",
+    "count": 91,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見註冊資料及經銷商頁。未找到陳日興制葯廠官方產品網站。",
+    "notes": "經銷商及資料庫頁面不作官方來源。"
+  },
+  {
+    "holder": "健力(股份)貿易有限公司",
+    "count": 88,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見貿發網、政府回收公告及註冊資料。clinicon.com.hk 為健力醫療器材，並非本持有人。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "皇冠(國際)醫藥保健公司 (皇冠實業有限公司經營)",
+    "count": 79,
+    "status": "可用",
+    "url": "https://king-crown.com/zh-cn/product/hkc-04321/",
+    "evidence": "已打開皇冠官網產品頁「百痛敌 青草药油」，列出功能主治、成分及包裝規格。頁尾寫皇冠(国际)医药保健公司。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "香港生物科技研究院有限公司",
+    "count": 77,
+    "status": "可用",
+    "url": "https://hkib.org.hk/tc/services/chinese-medicine-department-details/",
+    "evidence": "已打開香港生物科技研究院中藥部頁，列出 LifeArt 產品生科活靈芝、生科活葡萄籽、生科活紅景天、生科活山楂。頁尾寫香港生物科技研究院有限公司。",
+    "notes": "官網以合約製造為主，但仍有自有產品介紹。樣本農本方／培力產品未在此頁列出。"
+  },
+  {
+    "holder": "位元堂藥廠有限公司",
+    "count": 68,
+    "status": "可用",
+    "url": "https://www.wyteshop.com/SalePage/Index/515940",
+    "evidence": "已用瀏覽器打開位元堂官方網店產品頁「猴棗除痰散10支裝」。先前來源甄別亦核對過該頁註冊編號 HKC-00105。",
+    "notes": "官方網店產品頁可打開。"
+  },
+  {
+    "holder": "華順藥業有限公司",
+    "count": 66,
+    "status": "可用",
+    "url": "http://www.wahshunhk.com/Product.aspx",
+    "evidence": "已打開華順藥業官網產品資料頁，列出京李時珍安宮、中國通血丸、複方丹參片、田七跌打丸等。頁尾寫華順藥業有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "香港忠信製藥廠",
+    "count": 66,
+    "status": "不可用",
+    "url": "https://www.hkchungshun.com/index.htm",
+    "evidence": "搜尋指向忠信製藥廠官網。網站內容為中成藥加工、OEM 及註冊服務，未見產品或目錄頁。",
+    "notes": "官網無對外產品頁。"
+  },
+  {
+    "holder": "歐美製藥廠有限公司",
+    "count": 65,
+    "status": "可用",
+    "url": "https://lamkamsang.com/shop/",
+    "evidence": "已打開林淦生網上專門店，列出巢必康、鼻敏清、兒童頑咳清等。林淦生網站寫產品由全資附屬香港歐美製藥有限公司生產。",
+    "notes": "品牌官網可打開；網站營運者寫林淦生醫藥研究院，與註冊持有人歐美製藥廠為同一集團製造關係。"
+  },
+  {
+    "holder": "香港陳李濟藥廠有限公司",
+    "count": 62,
+    "status": "可用",
+    "url": "https://chanlichai.com.hk/",
+    "evidence": "已打開香港陳李濟藥廠官網，列出極品寧神丸、十香止痛丸、婦科白鳳丸等產品及價格。頁尾寫 Chan Li Chai Medical FTY (HK) LTD。",
+    "notes": "官網首頁已列出產品目錄。"
+  },
+  {
+    "holder": "北京同仁堂香港藥業管理有限公司",
+    "count": 59,
+    "status": "需要人工審查",
+    "url": "http://www.tongrentang.com.hk/",
+    "evidence": "已打開北京同仁堂香港藥業管理有限公司官網首頁，文字提到安宮牛黃丸、感冒清熱顆粒、六味地黃丸等，但未見獨立產品或目錄頁。",
+    "notes": "只打開首頁，未核對到產品詳情頁。"
+  },
+  {
+    "holder": "培力(香港)健康產品有限公司",
+    "count": 56,
+    "status": "可用",
+    "url": "https://eshop.purapharm.com/en/products/radix-puerariae-lobatae",
+    "evidence": "已打開培力官方網店產品頁，寫農本方顆粒及 HKC-08028。培力官網版權為培力(香港)健康產品有限公司。",
+    "notes": "持有人集團官方網店產品頁可打開。"
+  },
+  {
+    "holder": "馬百良葯廠有限公司",
+    "count": 55,
+    "status": "可用",
+    "url": "https://www.mapakleung.com/Pak_Fung_Pill_TC",
+    "evidence": "已打開馬百良官網產品頁「馬百良烏雞白鳳丸」，列出功能主治、成分及包裝每盒6瓶、每瓶5克。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "維特健靈大藥廠",
+    "count": 55,
+    "status": "可用",
+    "url": "https://www.vitagreen.com/products/30-21",
+    "evidence": "已打開維特健靈官網產品頁「腦精靈（記憶配方）」，列出成分及服用方法。頁尾寫 Vita Green。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "星加坡魚尾獅(國際)藥油廠",
+    "count": 52,
+    "status": "可用",
+    "url": "https://singapore-merlion.com/products/merlion-label-pain-break-medicated-oil-%E6%98%9F%E5%8A%A0%E5%9D%A1%E9%AD%9A%E5%B0%BE%E7%8D%85%E7%A0%B4%E7%97%9B%E6%B2%B9",
+    "evidence": "已打開星加坡魚尾獅官網產品頁「魚尾獅標 鎮痛破痛油」，寫製造廠名稱星加坡魚尾獅(國際)藥油廠。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "余仁生(香港)有限公司",
+    "count": 51,
+    "status": "可用",
+    "url": "https://shop.euyansang.com.hk/SalePage/Index/2781",
+    "evidence": "已打開余仁生香港官方網店產品頁「金牌白鳳丸(小丸裝/6樽)」，寫中成藥註冊編號 HKC-01355，並提及余仁生(香港)有限公司。",
+    "notes": "官方網店產品頁可打開。"
+  },
+  {
+    "holder": "瑞士綠寶大藥廠有限公司",
+    "count": 51,
+    "status": "可用",
+    "url": "https://swisstreasurehk.com/04/index.html",
+    "evidence": "已打開瑞士綠寶官網保健產品頁，列出瑞士骨痛靈（HKP-12308）、養眼明目丸（HKP-14992）等。",
+    "notes": "官網同時介紹 OEM 服務，但仍有產品頁。"
+  },
+  {
+    "holder": "濟生堂製藥廠有限公司",
+    "count": 50,
+    "status": "可用",
+    "url": "https://www.chaisentomg.com/",
+    "evidence": "已打開濟生堂官網，列出克療痰、東大感冒膠囊、濟生堂五寶丸、濟生堂千里追風油等產品及價格。關於頁寫濟生堂製藥廠有限公司。",
+    "notes": "官網首頁已列出產品。"
+  },
+  {
+    "holder": "海山堂藥業有限公司",
+    "count": 47,
+    "status": "可用",
+    "url": "http://www.hysan-pharm.com/product_list.php?CategoryID=6&Language=chi",
+    "evidence": "已打開海山堂官網藥丸目錄，列出海山牌六神丸、安宮牛黃丸、珊瑚牌白鳳丸等。聯絡頁寫海山堂藥業有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "嶺南藥廠(香港)有限公司",
+    "count": 45,
+    "status": "可用",
+    "url": "http://www.lingnam.hk/index.php/tc/products",
+    "evidence": "已打開嶺南藥廠產品系列頁，列出嶺南黑鬼油、嶺南正紅花油、公益正白樹油、公益真正栳楓油等。頁尾寫嶺南藥廠(香港)有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "康富藥業公司",
+    "count": 40,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋未找到康富藥業公司官方產品網站。廣東羅浮山國藥 lfsgy.com 為內地另一企業。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "良偉有限公司",
+    "count": 37,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋未找到良偉有限公司中成藥官網。leonwell.com 為泵浦設備公司。台灣南美製藥 nanme.com.tw 有加味金絲萬應膏，但不是香港註冊持有人官網。",
+    "notes": "無持有人官方產品網站。"
+  },
+  {
+    "holder": "星加坡南洋製藥廠有限公司",
+    "count": 36,
+    "status": "可用",
+    "url": "https://www.sgnanyangmed.com/product/",
+    "evidence": "已打開星加坡南洋製藥廠產品中心，列出獅子油、千里追風油、活絡油、紅花油、刺骨靈油、鯤鵬堂止痛膏等。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "永康醫藥公司 (冠豐資源有限公司經營)",
+    "count": 35,
+    "status": "可用",
+    "url": "https://winghongmedicine.com/product-category/%e5%85%8d%e7%96%ab%e8%a3%9c%e5%85%85%e7%b3%bb%e5%88%97/",
+    "evidence": "已打開永康醫藥官網免疫補充系列，列出特效雲芝膠囊、靈采羊胎素等。頁尾寫永康醫藥公司 (冠豐資源有限公司經營)。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "健臨製藥廠有限公司",
+    "count": 35,
+    "status": "可用",
+    "url": "http://www.kinlam.com/showroom/model/T013701/templateProductDetails.do?ParentId=1135498358447&productId=1452502838643028032&editCurrentLanguage=1135496870984&webId=1135496870952",
+    "evidence": "已打開健臨官網產品頁「泰拳活絡油-45ml」，並列出德國華沙利石素、德國天地坊利膽丸等。網站屬香港健臨藥業(集團)。商標註冊顯示健臨製藥廠有限公司為相關商標申請人。",
+    "notes": "集團官網產品頁可打開；網站名稱為健臨藥業(集團)，與註冊持有人健臨製藥廠同址同集團。"
+  },
+  {
+    "holder": "仙然康寶發展有限公司",
+    "count": 35,
+    "status": "可用",
+    "url": "https://www.naturalhk.com/shop-2/",
+    "evidence": "已打開仙然康寶商店頁，列出仙然痠痛寧鎮痛消瘀膏、強力板藍根沖劑、伊血淨膠囊等。關於我們頁寫仙然康寶發展有限公司。",
+    "notes": "持有人官網商店可打開。"
+  },
+  {
+    "holder": "佛慈葯廠有限公司",
+    "count": 32,
+    "status": "不可用",
+    "url": "https://www.kingworld.com.hk/zh-hant/products/foci/",
+    "evidence": "搜尋指向金活醫藥香港站佛慈／岷山產品頁。本次 WebFetch 返回 403，瀏覽器停在 Cloudflare 驗證，未能打開產品頁。",
+    "notes": "候選產品頁被訪問限制擋住。金活為代理分銷商，即使打開亦需核對與佛慈葯廠關係。"
+  },
+  {
+    "holder": "北京同仁堂國藥有限公司",
+    "count": 32,
+    "status": "可用",
+    "url": "https://eshop.tongrentangcm.com/index/mshop/detail.html?id=278",
+    "evidence": "已打開北京同仁堂國藥官方網店產品頁「複方紅景天膠囊」，寫中成藥註冊編號 HKC-18098。頁尾寫北京同仁堂國藥有限公司。",
+    "notes": "持有人官方網店產品頁可打開。"
+  },
+  {
+    "holder": "京都念慈菴總廠有限公司",
+    "count": 31,
+    "status": "可用",
+    "url": "https://www.ninjiom.com/products/pei-pa-koa-series",
+    "evidence": "已打開京都念慈菴官網枇杷膏系列頁，列出蜜煉川貝枇杷膏成分及規格 300毫升。頁尾寫京都念慈菴總廠有限公司。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "科達藥業有限公司",
+    "count": 31,
+    "status": "不可用",
+    "url": "https://www.pharmtech.com.hk/zh",
+    "evidence": "搜尋指向科達藥業官網。網站內容為食品 OEM、製造及包裝服務，未見中成藥產品目錄。",
+    "notes": "官網無對外產品頁。"
+  },
+  {
+    "holder": "滙信貿易公司",
+    "count": 28,
+    "status": "不可用",
+    "url": "https://www.hkwilsontrading.com/",
+    "evidence": "搜尋見到匯信貿易集團有限公司網站並列出外用藥品目錄，但名稱與註冊持有人滙信貿易公司不完全相同。本次打開該站返回 500，未能核對產品頁。",
+    "notes": "候選網站目前無法打開。"
+  },
+  {
+    "holder": "古林堂藥廠 (大宏貿易有限公司經營)",
+    "count": 27,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見註冊資料及監管文件。未找到古林堂藥廠或大宏貿易官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+    "count": 26,
+    "status": "可用",
+    "url": "https://www.pakyuentong.com/pills/yeunggonyuen",
+    "evidence": "已打開百源堂官網產品頁「百源堂養肝丸」，列出規格、功能主治。頁尾寫 Pak Yuen Tong。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "艾爾奇有限公司",
+    "count": 25,
+    "status": "不可用",
+    "url": "http://www.alagategroup.com/zh-product.html",
+    "evidence": "已打開艾爾奇官網產品頁，內容為產品開發、採購及寵物食品認證名單，未見青活中成藥產品目錄。",
+    "notes": "官網無註冊中成藥產品頁。"
+  },
+  {
+    "holder": "真龍藥業公司",
+    "count": 25,
+    "status": "可用",
+    "url": "https://www.chunlung.com/products/%E7%9C%9F%E9%BE%8D%E9%AA%A8%E5%88%BA%E9%9D%88%E6%B2%B9",
+    "evidence": "已打開真龍官網產品頁「真龍骨刺靈油」，列出容量、功能主治。關於頁寫真龍藥業始創於1965年。",
+    "notes": "品牌官網產品頁可打開。"
+  },
+  {
+    "holder": "德泰堂中藥廠有限公司",
+    "count": 25,
+    "status": "可用",
+    "url": "http://www.takthaitong.com.hk/product_04.html",
+    "evidence": "已打開德泰堂官網產品頁，內容為拈痛寶／Lim Tong Bo，並列出體元素等本堂產品及香港電話、網址 takthaitong.com.hk。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "中國中藥有限公司",
+    "count": 24,
+    "status": "可用",
+    "url": "https://www.tianjiangpharma.com/p-Herbal-Extract-Granules/6.html",
+    "evidence": "已打開天江藥業英文產品目錄，列出配方顆粒及小柴胡湯、香砂六君子湯等複方。中國中藥有限公司為天江控股股東，香港註冊天江產品持有人為中國中藥有限公司。",
+    "notes": "產品目錄在附屬公司天江官網；集團站 china-tcm.com.cn 本次讀取逾時。"
+  },
+  {
+    "holder": "香港長春堂藥圃製藥廠",
+    "count": 23,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見貿發網及註冊資料。hkchkp.com 為昌泰藥業零售頁，不作官方來源。未找到長春堂獨立官網。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "永安藥品貿易有限公司",
+    "count": 21,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見公司登記、微信小程序及註冊資料。未找到永安藥品貿易有限公司官方網站產品頁。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "養吾堂藥廠有限公司",
+    "count": 19,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見公司登記及零售商頁。careumed.com 為惠心藥業，hkchkp.com 為昌泰藥業，均非持有人官網。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "永安葯業公司",
+    "count": 19,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋未找到香港永安葯業公司官方網站。潛江永安藥業 chinataurine.com 為內地牛磺酸企業，並非本持有人。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "香港國標檢驗檢測有限公司",
+    "count": 19,
+    "status": "不可用",
+    "url": "http://hk.guobiaotest.com/",
+    "evidence": "搜尋顯示持有人為檢驗檢測機構，提供註冊檢測及顧問服務。未找到其中成藥產品目錄。",
+    "notes": "檢測機構網站，無註冊中成藥產品頁。"
+  },
+  {
+    "holder": "宜利天然保健品有限公司",
+    "count": 19,
+    "status": "不可用",
+    "url": "http://www.m-a.com.hk/product.htm",
+    "evidence": "搜尋指向宜利／M&A 網站 m-a.com.hk，並列有產品頁路徑。本次打開 product.htm 返回 502 Bad Gateway，未能核對產品頁。",
+    "notes": "候選官網目前無法打開。"
+  },
+  {
+    "holder": "恒昌隆藥品有限公司",
+    "count": 18,
+    "status": "需要人工審查",
+    "url": "https://hk-hcl.com/shop/",
+    "evidence": "已打開恆昌隆商店，列出燕窩蟲草養陰寶、追風活絡丸、仙方御龍丸等，與樣本相符。網站版權為恆昌隆燕窩參茸行有限公司，與註冊持有人恒昌隆藥品有限公司名稱不同。",
+    "notes": "產品頁可打開，但網站營運者與註冊持有人名稱不一致。"
+  },
+  {
+    "holder": "李衆勝堂(集團)有限公司",
+    "count": 16,
+    "status": "可用",
+    "url": "https://pochaipills.com/tc/pro_qualityAssured.asp",
+    "evidence": "已打開保濟丸官網品質保證頁，寫香港中成藥註冊編號 HKC-00232。頁尾寫李衆勝堂(集團)有限公司。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "香港榮燊製藥廠 (長江貿易公司經營)",
+    "count": 16,
+    "status": "可用",
+    "url": "https://www.wingsundrugfty.com/product-category/%e8%86%8f%e8%97%a5%e9%a1%9e/",
+    "evidence": "已打開馮榮太／香港榮燊製藥廠膏藥類目錄，列出萬應骨刺膏、萬應田七跌打追風貼膏、骨之寶麝香消痛膏等。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "香港永康製藥有限公司",
+    "count": 16,
+    "status": "可用",
+    "url": "https://www.winghonghk.com/index.php?c=category&id=27",
+    "evidence": "已打開香港永康製藥產品展館，列出順心堂小金膠囊、順心堂小金丸。頁面寫香港總部香港永康製藥有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "佛教華夏中醫學院有限公司",
+    "count": 16,
+    "status": "不可用",
+    "url": "https://vassarcmc.net/",
+    "evidence": "已打開佛教華夏中醫學院官網首頁，內容為診症地址、醫師及診金，未見榮德堂或其他中成藥產品頁。",
+    "notes": "學院官網無產品頁。"
+  },
+  {
+    "holder": "聯益葯業有限公司",
+    "count": 16,
+    "status": "可用",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "已打開聯益藥業商店，列出仁濟堂、永春堂、京檀牌等產品。關於我們頁寫聯益藥業有限公司。",
+    "notes": "持有人官網商店可打開。"
+  },
+  {
+    "holder": "明華(香港)企業有限公司",
+    "count": 15,
+    "status": "可用",
+    "url": "https://www.mingwahshop.com/product-category/%e9%95%b7%e5%9f%8e%e7%89%8c/",
+    "evidence": "已打開明華保健官方網購店長城牌目錄，列出長城牌養陰清肺糖漿、六味地黃丸、安宮牛黃丸等。頁尾寫明華（香港）企業有限公司。",
+    "notes": "持有人官方網店產品目錄可打開。"
+  },
+  {
+    "holder": "寶和堂製藥廠有限公司",
+    "count": 15,
+    "status": "可用",
+    "url": "https://www.hkpowotong.com/%E7%94%A2%E5%93%81%E7%9B%AE%E9%8C%84",
+    "evidence": "已打開寶和堂官網產品目錄，列出調經補血丸 HKC-00229、健腎王 HKC-00230、追風透骨丸 HKC-00231 等。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "京都養生堂製藥廠有限公司",
+    "count": 15,
+    "status": "可用",
+    "url": "http://www.hkjdyst.com/ProductDetail/3327065.html",
+    "evidence": "已打開京都養生堂官網產品頁「舒筋健络油」，寫生產企業香港京都养生堂制药厂有限公司。",
+    "notes": "持有人官網產品頁可打開。"
+  },
+  {
+    "holder": "香港陳老二藥廠有限公司",
+    "count": 15,
+    "status": "可用",
+    "url": "https://chanloyi.com/products/",
+    "evidence": "已打開陳老二官網產品頁，列出燕窩滋陰丸、田七粉、燕窩保肝康等。頁尾寫香港陳老二藥廠有限公司。",
+    "notes": "持有人官網產品目錄可打開。"
+  },
+  {
+    "holder": "何知我製藥廠 (鼎發貿易有限公司經營)",
+    "count": 15,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見註冊資料。未找到何知我製藥廠或鼎發貿易官方產品網站。",
+    "notes": "無官方產品網站。"
+  },
+  {
+    "holder": "偉信(香港)貿易有限公司",
+    "count": 14,
+    "status": "需要人工審查",
+    "url": "https://www.wilsonhk.com/",
+    "evidence": "已打開 wilsonhk.com 首頁，網站名稱為偉信行有限公司，業務為藥品及保健品分銷。未核對到偉信(香港)貿易有限公司名稱，亦未打開其中成藥產品詳情頁。",
+    "notes": "網站名稱與註冊持有人不完全相同，且只打開首頁。"
+  },
+  {
+    "holder": "C．T．Y．中藥製藥廠",
+    "count": 14,
+    "status": "不可用",
+    "url": "",
+    "evidence": "搜尋只見貿發網供應商頁及註冊資料。未找到 C.T.Y. 中藥製藥廠獨立官方產品網站。新加坡 Science Arts 梅花牌為另一公司。",
+    "notes": "貿發網不作官方產品網站。"
+  },
+  {
+    "holder": "百成堂藥廠有限公司",
+    "count": 14,
+    "status": "不可用",
+    "url": "https://www.pakshingtong.com/",
+    "evidence": "搜尋指向百成堂官網並列出冬蟲夏草丸等產品頁。本次 curl 返回 403，瀏覽器停在 Cloudflare 驗證，未能打開產品頁。",
+    "notes": "官網被訪問限制擋住。"
+  }
+]

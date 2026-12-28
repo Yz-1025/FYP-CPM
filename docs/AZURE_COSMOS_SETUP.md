@@ -42,20 +42,24 @@
 - 開發階段可暫時勾選 **Allow access from Azure Portal** 與 **Add my current IP**（你的家用 IP 會變，換網路後要再加）。
 - 僅本機開發、不部署時，仍需讓你電腦的 IP 能連到 Cosmos。
 
-## 4. 匯入官方 CSV（建議，2026-10-07 匯出）
+## 4. 同步官方 XML
 
-從中醫藥管理委員會網站下載的 `search-results-download_en/tc/sc.csv`：
+先備份，再同步：
 
 ```powershell
 cd C:\Users\yz\Desktop\FYP\scripts
 pip install -r requirements.txt
-python import_official_csv.py `
-  --en "C:\Users\yz\Downloads\search-results-download_en.csv" `
-  --tc "C:\Users\yz\Downloads\search-results-download_tc.csv" `
-  --sc "C:\Users\yz\Downloads\search-results-download_sc.csv"
+python backup_cpm.py
+python sync_official_xml.py
 ```
 
-（舊版 XML 仍可用 `import_official_pcm.py`，約 8377 條；CSV 為較新約 **8397** 條。）
+每日排程可在「工作排程器」建立基本工作，每天執行：
+
+```powershell
+python C:\Users\yz\Desktop\FYP\scripts\sync_official_xml.py
+```
+
+下載檔存在 `data/official/YYYY-MM-DD/`，超過 30 天會自動刪除。CSV 匯入仍可作後備。
 
 ## 5. 啟動後端與前端
 

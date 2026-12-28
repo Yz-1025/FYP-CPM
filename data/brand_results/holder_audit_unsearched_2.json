@@ -1,0 +1,402 @@
+[
+  {
+    "holder": "美加康醫藥保健公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://megahong.com.hk/products.php",
+    "evidence": "Searched 美加康醫藥保健公司 大佛喉露 香港 官網 and 大佛喉露 HKC-07183. Opened https://megahong.com.hk/products.php. Page is titled 美加康醫藥保健公司 and lists 大佛水 and 大佛喉露 with 香港衛生署中成藥註冊編號 HKC-07184 and HKC-07183.",
+    "notes": "Official holder site; both database products appear with matching HKC numbers."
+  },
+  {
+    "holder": "天大藥業(香港)有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.tiandapharma.com/tc/bus_productList.php",
+    "evidence": "Searched 天大藥業(香港)有限公司 益安口服液 官網 and 天大藥業 脂康顆粒 香港 HKC-07403. Opened tiandapharma.com product list. Catalog shows 脂康顆粒 and 益安回生口服液. No HKC numbers on the opened pages. Site is 天大藥業有限公司, not the exact HK holder name.",
+    "notes": "Catalog exists but 益安口服液 vs 益安回生口服液 name clash, HKC missing, and listed-company site vs HK holder relationship needs review."
+  },
+  {
+    "holder": "祥泰參茸幼藥行有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 祥泰參茸幼藥行有限公司 寶光超微珍珠末 香港 and 寶光牌 超微珍珠末 祥泰 官網. Results were tcmhongkong.com, ecway.hk, and company-registry directories only. No official brand or company product website found.",
+    "notes": "Do not use tcmhongkong.com or registry pages as official sources."
+  },
+  {
+    "holder": "恒豐泰參茸行有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 恒豐泰參茸行有限公司 美國花旗蔘粉 官網 and 恒豐泰參茸行 官網 hangfungtai. Results were registry pages, a ginseng-trade membership list, and Yue Hwa retailer listings. No official company product site found.",
+    "notes": "Yue Hwa is a retailer, not an official holder site."
+  },
+  {
+    "holder": "靳永福藥廠有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "http://www.coconuttreebrand.com/",
+    "evidence": "Searched 靳永福藥廠有限公司 椰樹牌 驅風油 香港 官網. Historical article cites http://www.coconuttreebrand.com/. WebFetch of http and https returned 403. Browser open showed Cloudflare 'Sorry, you have been blocked'. Search snippets also note the site may be down.",
+    "notes": "Candidate official domain blocked/unavailable after retry. No usable catalog opened."
+  },
+  {
+    "holder": "善億堂藥廠有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.millionkindgroup.com/category/all-products",
+    "evidence": "Searched 善億堂藥廠有限公司 乾隆 驅風油 香港 官網 and 善億堂 881活絡油 HKC-09898. Opened millionkindgroup.com product list. Site is 善億堂中醫診所 / 善億堂中醫藥有限公司, not 善億堂藥廠有限公司. Lists 881活絡油; 乾隆驅風油 not seen. No HKC on the catalog page.",
+    "notes": "Related 善億堂 shop exists, but holder name differs and 乾隆驅風油 was not matched. Input brand for 活絡油 is 善億堂 while public registration snippets show trademark 881."
+  },
+  {
+    "holder": "香港天壽堂藥行有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "http://www.tstmc.com.hk/product.php?ID=4",
+    "evidence": "Searched 香港天壽堂藥行有限公司 姑嫂牌 調經姑嫂丸 官網 and 天壽堂健腎丸 HKC-00964 tstmc.com.hk. Opened http://www.tstmc.com.hk/, product.php?ID=4 and ID=5. Official holder site. Detail pages name 天壽堂調經姑嫂丸 and 天壽堂姑嫂牌健腎丸. Search snippet for ID=4 showed HKC-00965, but the fetched body did not print the HKC number.",
+    "notes": "Unique product-name match to 調經姑嫂丸 and 天壽堂健腎丸. Shop notice says retail store closed from 2025-09, but product pages remain public. HKC not confirmed in fetched body."
+  },
+  {
+    "holder": "香港吳錫奎日本整脊醫藥學會有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://www.ngshekkwai.com/neck-comfort",
+    "evidence": "Searched 香港吳錫奎日本整脊醫藥學會 皇城牌 頸適安 官網. Opened https://www.ngshekkwai.com/ and /neck-comfort. Site names 香港吳錫奎日本整脊醫藥學會有限公司 and products 羓雞丸及頸適安. Neck-comfort page shows HKP-02369, matching sample HKC-02369.",
+    "notes": "Official holder site with product pages. 羓雞丸 is named on the homepage; HKC for 羓雞丸 was not read on the opened pages."
+  },
+  {
+    "holder": "中科健康國際(香港)有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.zhongke.com.hk/",
+    "evidence": "Searched 中科健康國際(香港)有限公司 中科靈芝胞子膠囊 官網 and 中科靈芝孢子膠囊 HKC-01213. Opened zhongke.com.hk homepage and category pages. Official HK holder site with a health-product catalog, but listed items are 靈芝孢子油 / 5X赤靈芝孢子 etc. Exact names 中科靈芝孢子膠囊 and 中科靈芝膠囊 were not found. Mainland pages list 中科灵芝孢子胶囊 as a health food.",
+    "notes": "Official site exists, but registered PCM names do not uniquely match the current HK catalog. Mainland vs HK product identity is unclear."
+  },
+  {
+    "holder": "香港南山藥廠有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "http://nansanhk.com.hk/",
+    "evidence": "Searched 香港南山藥廠有限公司 南山牌 消彤酊 官網 and site:nansanhk.com.hk. Opened http://nansanhk.com.hk/ and index.html. Homepage is a company intro listing 舒筋露、消彤酊. No product catalog or detail page. product.html returned 404. Retailer Yue Hwa pages were ignored.",
+    "notes": "Official domain exists but is a company intro without a usable product catalog."
+  },
+  {
+    "holder": "香港安納聯合制葯有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.lys.cn/",
+    "evidence": "Searched 香港安納聯合制葯有限公司 雷氏 六神丸 天壇牌 官網 and 香港安納聯合制葯有限公司 官網 Honour Drug. No holder product site found. Opened hknno.com/DS4079.html: retailer 康佳丽商城, not official. Mainland manufacturer sites lys.cn and zhpharm-sh.com exist for 雷氏六神丸 and 天壇清涼油.",
+    "notes": "Mainland manufacturer sites vs HK holder 安納. Retailer hknno.com is not an official source."
+  },
+  {
+    "holder": "啟泰藥業(集團)有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "http://www.kaitai-hk.com/",
+    "evidence": "Searched 啟泰藥業(集團)有限公司 啟華 回春丹鹿尾丸 官網 and 啟泰藥業 kaitai 回春丹鹿尾丸 產品. Directories list www.kaitai-hk.com and www.hkkaitai-hk.com. Opened kaitai-hk.com: empty 'Index of /'. hkkaitai-hk.com returned 503; WebFetch said not to retry that host. No product catalog opened.",
+    "notes": "Candidate domains dead, empty, or 503. Only registry/directory and tcmhongkong listings otherwise."
+  },
+  {
+    "holder": "龍發製藥(香港)有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://www.longfar.com.hk/products/beauty--healthy",
+    "evidence": "Searched 龍發製藥(香港)有限公司 排毒美顏寶 官網. First WebFetch of longfar.com.hk returned 500 and browser connection closed; retry of https://www.longfar.com.hk/ succeeded. Opened product page Beauty & Healthy, which states Transitional Reg. No. HKC-02573, matching 排毒美顏寶.",
+    "notes": "HKC-02573 verified on official e-shop. 輕盈版排毒美顏寶 HKC-10332 was not found on the current catalog."
+  },
+  {
+    "holder": "香港濟歲堂中藥廠有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 香港濟歲堂中藥廠有限公司 金裝櫻花之心丹 官網 and 香港濟歲堂中藥廠 濟歲堂 強力感冒靈 官網. Results were company-registry pages. Search engines mixed 濟歲堂 with 千草堂/濟眾堂/濟生堂, which are different holders. No official 濟歲堂 product site found.",
+    "notes": "Do not use 千草堂 or 濟生堂 sites for this holder."
+  },
+  {
+    "holder": "新和環球有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 新和環球有限公司 復方紫荊消傷膏 腦脈利顆粒 香港. Results were registry, HKTDC directory, and tcmhongkong/findmed listings. No official company or brand product website found.",
+    "notes": "Directory pages are not official product sources."
+  },
+  {
+    "holder": "骨科三王牌研究製藥有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://triplekings.com.hk/product.htm",
+    "evidence": "Searched 骨科三王牌研究製藥有限公司 舊患骨刺王 官網. WebFetch of product.htm dropped the connection. Browser opened https://triplekings.com.hk/ and /product.htm. Official holder site. Catalog names 舊患骨刺王 and 新傷跌打王 with ingredients matching the samples. HKC numbers were not printed on the product page.",
+    "notes": "Unique product-name match on official catalog. Fetch failed once; browser used as alternate open."
+  },
+  {
+    "holder": "聯合製藥公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 聯合製藥公司 岳陽樓 四藤素 香港 官網. Results were tcmhongkong, findmed, HKTDC, and registry pages. No official product website found.",
+    "notes": "A later 聯合製藥有限公司 registry hit is not treated as an official product site."
+  },
+  {
+    "holder": "大安製藥廠",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 大安製藥廠 牛頭牌 通血丸 風痛靈 香港. Results were tcmhongkong, DH recall notices, and CMDevFund lists. No official brand or company product website found.",
+    "notes": "Government recall notice is not a product catalog."
+  },
+  {
+    "holder": "黃體超製藥廠",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 黃體超製藥廠 瀉利丹 兒科散 香港 官網. Results were a historical-shop article, DH recall notice, and tcmhongkong listings. No official product website found.",
+    "notes": "Historical article is not an official catalog."
+  },
+  {
+    "holder": "山洋企業有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://sealand-hk.com/shop/",
+    "evidence": "Searched 山洋企業有限公司 慶康 雲芝糖肽精華 香港 官網. Opened sealand-hk.com homepage, shop, and contact page. Contact page names Sealand Enterprises Ltd. Shop lists 雲芝糖肽PSP精華 60/300粒, matching 雲芝糖肽精華 and pack sizes. Homepage snippet mentioned HKC-07947 for the 保健 line; fetched shop body did not print HKC-16425.",
+    "notes": "Official direct e-shop with unique product-name match for 雲芝糖肽精華. Holder Chinese name 山洋企業有限公司 was not printed on the fetched English contact page."
+  },
+  {
+    "holder": "東大藥業公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://www.chaisentomg.com/products/east-great-menthol-ointment",
+    "evidence": "Searched 東大藥業公司 東大強力薄荷膏 香港 官網 and EAST GREAT MENTHOL OINTMENT chaisentomg HKC. Opened chaisentomg.com and the menthol ointment product page. About page says 濟生堂 was formerly 東大藥業公司. Product page shows Registration Number HKC-10851, 85g, matching 東大強力薄荷膏.",
+    "notes": "HKC-10851 verified. 東大腳菌清 appears on a 濟生堂 promo snippet; successor-company relationship is documented on the about page."
+  },
+  {
+    "holder": "中玉(香港)貿易公司 (現代中醫葯企業經營)",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.linheng.com.cn/cpxq_02.php",
+    "evidence": "Searched 中玉(香港)貿易公司 現代中醫葯 胰康靈沖劑 林恆 螺旋藻. No HK holder site found. Mainland 海南林恒制药 site lists 螺旋藻胶囊 with 国药准字, not HKC-12186. 胰康靈沖劑 only appeared on registry/tcmhongkong pages.",
+    "notes": "Mainland manufacturer catalog vs HK trading-holder mismatch. Product matching for 螺旋藻膠囊 is uncertain."
+  },
+  {
+    "holder": "濟康製藥診療中心有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 濟康製藥診療中心有限公司 五參丸 益氣解毒丸 官網. Results were registry pages and tcmhongkong/findmed listings. No official product website found.",
+    "notes": "Registry pages are not official sources."
+  },
+  {
+    "holder": "中健國際集團有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "http://zhongjian.5dgz.com/",
+    "evidence": "Searched 中健國際集團有限公司 國珍 松花粉 香港 官網. Opened zhongjian.5dgz.com: company profile only, no product catalog. Search also pointed to mainland 国珍 / 新时代 sites guozhen.cn and 5dgz.com.",
+    "notes": "HK holder page has no catalog. Mainland brand sites vs HK holder need review before matching 松花粉 / 松花伴侶片."
+  },
+  {
+    "holder": "美得集團有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://taitongah.com.sg/zh/%e9%9d%92%e8%8d%89%e6%b2%b9/",
+    "evidence": "Searched 美得集團有限公司 雙蝦標 青草油 香港 官網. No HK holder site found. Opened Singapore manufacturer Tai Tong Ah page for 双虾标青草油, 14ml/28ml. No HKC number. HK holder is 美得集團有限公司.",
+    "notes": "Overseas manufacturer site vs HK registration holder. Catalog exists but holder relationship and HKC matching need review."
+  },
+  {
+    "holder": "香港四時春製藥廠有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.royalmedic.com.hk/zh-hk/product/BestSellers/hero_Cs4",
+    "evidence": "Searched 香港四時春製藥廠有限公司 御藥堂 蟲草菌絲體 官網. Opened Royal Medic product page for 培植蟲草菌絲體Cs-4, 60 capsules x 300mg. Page does not name holder 香港四時春製藥廠有限公司 and does not show HKC-16492 or HKC-17642. Two database records have nearly the same product name.",
+    "notes": "Brand site catalog exists, but holder is not named and two similar Cs-4 registrations cannot be uniquely matched."
+  },
+  {
+    "holder": "東方紅藥業有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "https://www.tfh.com.hk/",
+    "evidence": "Searched 東方紅藥業有限公司 野生靈芝膠囊 香港 官網. Directories cite www.tfh.com.hk. WebFetch of https and http returned 500 twice. Browser navigation did not load the site. Search snippets describe company history; one snippet said the online shop was closed.",
+    "notes": "Candidate official domain returned 500 after retry. No product catalog opened."
+  },
+  {
+    "holder": "曼卿堂集團控股有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 曼卿堂集團控股有限公司 養陰樂糖 胃康泰 官網. Results were registry pages and tcmhongkong/ecway listings. No official product website found.",
+    "notes": "Registry pages are not official sources."
+  },
+  {
+    "holder": "國際傳統醫藥養生研究院責任有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 國際傳統醫藥養生研究院 璇玑堂 璇玑化積貼 香港 and 璇玑堂 官網 化積貼 香港. Results were tcmhongkong/findmed, a Baidu Baike person page, and unrelated mainland 璇玑堂 companies. No official product website for the HK holder found.",
+    "notes": "Unrelated mainland companies with similar names were not treated as official sources."
+  },
+  {
+    "holder": "中國製藥(香港)股份有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://www.cpcpharm.com/",
+    "evidence": "Searched 中國製藥(香港)股份有限公司 健身養生丸 新方辣椒膏膠布 and 中國製藥(香港)股份有限公司 官網. Opened cpcpharm.com. Site is 中國製藥股份有限公司 with HK address, product themes are growth/allergy/nutrition. 健身養生丸 and 新方辣椒膏膠布 were not seen. Other hits were CSPC / 中國製藥集團, a different listed group.",
+    "notes": "Name-similar site found, but products do not match database records. Do not confuse with 石藥/CSPC."
+  },
+  {
+    "holder": "滿貫環球有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "https://www.tycoongroup.com.hk/zh/",
+    "evidence": "Searched 滿貫環球有限公司 疏風解毒膠囊 药信 太極牌 香港 and 滿貫集團 官網 tycoon 疏風解毒膠囊. Opened tycoongroup.com.hk. Page is a group intro for 滿貫集團控股有限公司 with brand slogans, no product catalog or 疏風解毒膠囊 detail. News reports describe 滿貫 as HK/Macau agent for 药信.",
+    "notes": "Group site is company intro without a product catalog. Holder is 滿貫環球有限公司, while the opened site is the listed group."
+  },
+  {
+    "holder": "武華堂(香港)國葯有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 武華堂(香港)國葯有限公司 益心酮滴丸 丹皮酚軟膏 and 武華堂 香港 國葯 官網 益心酮. Results were registry pages, tcmhongkong, and mainland pharmacy price pages for 长春普华制药. No official HK holder product website found.",
+    "notes": "Mainland manufacturer listings are not an official HK holder site."
+  },
+  {
+    "holder": "協通事業有限公司",
+    "count": 2,
+    "status": "可用",
+    "url": "https://kyotsujigyo.net/products/vitalifex",
+    "evidence": "Searched 協通事業有限公司 肝腎力 養肝力 香港 官網. Opened kyotsujigyo.net product pages and vitalifex.com. 肝腎力 page shows 香港註冊中成藥編號 HKC-18123. 養肝力 page shows HKC-18124. Site names 協通事業 / Kyotsujigyo Ltd.",
+    "notes": "Official direct e-shop; both sample HKC numbers verified."
+  },
+  {
+    "holder": "麒麟藥業(香港)有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "http://www.tatonline.net/",
+    "evidence": "Searched 麒麟藥業(香港)有限公司 太安堂 麒麟丸 官網. SZSE annual report identifies 麒麟药业（香港）有限公司 as a wholly owned subsidiary of 广东太安堂药业. Mainland site tatonline.net lists 麒麟丸. WebFetch of tatonline.net timed out twice; browser navigation did not load the intended page.",
+    "notes": "Mainland parent site vs HK holder. Catalog not successfully opened this round; matching remains uncertain."
+  },
+  {
+    "holder": "弘本藥業有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 弘本藥業有限公司 七味地黃膠囊 香港 官網. Results were registry pages and tcmhongkong/findmed listings. No official product website found.",
+    "notes": "Registry pages are not official sources."
+  },
+  {
+    "holder": "葵花醫藥集團(香港)有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://kuihuayaoye.com/",
+    "evidence": "Searched 葵花醫藥集團(香港)有限公司 小兒肺熱咳喘口服液 官網 and site:kuihuayaoye.com 护肝片. Opened kuihuayaoye.com. Mainland listed parent site shows 护肝片 among hot products. HK holder is a subsidiary. No HKC numbers. 小兒肺熱咳喘口服液 is a mainland core product of the group.",
+    "notes": "Mainland parent catalog vs HK holder. HKC missing; product matching to HK registrations needs review."
+  },
+  {
+    "holder": "承諾國際有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://silroc.com.hk/about-silroc-international/",
+    "evidence": "Searched 承諾國際有限公司 以嶺 前列寧膠囊 糖樂寧顆粒 香港 and 承諾國際 silroc 糖樂寧顆粒 前列寧. Opened silroc.com.hk about page: company intro for 承諾國際有限公司, no catalog of 前列寧膠囊 or 糖樂寧顆粒. Another silroc page discusses 以嶺 Sugar-Lock probiotic, not the registered PCM names.",
+    "notes": "Holder site exists as company/service intro. Registered products were not matched on a catalog or detail page."
+  },
+  {
+    "holder": "和治漢方藥業有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "http://www.tjhezhijituan.com/",
+    "evidence": "Searched 和治漢方藥業有限公司 葛根湯顆粒 蘇合香丸 香港 官網 and 和治 蘇合香丸 HKC-18777 官網. Opened tjhezhijituan.com: mainland group intro, no HK product catalog. WeChat article reports 【和治】葛根汤颗粒 HKC-18773. No HK holder product site found.",
+    "notes": "Mainland parent site vs HK holder. 蘇合香丸 is a common generic name with multiple manufacturers."
+  },
+  {
+    "holder": "博義醫藥科技有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 博義醫藥科技有限公司 漢禧院 蛇膽咳痰清 香港 and 博義醫藥科技有限公司 漢禧院 官網. Results were ecway/drugsea registration snippets and a job ad. No official product website found.",
+    "notes": "Registration snippets are not official brand sites."
+  },
+  {
+    "holder": "愛爾發(香港)生物技術股份有限公司",
+    "count": 2,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 愛爾發(香港)生物技術股份有限公司 複方阿膠補血口服液 腎保片 and 愛爾發 香港 生物技術 腎保片 官網. No HK holder product site. Mainland alphy.com.cn is Yunnan Alphy astaxanthin business and does not list the registered PCM products.",
+    "notes": "Mainland namesake site is a different product line and was not treated as a matching catalog."
+  },
+  {
+    "holder": "香港張仲景集團有限公司",
+    "count": 2,
+    "status": "需要人工審查",
+    "url": "https://cn.zzjint.com/cpzx_details/15.html",
+    "evidence": "Searched 香港張仲景集團有限公司 仲景 六味地黃丸 濃縮丸 官網. Opened zzjint.com product page for 六味地黃丸 濃縮丸 and contact page naming 香港張仲景集團有限公司. Page does not show HKC-18869 or the exact registered name 六味地黃丸（濃縮丸）. Mainland zhongjing.cn also lists 六味地黄丸.",
+    "notes": "Group site exists and names the HK holder on the contact page, but HKC is missing and 六味地黃丸 is a common name. Matching needs review."
+  },
+  {
+    "holder": "興利貿易發展有限公司",
+    "count": 1,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 興利貿易發展有限公司 青草商標 青草油 香港 官網. Results were tcmhongkong, registry, yellow pages, and Lung Fung retailer. No official holder product site found.",
+    "notes": "Lung Fung is a retailer, not an official source."
+  },
+  {
+    "holder": "寶人和五寶油葯酒廠",
+    "count": 1,
+    "status": "可用",
+    "url": "https://poyanwoo.com.hk/products.php",
+    "evidence": "Searched 寶人和五寶油葯酒廠 五寶油 香港 官網. Opened poyanwoo.com.hk and products.php. Official factory site. Product page states 寶人和五寶油 has 中成藥註冊編號 HKC-00141.",
+    "notes": "HKC-00141 verified on official product page."
+  },
+  {
+    "holder": "利來藥業有限公司",
+    "count": 1,
+    "status": "可用",
+    "url": "https://loyaladv.com.hk/product_cat.php",
+    "evidence": "Searched 利來藥業有限公司 特靈辣椒膠布 香港 and site:loyaladv.com.hk. Opened loyaladv.com.hk homepage and product_cat.php. Official holder site. Catalog lists 特靈辣椒膠布 under 藥膏膠布. HKC-00154 was not printed on the catalog page.",
+    "notes": "Unique product-name match on official catalog. Homepage itself is mostly contact details; catalog page was used."
+  },
+  {
+    "holder": "主恩中醫藥廠有限公司",
+    "count": 1,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 主恩中醫藥廠有限公司 濕疹清皮膚浸洗劑 官網. Results were registry pages, tcmhongkong, and retailer MobiCares. No official holder product website found.",
+    "notes": "MobiCares is a retailer, not an official source."
+  },
+  {
+    "holder": "天一藥廠",
+    "count": 1,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 天一藥廠 口臭丸 香港 官網. Taiwan 天一藥廠股份有限公司 site tian-i.com.tw is a different company. HK product appears on HKTVmall and pharmacy retailer pages only. No official HK holder site found.",
+    "notes": "Taiwan namesake site and HKTVmall listings are not official HK holder sources."
+  },
+  {
+    "holder": "東領實業股份有限公司",
+    "count": 1,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 東領實業股份有限公司 育如 燒燙寧 香港 官網. Results were registry, tcmhongkong, and Taiwan 東領企業 procatch.com, a glue-trap manufacturer. No official HK holder product site found.",
+    "notes": "Taiwan 東領企業 is a different company."
+  },
+  {
+    "holder": "何明性堂製葯廠",
+    "count": 1,
+    "status": "不可用",
+    "url": "",
+    "evidence": "Searched 何明性堂製葯廠 雙料紅丸 香港 官網. Results were tcmhongkong, a Taiwan wiki brand history, and mentions of Taobao/retail. No official product website found.",
+    "notes": "Wiki and marketplace mentions are not official sources."
+  },
+  {
+    "holder": "嘉應國際集團有限公司",
+    "count": 1,
+    "status": "需要人工審查",
+    "url": "https://www.gdjyzy.com.cn/",
+    "evidence": "Searched 嘉應國際集團有限公司 嘉應牌 雙料喉風散 官網 and 嘉應牌雙料喉風散 HKC-00424 註冊持有人. Opened gdjyzy.com.cn. Mainland manufacturer catalog lists 双料喉风散. Input holder is 嘉應國際集團有限公司. Public snippets for HKC-00424 name holder 中國宏興藥品有限公司. No HKC on the mainland homepage.",
+    "notes": "Mainland manufacturer site vs HK holder, plus holder-name clash on public registration snippets. Matching is uncertain."
+  },
+  {
+    "holder": "蓬瀛仙館",
+    "count": 1,
+    "status": "可用",
+    "url": "https://www.fysk.org/chinesemedical-medicine/",
+    "evidence": "Searched 蓬瀛仙館 蓬瀛跌打酒 官網. Opened https://www.fysk.org/chinesemedical-medicine/. Official temple site. Page describes 蓬瀛跌打酒, registration under the Chinese Medicine Ordinance, and the Tuen Mun factory. Fetched body did not print HKC-00527.",
+    "notes": "Unique product-name match to 蓬瀛跌打酒(忌食) on the official site. HKC not read on the opened page."
+  }
+]

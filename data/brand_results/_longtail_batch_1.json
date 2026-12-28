@@ -1,0 +1,1198 @@
+[
+  {
+    "brand": "一草堂",
+    "count": 4,
+    "holders": [
+      [
+        "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02013",
+        "name": "強力舒筋活絡膏",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-04304",
+        "name": "安宮牛黃丸",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05001",
+        "name": "白鳳丸",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+    "holder_url": "https://www.hkcct.com.hk/"
+  },
+  {
+    "brand": "仁德堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17191",
+        "name": "正黑鬼油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16979",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17010",
+        "name": "複方正紅花油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "仁槺堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17095",
+        "name": "活絡油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16980",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17023",
+        "name": "複方正紅花油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "健生堂",
+    "count": 4,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02096",
+        "name": "健生堂滴珠紅花油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-02155",
+        "name": "健生堂極品金裝破痛油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-09252",
+        "name": "健生堂極品金裝正黑鬼油",
+        "holder": "美利加藥廠有限公司"
+      }
+    ],
+    "primary_holder": "美利加藥廠有限公司",
+    "holder_url": "http://shop.merika.com.hk/"
+  },
+  {
+    "brand": "克療痰",
+    "count": 4,
+    "holders": [
+      [
+        "濟生堂製藥廠有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-10869",
+        "name": "克療痰傷風感冒靈",
+        "holder": "濟生堂製藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-10870",
+        "name": "克療痰",
+        "holder": "濟生堂製藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-10872",
+        "name": "德國東大克療痰",
+        "holder": "濟生堂製藥廠有限公司"
+      }
+    ],
+    "primary_holder": "濟生堂製藥廠有限公司",
+    "holder_url": "https://www.chaisentomg.com/"
+  },
+  {
+    "brand": "千壽堂",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-15107",
+        "name": "靈芝當歸珍珠燕窩白鳳丸",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15926",
+        "name": "燕窩珍珠七厘散",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15925",
+        "name": "燕窩珍珠猴子散",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "太陽牌",
+    "count": 4,
+    "holders": [
+      [
+        "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-10691",
+        "name": "八寶驚風散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10729",
+        "name": "七厘散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10740",
+        "name": "猴棗散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+    "holder_url": "https://www.hkhuichuntang.com/"
+  },
+  {
+    "brand": "寶塔牌",
+    "count": 4,
+    "holders": [
+      [
+        "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+        3
+      ],
+      [
+        "關東百源堂(靈藥德興堂)聯合藥廠有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05703",
+        "name": "五寶散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05737",
+        "name": "五寶丸",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10713",
+        "name": "猴棗川貝末",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+    "holder_url": "https://www.hkhuichuntang.com/"
+  },
+  {
+    "brand": "寶如剛",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02285",
+        "name": "排毒美顏素",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15103",
+        "name": "利脈通",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15120",
+        "name": "安卡仙清熱丸-400",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "尚品康正堂三蠍標金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17099",
+        "name": "活絡油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17184",
+        "name": "正黑鬼油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16965",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "康力",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-04203",
+        "name": "靈芝孢子精華",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-01448",
+        "name": "珠珀散",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-03137",
+        "name": "雲芝",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "御峰堂",
+    "count": 4,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02093",
+        "name": "星加坡嘜金牛商標滴珠正紅花油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-09254",
+        "name": "星加坡嘜金牛商標正黑鬼油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-01282",
+        "name": "星加坡嘜金牛商標美康活絡油",
+        "holder": "美利加藥廠有限公司"
+      }
+    ],
+    "primary_holder": "美利加藥廠有限公司",
+    "holder_url": "http://shop.merika.com.hk/"
+  },
+  {
+    "brand": "御龍堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17026",
+        "name": "複方正紅花油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17044",
+        "name": "驅風油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17532",
+        "name": "正垃圾草油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "德國華特莎博士",
+    "count": 4,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05650",
+        "name": "利膽排石靈",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05652",
+        "name": "風痛關刺靈",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05665",
+        "name": "通脈靈",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      }
+    ],
+    "primary_holder": "永明公司 (永盛國際企業有限公司經營)",
+    "holder_url": "https://www.wmm.com.hk/products"
+  },
+  {
+    "brand": "忠興堂",
+    "count": 4,
+    "holders": [
+      [
+        "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+        3
+      ],
+      [
+        "香港忠信製藥廠",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05198",
+        "name": "加滅咳特效化痰止咳露",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11552",
+        "name": "強力滲透活絡膏",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15830",
+        "name": "蜜煉燕窩川貝枇杷膏",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+    "holder_url": "https://hungwin.hk/"
+  },
+  {
+    "brand": "怡樂堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-16990",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17036",
+        "name": "驅風油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17529",
+        "name": "正垃圾草油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "恆威龍永旺",
+    "count": 4,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02157",
+        "name": "星加坡嘜恆威龍永旺金庄破痛油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-02215",
+        "name": "星加坡嘜恆威龍永旺萬應金庄強力活絡油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-02216",
+        "name": "恆威龍永旺活絡油",
+        "holder": "美利加藥廠有限公司"
+      }
+    ],
+    "primary_holder": "美利加藥廠有限公司",
+    "holder_url": "http://shop.merika.com.hk/"
+  },
+  {
+    "brand": "斑馬牌",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        3
+      ],
+      [
+        "聯益葯業有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-15128",
+        "name": "消腫追風活絡膏",
+        "holder": "聯益葯業有限公司"
+      },
+      {
+        "pcmNo": "HKC-03272",
+        "name": "燕窩珍珠保嬰丹",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-07740",
+        "name": "天然靈芝孢子丸",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "春生厚",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        3
+      ],
+      [
+        "華星製藥有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17167",
+        "name": "萬應止痛膏",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16663",
+        "name": "三清膠囊",
+        "holder": "華星製藥有限公司"
+      },
+      {
+        "pcmNo": "HKC-16919",
+        "name": "千里追風油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "杏春堂",
+    "count": 4,
+    "holders": [
+      [
+        "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-10352",
+        "name": "七厘散",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10353",
+        "name": "保嬰丹",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10357",
+        "name": "五寶丸",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+    "holder_url": "https://www.hkcct.com.hk/"
+  },
+  {
+    "brand": "梁財信五像牌",
+    "count": 4,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        3
+      ],
+      [
+        "景豐香港貿易有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05142",
+        "name": "跌打田七藥酒",
+        "holder": "康溢醫藥有限公司"
+      },
+      {
+        "pcmNo": "HKC-05141",
+        "name": "跌打丸",
+        "holder": "康溢醫藥有限公司"
+      },
+      {
+        "pcmNo": "HKC-14637",
+        "name": "擁正活絡寶膠布",
+        "holder": "康溢醫藥有限公司"
+      }
+    ],
+    "primary_holder": "康溢醫藥有限公司",
+    "holder_url": "https://canhealth-pharm.com/products.html"
+  },
+  {
+    "brand": "榮生",
+    "count": 4,
+    "holders": [
+      [
+        "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05700",
+        "name": "八寶驚風散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05724",
+        "name": "猴棗散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05726",
+        "name": "七厘散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+    "holder_url": "https://www.hkhuichuntang.com/"
+  },
+  {
+    "brand": "洪七公",
+    "count": 4,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-04520",
+        "name": "獅子油",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-04507",
+        "name": "正紅花油",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-04531",
+        "name": "強力活絡油",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      }
+    ],
+    "primary_holder": "永明公司 (永盛國際企業有限公司經營)",
+    "holder_url": "https://www.wmm.com.hk/products"
+  },
+  {
+    "brand": "海燕牌",
+    "count": 4,
+    "holders": [
+      [
+        "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05697",
+        "name": "猴棗散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05736",
+        "name": "七厘散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-05738",
+        "name": "八寶驚風散",
+        "holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+    "holder_url": "https://www.hkhuichuntang.com/"
+  },
+  {
+    "brand": "添壽堂",
+    "count": 4,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        3
+      ],
+      [
+        "香港忠信製藥廠",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-12764",
+        "name": "牛黃解毒片",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-12767",
+        "name": "銀翹解毒片",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11667",
+        "name": "柴胡葛根湯",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      }
+    ],
+    "primary_holder": "永明公司 (永盛國際企業有限公司經營)",
+    "holder_url": "https://www.wmm.com.hk/products"
+  },
+  {
+    "brand": "濟和堂",
+    "count": 4,
+    "holders": [
+      [
+        "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-08474",
+        "name": "海狗丸",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15846",
+        "name": "驅風萬應活絡油",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15993",
+        "name": "金庄正紅花油",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+    "holder_url": "https://hungwin.hk/"
+  },
+  {
+    "brand": "玉翔",
+    "count": 4,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-12777",
+        "name": "疳積花塔糖錠",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11638",
+        "name": "開奶茶顆粒沖劑",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11657",
+        "name": "雙料葛根湯",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      }
+    ],
+    "primary_holder": "永明公司 (永盛國際企業有限公司經營)",
+    "holder_url": "https://www.wmm.com.hk/products"
+  },
+  {
+    "brand": "生科",
+    "count": 4,
+    "holders": [
+      [
+        "香港生物科技研究院有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-05180",
+        "name": "生科活靈芝",
+        "holder": "香港生物科技研究院有限公司"
+      },
+      {
+        "pcmNo": "HKC-12001",
+        "name": "生科活紅景天",
+        "holder": "香港生物科技研究院有限公司"
+      },
+      {
+        "pcmNo": "HKC-12005",
+        "name": "生科活山楂",
+        "holder": "香港生物科技研究院有限公司"
+      }
+    ],
+    "primary_holder": "香港生物科技研究院有限公司",
+    "holder_url": "https://www.nutrigreen.com/"
+  },
+  {
+    "brand": "聰寶",
+    "count": 4,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-12782",
+        "name": "疳積花塔糖錠",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11652",
+        "name": "牛黃琥珀猴棗散",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-11669",
+        "name": "七星茶顆粒沖劑",
+        "holder": "永明公司 (永盛國際企業有限公司經營)"
+      }
+    ],
+    "primary_holder": "永明公司 (永盛國際企業有限公司經營)",
+    "holder_url": "https://www.wmm.com.hk/products"
+  },
+  {
+    "brand": "興寧",
+    "count": 4,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        3
+      ],
+      [
+        "東方國際保健品有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00349",
+        "name": "千里追風精製活絡油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-14209",
+        "name": "行血寧痛膏",
+        "holder": "東方國際保健品有限公司"
+      },
+      {
+        "pcmNo": "HKC-16210",
+        "name": "興寧堂跌打四季平安膏",
+        "holder": "美利加藥廠有限公司"
+      }
+    ],
+    "primary_holder": "美利加藥廠有限公司",
+    "holder_url": "http://shop.merika.com.hk/"
+  },
+  {
+    "brand": "萬和堂",
+    "count": 4,
+    "holders": [
+      [
+        "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-10267",
+        "name": "化痰靈猴散",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10271",
+        "name": "八寶驚風散",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-10269",
+        "name": "七厘散",
+        "holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+    "holder_url": "https://www.hkcct.com.hk/"
+  },
+  {
+    "brand": "萬春堂",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-15927",
+        "name": "調經姑嫂丸",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-03656",
+        "name": "珍珠燕窩靈芝參茸白鳳丸",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-14521",
+        "name": "珍珠燕窩淨體排毒素",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "萬草堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17097",
+        "name": "活絡油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16982",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17027",
+        "name": "複方正紅花油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "虎頭牌",
+    "count": 4,
+    "holders": [
+      [
+        "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-15843",
+        "name": "通血透骨丸",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-15999",
+        "name": "骨痛靈",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-16006",
+        "name": "風痛靈",
+        "holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)"
+      }
+    ],
+    "primary_holder": "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+    "holder_url": "https://hungwin.hk/"
+  },
+  {
+    "brand": "誠興堂金裝萬應",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-17198",
+        "name": "正黑鬼油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-16986",
+        "name": "複方莪朮油",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-17015",
+        "name": "複方正紅花油",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "金至尊",
+    "count": 4,
+    "holders": [
+      [
+        "星洲藥業",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-01997",
+        "name": "金老子破痛油",
+        "holder": "星洲藥業"
+      },
+      {
+        "pcmNo": "HKC-01689",
+        "name": "鳳嘜正白樹油",
+        "holder": "星洲藥業"
+      },
+      {
+        "pcmNo": "HKC-04889",
+        "name": "金大班荳蔻油",
+        "holder": "星洲藥業"
+      }
+    ],
+    "primary_holder": "星洲藥業",
+    "holder_url": "https://singaporemedicine.com.hk/"
+  },
+  {
+    "brand": "雙龍嘜",
+    "count": 4,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-02101",
+        "name": "星加坡華潤堂雙龍嘜正紅花油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-02154",
+        "name": "星加坡華潤堂雙龍嘜破痛油",
+        "holder": "美利加藥廠有限公司"
+      },
+      {
+        "pcmNo": "HKC-09256",
+        "name": "星加坡華潤堂雙龍嘜正黑鬼油",
+        "holder": "美利加藥廠有限公司"
+      }
+    ],
+    "primary_holder": "美利加藥廠有限公司",
+    "holder_url": "http://shop.merika.com.hk/"
+  },
+  {
+    "brand": "雷春堂",
+    "count": 4,
+    "holders": [
+      [
+        "順升實業有限公司",
+        4
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-06910",
+        "name": "精製牛黃解毒片",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-06939",
+        "name": "烏雞白鳳丸",
+        "holder": "順升實業有限公司"
+      },
+      {
+        "pcmNo": "HKC-06946",
+        "name": "北京銀翹解毒片",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "順升實業有限公司",
+    "holder_url": "https://www.yeeontong.com.hk/"
+  },
+  {
+    "brand": "龍囍",
+    "count": 4,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        3
+      ],
+      [
+        "聯益葯業有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-15121",
+        "name": "追風透骨膏",
+        "holder": "聯益葯業有限公司"
+      },
+      {
+        "pcmNo": "HKC-14522",
+        "name": "珠珀燕窩七厘散",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      },
+      {
+        "pcmNo": "HKC-14519",
+        "name": "珠珀燕窩保嬰丹",
+        "holder": "北京製藥廠 (聯益葯業有限公司經營)"
+      }
+    ],
+    "primary_holder": "北京製藥廠 (聯益葯業有限公司經營)",
+    "holder_url": "https://lypmedicine.com/shop/"
+  },
+  {
+    "brand": "中和堂",
+    "count": 3,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ],
+      [
+        "順升實業有限公司",
+        1
+      ]
+    ],
+    "samples": [
+      {
+        "pcmNo": "HKC-00751",
+        "name": "蜜煉燕窩羅漢果三蛇胆川貝枇杷露",
+        "holder": "康溢醫藥有限公司"
+      },
+      {
+        "pcmNo": "HKC-00968",
+        "name": "燕窩羅漢果川貝枇杷膏",
+        "holder": "康溢醫藥有限公司"
+      },
+      {
+        "pcmNo": "HKC-18170",
+        "name": "安宮牛黃丸",
+        "holder": "順升實業有限公司"
+      }
+    ],
+    "primary_holder": "康溢醫藥有限公司",
+    "holder_url": "https://canhealth-pharm.com/products.html"
+  }
+]

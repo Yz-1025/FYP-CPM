@@ -38,6 +38,7 @@ export function mapProduct(doc, sharedNames = new Set(), packingsOverride, packi
 
   return {
     pcmNo: doc.pcmNo,
+    officialStatus: doc.official?.status ?? null,
     firstIssueDate: doc.firstIssueDate ?? null,
     sharedName: sharedNames.has(doc.display?.name?.zh),
     name: field(doc.display?.name),

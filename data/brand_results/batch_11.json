@@ -1,0 +1,590 @@
+[
+  {
+    "brand": "健和堂雙子龍金裝萬應",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "健福堂",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 健福堂 was not found in the fetched product list. Samples were not matched to an opened official product page.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "兆坤堂",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        1
+      ],
+      [
+        "歐化藥業(香港)有限公司",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 兆坤堂 was not found in the fetched product list. Samples were not matched to an opened official product page. Two holders (康溢、歐化); opened catalog is 康溢 only.",
+    "notes": "Dual holders; 歐化藥業 holder not audited on a separate official catalog here."
+  },
+  {
+    "brand": "八仙",
+    "count": 2,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        1
+      ],
+      [
+        "鴻運貿易(國際)有限公司",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "Opened https://www.merika.com.hk/ and Merika shop. Shop search did not surface product detail pages for this trademark. Opened manufacturer list did not include this brand. Samples split across 美利加 and 鴻運貿易 holders.",
+    "notes": "Two holders; Merika shop did not list 八仙舒筋活絡油 or 舒筋活絡透骨貼."
+  },
+  {
+    "brand": "利源祥",
+    "count": 2,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "Opened 聯益藥業 official shop and site search. Published catalog brands are 永濟堂、壽康堂、仁濟堂、金城牌、京檀牌 etc. 利源祥 was not listed and site search returned no product hits.",
+    "notes": "Holder shop is official for 北京製藥廠 (聯益經營) but this brand is absent from the public catalog."
+  },
+  {
+    "brand": "利興金裝萬應腰肩頸椎",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "協通事業",
+    "count": 2,
+    "holders": [
+      [
+        "協通事業有限公司",
+        2
+      ]
+    ],
+    "status": "可用",
+    "url": "https://kyotsujigyo.net/products/vitalifex",
+    "evidence": "Opened 協通事業 official shop product page 肝腎力; body shows Hong Kong registered PCM HKC-18123, matching batch sample 肝腎力 HKC-18123. Shop search also lists 養肝力 (sample HKC-18124) on the same official domain.",
+    "notes": "Official site of 協通事業有限公司; second sample 養肝力 was seen in shop search but detailed page not opened this run."
+  },
+  {
+    "brand": "南洋星加坡雙虎標",
+    "count": 2,
+    "holders": [
+      [
+        "星加坡魚尾獅(國際)藥油廠",
+        2
+      ]
+    ],
+    "status": "可用",
+    "url": "https://singapore-merlion.com/search?q=%E9%9B%99%E8%99%8E%E6%A8%99",
+    "evidence": "Opened manufacturer site https://singapore-merlion.com/ and shop search for 雙虎標 / 風痛骨痛. Listed 雙虎標 風痛骨痛 千里追痛油 and 雙虎標 活絡/千里追風 oils under 星加坡魚尾獅(國際)藥油廠, matching samples 風痛骨痛千里追痛油 and 活絡油.",
+    "notes": "Opened product bodies did not print HKC numbers for the sampled oils."
+  },
+  {
+    "brand": "博士特方",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        1
+      ],
+      [
+        "歐化藥業(香港)有限公司",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 博士特方 was not found in the fetched product list. Samples were not matched to an opened official product page. Two holders.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "合和堂",
+    "count": 2,
+    "holders": [
+      [
+        "北京製藥廠 (聯益葯業有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://lypmedicine.com/shop/",
+    "evidence": "Opened 聯益藥業 official shop and site search. Published catalog brands are 永濟堂、壽康堂、仁濟堂、金城牌、京檀牌 etc. 合和堂 was not listed and site search returned no product hits.",
+    "notes": "Holder shop is official for 北京製藥廠 (聯益經營) but this brand is absent from the public catalog."
+  },
+  {
+    "brand": "合和堂五虎標金裝萬應",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "向海堂",
+    "count": 2,
+    "holders": [
+      [
+        "香港永康製藥有限公司",
+        1
+      ],
+      [
+        "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.winghonghk.com/",
+    "evidence": "Opened https://www.winghonghk.com/. Site describes 港品一家 health supplements, not a 向海堂 PCM catalog. Sample 強力腦活素 (永康) and 安宮牛黃丸 (千草堂) were not listed. Two holders.",
+    "notes": "Dual holders; primary site is 香港永康製藥 but samples span another manufacturer."
+  },
+  {
+    "brand": "品利",
+    "count": 2,
+    "holders": [
+      [
+        "嶺南藥廠(香港)有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "http://www.lingnam.hk/index.php/tc/products/lingnam",
+    "evidence": "Opened 嶺南藥廠 official site; about text states 品利 is among factory brands. Opened 嶺南 product pages (e.g. 嶺南黑鬼油) use 嶺南 trademark, not 品利, and did not show sample names 千里追風油/活絡油 with 品利 wording.",
+    "notes": "Holder official site exists; trademark vs 嶺南-labeled PDPs needs manual confirmation."
+  },
+  {
+    "brand": "嘉慶堂",
+    "count": 2,
+    "holders": [
+      [
+        "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/chichuntang",
+    "evidence": "Opened 鴻運貿易 https://www.hungwin.hk/ and 濟眾堂 catalog. 嘉慶堂 trademark and samples 蜜煉燕窩川貝枇杷膏 / 金裝烏雞白鳳丸 were not found on opened pages.",
+    "notes": "Holder shop lists mainly 濟眾堂 and other group lines."
+  },
+  {
+    "brand": "國泰堂",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 國泰堂 was not found in the fetched product list. Samples were not matched to an opened official product page.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "地球牌",
+    "count": 2,
+    "holders": [
+      [
+        "香港濟眾堂中藥廠 (鴻運貿易(國際)有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/",
+    "evidence": "Opened 鴻運貿易 official shop and search. 地球牌 and samples 特效胃靈、舒絡寶 were not on opened catalog pages.",
+    "notes": "Same holder as 濟眾堂; trademark not located."
+  },
+  {
+    "brand": "壽龍",
+    "count": 2,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.wmm.com.hk/products",
+    "evidence": "Opened https://www.wmm.com.hk/ homepage and category catalogs (products?id=100-112). Pages show 永明-branded items with some HKC numbers, but 壽龍 trademark and samples 金裝猴子散/金裝保嬰丹 were not found.",
+    "notes": "永明公司 official site; OEM trademark not named on opened pages."
+  },
+  {
+    "brand": "大豐堂金裝萬應",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "天生堂虎威金裝",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "天皇牌仁里堂金裝",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "天龍",
+    "count": 2,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "Opened https://www.merika.com.hk/ and Merika shop. Shop search did not surface product detail pages for this trademark. Opened manufacturer list did not include this brand. Samples are 南洋星加坡天龍驅風油 / 天龍活絡油.",
+    "notes": "美利加藥廠 official shop is public; trademark/product match not confirmed."
+  },
+  {
+    "brand": "姑嫂牌",
+    "count": 2,
+    "holders": [
+      [
+        "香港天壽堂藥行有限公司",
+        2
+      ]
+    ],
+    "status": "可用",
+    "url": "http://www.tstmc.com.hk/product.php?ID=4",
+    "evidence": "Opened 香港天壽堂藥行 official site http://www.tstmc.com.hk/. Product page documents 姑嫂牌調經姑嫂丸 / 天壽堂健腎丸 product line, matching samples 調經姑嫂丸 and 天壽堂健腎丸.",
+    "notes": "Page is descriptive marketing copy; HKC numbers were not read in the opened body."
+  },
+  {
+    "brand": "威龍標金裝萬應腰頸椎",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "家寶素",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 家寶素 was not found in the fetched product list. Samples were not matched to an opened official product page.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "寶蛇商標",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 寶蛇商標 was not found in the fetched product list. Samples were not matched to an opened official product page.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "平安",
+    "count": 2,
+    "holders": [
+      [
+        "平安膏有限公司",
+        1
+      ],
+      [
+        "東方國際保健品有限公司",
+        1
+      ]
+    ],
+    "status": "可用",
+    "url": "https://pingonointment.net/",
+    "evidence": "Opened 平安膏有限公司 official site https://pingonointment.net/. Homepage lists 鄒健特靈平安膏 Reg. No. HKC-03580, matching primary-holder sample HKC-03580. Second sample 消腫透骨膏 is held by 東方國際保健品有限公司 and was not on this site.",
+    "notes": "Two holders; official catalog covers 平安膏有限公司 products only."
+  },
+  {
+    "brand": "彭太祖",
+    "count": 2,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.wmm.com.hk/products",
+    "evidence": "Opened 永明 official product catalogs on wmm.com.hk; 彭太祖 trademark and samples 強力獅子油/骨痛精 not found on opened pages.",
+    "notes": "Same OEM pattern as other 永明-held long trademarks."
+  },
+  {
+    "brand": "彭貴榮",
+    "count": 2,
+    "holders": [
+      [
+        "美利加藥廠有限公司",
+        1
+      ],
+      [
+        "香港忠信製藥廠",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "http://shop.merika.com.hk/",
+    "evidence": "Opened https://www.merika.com.hk/ and Merika shop. Shop search did not surface product detail pages for this trademark. Opened manufacturer list did not include this brand. Samples split across 美利加 and 香港忠信製藥廠.",
+    "notes": "Dual holders; Merika shop did not list 彭貴榮 pages."
+  },
+  {
+    "brand": "御龍堂",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "御龍堂萬應",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "德國華莎堡",
+    "count": 2,
+    "holders": [
+      [
+        "鴻運貿易(國際)有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hungwin.hk/",
+    "evidence": "Opened 鴻運貿易 shop. Site lists other 德國 lines (e.g. 善理療德國強力消石素, 公牛牌腦活素) but not 德國華莎堡. Samples 強力消石素 HKC-12721 and 腦活素膠囊 HKC-08465 were not matched to an opened 德國華莎堡 product page.",
+    "notes": "Trademark not located; similar German-branded items use different names on hungwin.hk."
+  },
+  {
+    "brand": "德國金寶氏",
+    "count": 2,
+    "holders": [
+      [
+        "香港千草堂中藥廠 (香港千草堂醫藥有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hkcct.com.hk/categories/ghp",
+    "evidence": "Opened 香港千草堂 official shop https://www.hkcct.com.hk/, 千草堂 category and 德國草藥 category. Listed 德國消石素丸、德國草藥腦活素, not 德國金寶氏. Samples 整腸正氣丸/腦活素 use 德國金寶氏 trademark.",
+    "notes": "Holder e-shop is official but this German trademark was not on opened category pages."
+  },
+  {
+    "brand": "怡寶隆",
+    "count": 2,
+    "holders": [
+      [
+        "康溢醫藥有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://canhealth-pharm.com/products.html",
+    "evidence": "Opened 康溢 official catalog https://canhealth-pharm.com/products.html. Static fetch shows 爾康堂/CHP house-brand listings (JS-heavy storefront). 怡寶隆 was not found in the fetched product list. Samples were not matched to an opened official product page.",
+    "notes": "Primary holder 康溢醫藥有限公司; confirm trademark on catalog or product detail in browser."
+  },
+  {
+    "brand": "怡康堂",
+    "count": 2,
+    "holders": [
+      [
+        "香港回春堂中藥廠 (美國草藥研究有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.hkhuichuntang.com/",
+    "evidence": "Opened holder URL https://www.hkhuichuntang.com/. Storefront mixes Cera.care retail SKUs with some 萬壽商標 items; no 怡康堂 product pages for samples 猴棗散/保嬰丹 were opened.",
+    "notes": "Domain content does not present a clear 回春堂/怡康堂 PCM catalog matching batch samples."
+  },
+  {
+    "brand": "恆隆",
+    "count": 2,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        1
+      ],
+      [
+        "華星製藥有限公司",
+        1
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.wmm.com.hk/products",
+    "evidence": "Opened 永明 wmm.com.hk catalogs; 恆隆 trademark not found. Samples 驅風油 held by 永明 and 華星製藥 (two holders).",
+    "notes": "Dual holders; primary 永明 site did not name 恆隆."
+  },
+  {
+    "brand": "悅和堂",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴. Shop has 蜈蚣王萬應止痛膏 and 怡安堂安宮牛黃丸 but not 悅和堂 label.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "拾合緣",
+    "count": 2,
+    "holders": [
+      [
+        "永明公司 (永盛國際企業有限公司經營)",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.wmm.com.hk/products",
+    "evidence": "Opened 永明 official site; 拾合緣 trademark and samples 悅和堂婦補調經丸/白鳳丸 not found (site lists 永明-branded products only).",
+    "notes": "OEM trademark on 永明 holder site."
+  },
+  {
+    "brand": "日本威力",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "可用",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升 official medicine catalog. Listed 日本威力 五鞭海狗皇 and 日本威力 三鞭海狗丸, matching samples HKC-07513 and HKC-06875.",
+    "notes": "Explicit trademark on holder shop; HKC numbers not read in opened listing text."
+  },
+  {
+    "brand": "昊仁堂三龍標",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  },
+  {
+    "brand": "昊仁堂三龍標金裝",
+    "count": 2,
+    "holders": [
+      [
+        "順升實業有限公司",
+        2
+      ]
+    ],
+    "status": "需要人工審查",
+    "url": "https://www.yeeontong.com.hk/Medicine",
+    "evidence": "Opened 順升/怡安堂 official shop https://www.yeeontong.com.hk/ and medicine catalog https://www.yeeontong.com.hk/Medicine. Catalog lists 怡安堂、蜈蚣王、華觀堂、怡樂堂、日本威力 etc. This trademark does not appear on opened product pages. Similar sample product types (e.g. 莪朮油、正獅子/破痛油、千里追風油、萬應止痛膏、安宮牛黃丸) are sold under other shop brands such as 蜈蚣王 or 怡安堂大力猴.",
+    "notes": "Holder 順升實業有限公司 official site is public with a product catalog, but this registered trademark is not named on the opened pages; OEM/trademark alignment needs manual check."
+  }
+]
