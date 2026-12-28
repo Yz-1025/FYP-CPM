@@ -45,7 +45,7 @@ function switchTo(locale) {
   font-size: 0.92rem;
 }
 .sep {
-  color: #94a3b8;
+  color: #c5d0da;
   user-select: none;
 }
 .lang {
@@ -57,15 +57,15 @@ function switchTo(locale) {
 }
 .lang.active {
   font-weight: 700;
-  color: #0f172a;
+  color: var(--cpm-ink);
   cursor: default;
 }
 .lang.link {
-  color: #2563eb;
-  text-decoration: underline;
+  color: var(--cpm-green);
+  text-decoration: none;
   cursor: pointer;
 }
 .lang.link:hover {
-  color: #1d4ed8;
+  color: var(--cpm-cinnabar);
 }
 </style>

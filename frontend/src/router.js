@@ -1,4 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import CategoryView from './views/CategoryView.vue'
 import HomeView from './views/HomeView.vue'
 import ProductDetailView from './views/ProductDetailView.vue'
 import SearchView from './views/SearchView.vue'
@@ -19,6 +20,16 @@ const router = createRouter({
       },
     },
     {
+      path: '/CPM/:langSegment/category/:name',
+      name: 'category',
+      component: CategoryView,
+      beforeEnter: (to) => {
+        if (!isValidSegment(to.params.langSegment)) {
+          return homePath('zh')
+        }
+      },
+    },
+    {
       path: '/CPM/:langSegment/search',
       name: 'search',
       component: SearchView,
@@ -29,7 +40,7 @@ const router = createRouter({
       },
     },
     {
-      path: '/CPM/:langSegment/product/:pcmNo',
+      path: '/CPM/:langSegment/product/:pcmNo/:packingNo',
       name: 'product',
       component: ProductDetailView,
       beforeEnter: (to) => {
@@ -39,8 +50,12 @@ const router = createRouter({
       },
     },
     {
+      path: '/CPM/:langSegment/product/:pcmNo',
+      redirect: (to) => `/CPM/${to.params.langSegment}/product/${to.params.pcmNo}/1`,
+    },
+    {
       path: '/product/:pcmNo',
-      redirect: (to) => `/CPM/Chi/product/${to.params.pcmNo}`,
+      redirect: (to) => `/CPM/Chi/product/${to.params.pcmNo}/1`,
     },
   ],
 })

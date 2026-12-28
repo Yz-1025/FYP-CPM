@@ -27,19 +27,38 @@ export function homePath(locale) {
   return `/CPM/${segmentFromLocale(locale)}`
 }
 
-export function productPath(locale, pcmNo) {
-  return `/CPM/${segmentFromLocale(locale)}/product/${encodeURIComponent(pcmNo)}`
+export function productPath(locale, pcmNo, packingNo = 1) {
+  return `/CPM/${segmentFromLocale(locale)}/product/${encodeURIComponent(pcmNo)}/${packingNo}`
 }
 
 export function searchPath(locale) {
   return `/CPM/${segmentFromLocale(locale)}/search`
 }
 
+export function categoryLocation(locale, name) {
+  return {
+    name: 'category',
+    params: { langSegment: segmentFromLocale(locale), name },
+  }
+}
+
 /** Keep user on the same page type when switching language. */
 export function pathForLocaleSwitch(route, newLocale) {
   const seg = segmentFromLocale(newLocale)
   if (route.name === 'product') {
-    return `/CPM/${seg}/product/${route.params.pcmNo}`
+    const packingNo = route.params.packingNo || "1"
+    const category = typeof route.query.category === 'string' ? route.query.category : ''
+    return {
+      name: 'product',
+      params: { langSegment: seg, pcmNo: route.params.pcmNo, packingNo },
+      query: category ? { category } : {},
+    }
+  }
+  if (route.name === 'category') {
+    return {
+      name: 'category',
+      params: { langSegment: seg, name: route.params.name },
+    }
   }
   if (route.name === 'search') {
     return `/CPM/${seg}/search`

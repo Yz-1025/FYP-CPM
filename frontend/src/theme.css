@@ -1,0 +1,126 @@
+:root {
+  --cpm-ink: #2c3148;
+  --cpm-muted: #7a8194;
+  --cpm-green: #5d6eae;
+  --cpm-green-deep: #465488;
+  --cpm-cinnabar: #c48972;
+  --cpm-paper: #f6f5f8;
+  --cpm-card: rgba(255, 255, 255, 0.94);
+  --cpm-line: rgba(93, 110, 174, 0.16);
+  --cpm-shadow: 0 12px 28px rgba(36, 48, 68, 0.06);
+  --bs-body-font-family: "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --bs-body-color: var(--cpm-ink);
+  --bs-primary: var(--cpm-green);
+  --bs-primary-rgb: 93, 110, 174;
+}
+
+body {
+  background:
+    radial-gradient(820px 380px at 0% -8%, rgba(140, 156, 210, 0.2), transparent 62%),
+    radial-gradient(680px 360px at 100% 0%, rgba(214, 176, 160, 0.16), transparent 58%),
+    var(--cpm-paper);
+  color: var(--cpm-ink);
+}
+
+h1,
+h2,
+.site-brand,
+.product-title {
+  font-family: "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--cpm-green);
+  --bs-btn-border-color: var(--cpm-green);
+  --bs-btn-hover-bg: var(--cpm-green-deep);
+  --bs-btn-hover-border-color: var(--cpm-green-deep);
+  --bs-btn-active-bg: var(--cpm-green-deep);
+  --bs-btn-active-border-color: var(--cpm-green-deep);
+  box-shadow: 0 6px 14px rgba(70, 84, 136, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(70, 84, 136, 0.2);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--cpm-green);
+  --bs-btn-border-color: rgba(93, 110, 174, 0.4);
+  --bs-btn-hover-bg: var(--cpm-green);
+  --bs-btn-hover-border-color: var(--cpm-green);
+}
+
+.page-hero,
+.filter-bar,
+.panel {
+  background: var(--cpm-card);
+  border: 1px solid var(--cpm-line);
+  border-radius: 1.5rem;
+  box-shadow: var(--cpm-shadow);
+  backdrop-filter: blur(14px);
+}
+
+.page-hero {
+  position: relative;
+  padding: 1.7rem 1.7rem 1.45rem;
+  overflow: hidden;
+}
+
+.page-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto -12% -70% 46%;
+  height: 180px;
+  background: radial-gradient(circle, rgba(140, 156, 210, 0.16), transparent 68%);
+  pointer-events: none;
+}
+
+.kicker {
+  margin: 0 0 0.4rem;
+  color: var(--cpm-green);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.reg-no {
+  display: inline-block;
+  margin: 0;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  background: #eef0f8;
+  color: #465488;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.back-link {
+  color: var(--cpm-green);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--cpm-cinnabar);
+}
+
+.medicine-card,
+.page-hero,
+.filter-bar {
+  animation: cpm-rise 0.55s ease both;
+}
+
+@keyframes cpm-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
