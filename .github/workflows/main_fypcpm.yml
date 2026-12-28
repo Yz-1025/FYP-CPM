@@ -1,47 +1,22 @@
-# Docs for the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
-# More GitHub Actions for Azure: https://github.com/Azure/actions
-
 name: Build and deploy Node.js app to Azure Web App - fypcpm
 
 on:
   push:
     branches:
-      - 'main'
+      - "main"
   workflow_dispatch:
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
     permissions:
-      contents: read #This is required for actions/checkout
+      contents: read
+      packages: write
+      id-token: write
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Node.js version
-        uses: actions/setup-node@v3
-        with:
-          node-version: '22.x'
-
-      - name: Upload artifact for deployment job
-        uses: actions/upload-artifact@v4
-        with:
-          name: node-app
-          path: .
-
-  deploy:
-    runs-on: ubuntu-latest
-    needs: build
-    permissions:
-      id-token: write #This is required for requesting the JWT
-      contents: read #This is required for actions/checkout
-
-    steps:
-      - name: Download artifact from build job
-        uses: actions/download-artifact@v4
-        with:
-          name: node-app
-      
       - name: Login to Azure
         uses: azure/login@v2
         with:
@@ -49,11 +24,42 @@ jobs:
           tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_A6F91A2157A14450A104763321A1783B }}
           subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_B2120FA720EF4CCDB9A8A25C394D4539 }}
 
-      - name: 'Deploy to Azure Web App'
-        id: deploy-to-webapp
+      - name: Login to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push OCR-enabled image
+        run: |
+          IMAGE="ghcr.io/yz-1025/fyp-cpm:${{ github.sha }}"
+          docker build -t "$IMAGE" -t "ghcr.io/yz-1025/fyp-cpm:latest" .
+          docker push "$IMAGE"
+          docker push "ghcr.io/yz-1025/fyp-cpm:latest"
+
+      - name: Make container image public
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api --method PATCH \
+            -H "Accept: application/vnd.github+json" \
+            /user/packages/container/fyp-cpm \
+            -f visibility=public || true
+
+      - name: Point App Service at the container
+        run: |
+          az webapp config set \
+            --resource-group rg-fyp-cpm \
+            --name fypcpm \
+            --linux-fx-version "DOCKER|ghcr.io/yz-1025/fyp-cpm:${{ github.sha }}"
+          az webapp config appsettings set \
+            --resource-group rg-fyp-cpm \
+            --name fypcpm \
+            --settings WEBSITES_PORT=8000 OCR_AUTOSTART=1
+
+      - name: Deploy to Azure Web App
         uses: azure/webapps-deploy@v3
         with:
-          app-name: 'fypcpm'
-          slot-name: 'Production'
-          package: .
-          
+          app-name: "fypcpm"
+          images: "ghcr.io/yz-1025/fyp-cpm:${{ github.sha }}"
