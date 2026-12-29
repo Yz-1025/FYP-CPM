@@ -47,23 +47,31 @@ export function pathForLocaleSwitch(route, newLocale) {
   const seg = segmentFromLocale(newLocale)
   if (route.name === 'product') {
     const packingNo = route.params.packingNo || "1"
-    const category = typeof route.query.category === 'string' ? route.query.category : ''
     return {
       name: 'product',
       params: { langSegment: seg, pcmNo: route.params.pcmNo, packingNo },
-      query: category ? { category } : {},
+      query: { ...route.query },
     }
   }
   if (route.name === 'category') {
     return {
       name: 'category',
       params: { langSegment: seg, name: route.params.name },
+      query: { ...route.query },
     }
   }
   if (route.name === 'search') {
-    return `/CPM/${seg}/search`
+    return {
+      name: 'search',
+      params: { langSegment: seg },
+      query: { ...route.query },
+    }
   }
-  return `/CPM/${seg}`
+  return {
+    name: 'home',
+    params: { langSegment: seg },
+    query: { ...route.query },
+  }
 }
 
 import { siteTitle } from './uiCopy.js'

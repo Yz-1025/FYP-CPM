@@ -3,20 +3,16 @@ import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AppFooter from './AppFooter.vue'
 import CategoryNav from './CategoryNav.vue'
+import HeaderSearch from './HeaderSearch.vue'
 import LanguageNav from './LanguageNav.vue'
-import { homePath, localeFromSegment, searchPath } from '../utils/localePaths'
-import { siteTitle, uiCopy } from '../utils/uiCopy'
+import { homePath, localeFromSegment } from '../utils/localePaths'
+import { siteTitle } from '../utils/uiCopy'
 
 const route = useRoute()
 const router = useRouter()
 
 const locale = computed(() => localeFromSegment(route.params.langSegment))
-const ui = computed(() => uiCopy(locale.value))
 const brandTitle = computed(() => siteTitle(locale.value))
-
-function goSearch() {
-  router.push(searchPath(locale.value))
-}
 
 function goHome() {
   router.push(homePath(locale.value))
@@ -26,16 +22,15 @@ function goHome() {
 <template>
   <div class="app-layout d-flex flex-column min-vh-100">
     <header class="app-header sticky-top">
-      <div class="container py-3 d-flex align-items-center gap-3 flex-wrap">
-        <button type="button" class="btn btn-primary search-btn" @click="goSearch">
-          <i class="bi bi-search me-1" aria-hidden="true" />
-          {{ ui.searchBtn }}
-        </button>
-        <CategoryNav />
+      <div class="container py-3 header-grid">
         <button type="button" class="site-brand" @click="goHome">
           {{ brandTitle }}
         </button>
-        <LanguageNav class="ms-auto" />
+        <HeaderSearch class="header-search" />
+        <div class="header-actions">
+          <CategoryNav />
+          <LanguageNav />
+        </div>
       </div>
     </header>
 
@@ -53,21 +48,47 @@ function goHome() {
   border-bottom: 1px solid rgba(93, 110, 174, 0.12);
   backdrop-filter: blur(16px);
 }
-.search-btn {
-  font-weight: 600;
-  border-radius: 999px;
-  padding-inline: 1.05rem;
+.header-grid {
+  display: grid;
+  grid-template-columns: auto minmax(16rem, 1fr) auto;
+  align-items: center;
+  gap: 0.85rem;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 .site-brand {
   border: 0;
   background: transparent;
   padding: 0;
-  font-size: 1.2rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--cpm-ink);
   line-height: 1.3;
+  text-align: left;
+  max-width: 12rem;
 }
 .site-brand:hover {
   color: var(--cpm-cinnabar);
+}
+@media (max-width: 991px) {
+  .header-grid {
+    grid-template-columns: 1fr auto;
+  }
+  .site-brand {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: none;
+  }
+  .header-actions {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .header-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
 }
 </style>

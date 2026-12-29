@@ -93,6 +93,17 @@ export function uiCopy(locale) {
       colTotal: 'Total',
       allDosage: 'All',
       emptyFilter: 'No products in this category.',
+      recentSearches: 'Recent searches',
+      clearHistory: 'Clear all',
+      removeHistory: 'Remove',
+      moreDosage: 'More forms',
+      lessDosage: 'Fewer forms',
+      clearFilters: 'Clear all',
+      resultCount: (total) => `${total} products`,
+      searchResultsFor: (q) => `Results for “${q}”`,
+      retry: 'Try again',
+      searchEmptyHint: 'Try another keyword, a registration number, or upload a box photo.',
+      searchIdle: 'Enter a keyword or upload a box photo to search.',
     }
   }
   if (locale === 'sc') {
@@ -161,6 +172,17 @@ export function uiCopy(locale) {
       colTotal: '合计',
       allDosage: '全部',
       emptyFilter: '这个分类下面没有药物。',
+      recentSearches: '最近搜索',
+      clearHistory: '清空全部',
+      removeHistory: '删除',
+      moreDosage: '更多剂型',
+      lessDosage: '收起剂型',
+      clearFilters: '清除全部',
+      resultCount: (total) => `共 ${total} 条`,
+      searchResultsFor: (q) => `“${q}” 的搜索结果`,
+      retry: '再试一次',
+      searchEmptyHint: '请改用其他关键词、注册编号，或上传药盒照片。',
+      searchIdle: '输入关键词或上传药盒照片开始搜索。',
     }
   }
   return {
@@ -227,6 +249,17 @@ export function uiCopy(locale) {
     colWithoutPhoto: '沒有照片',
     colTotal: '合計',
     allDosage: '全部',
-    emptyFilter: '這個分類下面沒有藥物。',
+      emptyFilter: '這個分類下面沒有藥物。',
+      recentSearches: '最近搜尋',
+      clearHistory: '清空全部',
+      removeHistory: '刪除',
+      moreDosage: '更多劑型',
+      lessDosage: '收起劑型',
+      clearFilters: '清除全部',
+      resultCount: (total) => `共 ${total} 條`,
+      searchResultsFor: (q) => `「${q}」的搜尋結果`,
+      retry: '再試一次',
+      searchEmptyHint: '請改用其他關鍵詞、註冊編號，或上載藥盒照片。',
+      searchIdle: '輸入關鍵詞或上載藥盒照片開始搜尋。',
   }
 }

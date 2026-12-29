@@ -2,8 +2,12 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { fetchCategories, fetchProducts } from '../api/cpm'
+import CatalogFilters from '../components/CatalogFilters.vue'
 import MedicineSummaryCard from '../components/MedicineSummaryCard.vue'
-import { homePath, localeFromSegment } from '../utils/localePaths'
+import PagerBar from '../components/PagerBar.vue'
+import { categoryQuery, parseCategoryQuery } from '../utils/listQuery'
+import { homePath, localeFromSegment, productPath } from '../utils/localePaths'
+import { restoreScroll, saveScroll } from '../utils/scrollRestore'
 import { uiCopy } from '../utils/uiCopy'
 
 const route = useRoute()
@@ -12,14 +16,11 @@ const router = useRouter()
 const locale = computed(() => localeFromSegment(route.params.langSegment))
 const ui = computed(() => uiCopy(locale.value))
 const name = computed(() => (typeof route.params.name === 'string' ? route.params.name : ''))
+const filters = computed(() => parseCategoryQuery(route.query))
 
-const page = ref(1)
-const limit = ref(60)
-const pageLimit = computed(() => (limit.value === 0 ? 20000 : limit.value))
 const loading = ref(true)
 const error = ref('')
 const result = ref({ items: [], total: 0 })
-const photo = ref('')
 const categoryRow = ref(null)
 
 function titleOf(row) {
@@ -30,6 +31,10 @@ function titleOf(row) {
 }
 
 const heading = computed(() => titleOf(categoryRow.value))
+
+function replaceFilters(next) {
+  router.replace({ query: categoryQuery(next) })
+}
 
 async function loadCategories() {
   try {
@@ -46,11 +51,12 @@ async function load() {
   error.value = ''
   try {
     result.value = await fetchProducts({
-      page: page.value,
-      limit: pageLimit.value,
-      photo: photo.value,
+      page: filters.value.page,
+      limit: filters.value.limit,
+      photo: filters.value.photo,
       name: name.value,
     })
+    restoreScroll(route.fullPath)
   } catch (e) {
     error.value = e.message
   } finally {
@@ -58,23 +64,11 @@ async function load() {
   }
 }
 
-function applyFilter() {
-  if (page.value !== 1) {
-    page.value = 1
-    return
-  }
-  load()
-}
-
 function openProduct(item) {
+  saveScroll(route.fullPath)
   router.push({
-    name: 'product',
-    params: {
-      langSegment: route.params.langSegment,
-      pcmNo: item.pcmNo,
-      packingNo: String(item.packingNo || 1),
-    },
-    query: { category: name.value },
+    path: productPath(locale.value, item.pcmNo, item.packingNo || 1),
+    query: { from: route.fullPath, category: name.value },
   })
 }
 
@@ -83,17 +77,14 @@ onMounted(() => {
   load()
 })
 
-watch(name, () => {
-  photo.value = ''
-  categoryRow.value = null
-  loadCategories()
-  if (page.value !== 1) page.value = 1
-  else load()
-})
-
-watch(page, () => {
-  if (name.value) load()
-})
+watch(
+  () => [name.value, route.fullPath],
+  () => {
+    if (route.name !== 'category') return
+    loadCategories()
+    load()
+  },
+)
 </script>
 
 <template>
@@ -107,74 +98,66 @@ watch(page, () => {
       <p v-if="categoryRow" class="text-secondary mb-0">{{ ui.categoryCount(categoryRow.count) }}</p>
     </div>
 
-    <section class="filter-bar mb-4">
-      <label class="form-label" for="photo-filter">{{ ui.colPhoto }}</label>
-      <select id="photo-filter" v-model="photo" class="form-select photo-select" @change="applyFilter">
-        <option value="">{{ ui.allDosage }}</option>
-        <option value="yes">{{ ui.colWithPhoto }}</option>
-        <option value="no">{{ ui.colWithoutPhoto }}</option>
-      </select>
-    </section>
+    <CatalogFilters
+      class="mb-4"
+      :ui="ui"
+      :locale="locale"
+      :photo="filters.photo"
+      :show-dosage="false"
+      @update:photo="replaceFilters({ ...filters, photo: $event, page: 1 })"
+      @clear="replaceFilters({ photo: '', page: 1, limit: filters.limit })"
+    />
 
-    <div v-if="error" class="alert alert-danger">{{ error }}</div>
-    <div v-if="loading" class="text-center py-5 text-secondary">{{ ui.loading }}</div>
-    <p v-else-if="result.items.length === 0" class="text-secondary">{{ ui.emptyFilter }}</p>
-
-    <div v-else class="row g-3">
-      <div v-for="item in result.items" :key="item.cardKey || item.pcmNo" class="col-12 col-md-6 d-flex">
-        <MedicineSummaryCard :item="item" :locale="locale" @select="openProduct" />
-      </div>
+    <div v-if="error" class="alert alert-danger d-flex justify-content-between align-items-center gap-3">
+      <span>{{ error }}</span>
+      <button type="button" class="btn btn-sm btn-outline-danger" @click="load">{{ ui.retry }}</button>
     </div>
-
-    <nav v-if="!loading && result.items.length" class="pager mt-4" aria-label="Pagination">
-      <button type="button" class="btn btn-outline-primary" :disabled="page <= 1" @click="page--">
-        {{ ui.pagerPrev }}
-      </button>
-      <span class="text-secondary small">{{ ui.pagerInfo(page, result.total) }}</span>
-      <button
-        type="button"
-        class="btn btn-outline-primary"
-        :disabled="page * pageLimit >= result.total"
-        @click="page++"
-      >
-        {{ ui.pagerNext }}
-      </button>
-      <label class="page-size" for="page-size">
-        <span>{{ ui.pageSize }}</span>
-        <select id="page-size" v-model.number="limit" class="form-select form-select-sm" @change="applyFilter">
-          <option :value="60">60</option>
-          <option :value="100">100</option>
-          <option :value="200">200</option>
-          <option :value="0">{{ ui.allDosage }}</option>
-        </select>
-      </label>
-    </nav>
+    <div v-if="loading" class="text-center py-5 text-secondary">{{ ui.loading }}</div>
+    <template v-else>
+      <p class="result-count">{{ ui.resultCount(result.total) }}</p>
+      <p v-if="result.items.length === 0" class="text-secondary">{{ ui.emptyFilter }}</p>
+      <div v-else class="product-grid">
+        <MedicineSummaryCard
+          v-for="item in result.items"
+          :key="item.cardKey || item.pcmNo"
+          :item="item"
+          :locale="locale"
+          @select="openProduct"
+        />
+      </div>
+      <PagerBar
+        v-if="result.items.length"
+        class="mt-4"
+        :page="filters.page"
+        :total="result.total"
+        :limit="filters.limit"
+        :ui="ui"
+        @update:page="replaceFilters({ ...filters, page: $event })"
+        @update:limit="replaceFilters({ ...filters, limit: $event, page: 1 })"
+      />
+    </template>
   </div>
 </template>
 
 <style scoped>
-.filter-bar {
-  padding: 1.1rem 1.25rem 1.2rem;
-}
-.photo-select {
-  max-width: 16rem;
-}
-.pager {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem 1rem;
-}
-.page-size {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin: 0;
+.result-count {
+  margin: 0 0 0.85rem;
   color: var(--cpm-muted);
-  font-size: 0.9rem;
+  font-weight: 600;
 }
-.page-size select {
-  width: auto;
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+@media (min-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 </style>

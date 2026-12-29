@@ -4,6 +4,7 @@ import { fileURLToPath } from "url";
 import express, { Router } from "express";
 import { getCollection } from "../db.js";
 import { mapProduct } from "../mapProduct.js";
+import { buildSuggestFilter, mapSuggestItem } from "../suggestQuery.js";
 
 const OCR_URL = process.env.OCR_URL || "http://127.0.0.1:5055/ocr";
 const OCR_HEALTH = OCR_URL.replace(/\/ocr\/?$/, "/health");
@@ -187,10 +188,33 @@ router.get("/categories", async (_req, res, next) => {
   }
 });
 
+router.get("/suggest", async (req, res, next) => {
+  try {
+    const filter = buildSuggestFilter(req.query.q);
+    if (!filter) {
+      res.json({ items: [] });
+      return;
+    }
+    const col = getCollection();
+    const docs = await col
+      .find(filter)
+      .project({
+        pcmNo: 1,
+        "display.name": 1,
+        "display.trademark": 1,
+      })
+      .limit(8)
+      .toArray();
+    res.json({ items: docs.map(mapSuggestItem) });
+  } catch (err) {
+    next(err);
+  }
+});
+
 router.get("/", async (req, res, next) => {
   try {
     const page = Math.max(1, Number(req.query.page) || 1);
-    const limit = Math.min(20000, Math.max(1, Number(req.query.limit) || 60));
+    const limit = Math.min(96, Math.max(1, Number(req.query.limit) || 24));
     const skip = (page - 1) * limit;
     const q = (req.query.q || "").trim();
     const dosage = (req.query.dosage || "").trim();

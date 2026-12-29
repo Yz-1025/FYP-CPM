@@ -60,21 +60,11 @@ function fieldText(field) {
       <img v-else class="placeholder-cover" :src="placeholderSrc" :alt="placeholderLabel" />
     </div>
     <div class="card-body">
-          <p class="reg-no">{{ item.pcmNo }}</p>
-          <h3 class="product-title">{{ title }}</h3>
-          <dl class="row small mb-0 summary-dl">
-            <dt class="col-sm-4">{{ ui.fields.dosageForm }}</dt>
-            <dd class="col-sm-8">{{ fieldText(item.dosageForm) }}</dd>
-            <dt class="col-sm-4">{{ ui.fields.ingredients }}</dt>
-            <dd class="col-sm-8 text-break">{{ fieldText(item.ingredients) }}</dd>
-            <dt class="col-sm-4">{{ ui.fields.trademark }}</dt>
-            <dd class="col-sm-8">{{ fieldText(item.trademark) }}</dd>
-            <dt class="col-sm-4">{{ ui.fields.regHolder }}</dt>
-            <dd class="col-sm-8">{{ fieldText(item.regHolder) }}</dd>
-            <dt class="col-sm-4">{{ ui.fields.packings }}</dt>
-            <dd class="col-sm-8">{{ packingsText() }}</dd>
-          </dl>
-          <SourceLink :label="imageCredit.label" :href="imageCredit.href" />
+      <p class="reg-no">{{ item.pcmNo }}</p>
+      <h3 class="product-title">{{ title }}</h3>
+      <p class="meta">{{ fieldText(item.dosageForm) }}</p>
+      <p class="meta packing">{{ packingsText() }}</p>
+      <SourceLink :label="imageCredit.label" :href="imageCredit.href" />
     </div>
   </article>
 </template>
@@ -93,15 +83,6 @@ function fieldText(field) {
   box-shadow: var(--cpm-shadow);
   transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
-@media (min-width: 576px) {
-  .medicine-card {
-    flex-direction: row;
-  }
-  .image-wrap {
-    width: 9.5rem;
-    flex: none;
-  }
-}
 .medicine-card:hover {
   transform: translateY(-4px);
   border-color: rgba(93, 110, 174, 0.32);
@@ -117,33 +98,28 @@ function fieldText(field) {
 .image-wrap img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: 220px;
+  height: 180px;
   object-fit: contain;
-}
-.image-wrap .placeholder-cover {
-  max-height: 220px;
-  object-fit: contain;
-}
-.no-image {
-  color: var(--cpm-muted);
-  font-size: 0.9rem;
-  padding: 1rem;
-  text-align: center;
 }
 .card-body {
-  padding: 1.05rem 1.2rem 1rem;
+  padding: 0.9rem 1rem 1rem;
 }
 .product-title {
-  margin: 0.45rem 0 0.75rem;
-  font-size: 1.25rem;
+  margin: 0.45rem 0 0.4rem;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
-.summary-dl dt {
+.meta {
+  margin: 0;
   color: var(--cpm-muted);
-  font-weight: 600;
+  font-size: 0.86rem;
 }
-.summary-dl dd {
-  margin-bottom: 0.35rem;
+.packing {
+  margin-top: 0.2rem;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;

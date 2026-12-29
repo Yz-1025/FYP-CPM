@@ -23,7 +23,16 @@ export function fetchCategories() {
   return categoryRequest
 }
 
-export async function fetchProducts({ q = '', page = 1, limit = 20, dosage = '', photo = '', name = '' } = {}) {
+export async function fetchSuggest(q) {
+  const params = new URLSearchParams({ q })
+  const res = await fetch(`/api/cpm/suggest?${params}`)
+  if (!res.ok) {
+    throw new Error('Failed to load suggestions')
+  }
+  return res.json()
+}
+
+export async function fetchProducts({ q = '', page = 1, limit = 24, dosage = '', photo = '', name = '' } = {}) {
   const params = new URLSearchParams({ page: String(page), limit: String(limit) })
   if (q) params.set('q', q)
   if (dosage) params.set('dosage', dosage)

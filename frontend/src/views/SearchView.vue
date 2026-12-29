@@ -1,9 +1,13 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { fetchProducts, searchByImage } from '../api/cpm'
 import MedicineSummaryCard from '../components/MedicineSummaryCard.vue'
+import PagerBar from '../components/PagerBar.vue'
+import { parseSearchQuery, searchQuery } from '../utils/listQuery'
 import { localeFromSegment, productPath } from '../utils/localePaths'
+import { addSearchHistory } from '../utils/searchHistory'
+import { readPhotoSearch, restoreScroll, savePhotoSearch, saveScroll } from '../utils/scrollRestore'
 import { uiCopy } from '../utils/uiCopy'
 
 const route = useRoute()
@@ -11,26 +15,43 @@ const router = useRouter()
 
 const locale = computed(() => localeFromSegment(route.params.langSegment))
 const ui = computed(() => uiCopy(locale.value))
+const filters = computed(() => parseSearchQuery(route.query))
 
-const query = ref('')
-const page = ref(1)
-const limit = ref(60)
-const pageLimit = computed(() => (limit.value === 0 ? 20000 : limit.value))
 const loading = ref(false)
 const error = ref('')
 const result = ref({ items: [], total: 0 })
-const searched = ref(false)
 const photoText = ref('')
 const photoInput = ref(null)
 const readingPhoto = ref(false)
 
+const searched = computed(() => Boolean(filters.value.q) || Boolean(photoText.value) || Boolean(error.value))
+
+function applyPhotoState() {
+  const stored = readPhotoSearch()
+  if (!stored) {
+    photoText.value = ''
+    return
+  }
+  photoText.value = stored.text || ''
+  if (stored.error) error.value = stored.error
+}
+
 async function load() {
-  if (!query.value.trim()) return
+  applyPhotoState()
+  if (!filters.value.q) {
+    result.value = { items: [], total: 0 }
+    loading.value = false
+    return
+  }
   loading.value = true
-  error.value = ''
-  searched.value = true
+  if (!readPhotoSearch()?.error) error.value = ''
   try {
-    result.value = await fetchProducts({ q: query.value.trim(), page: page.value, limit: pageLimit.value })
+    result.value = await fetchProducts({
+      q: filters.value.q,
+      page: filters.value.page,
+      limit: filters.value.limit,
+    })
+    restoreScroll(route.fullPath)
   } catch (e) {
     error.value = e.message
   } finally {
@@ -38,10 +59,8 @@ async function load() {
   }
 }
 
-function onSearch() {
-  photoText.value = ''
-  page.value = 1
-  load()
+function replaceFilters(next) {
+  router.replace({ query: searchQuery(next) })
 }
 
 async function onPhoto(event) {
@@ -51,13 +70,14 @@ async function onPhoto(event) {
   loading.value = true
   readingPhoto.value = true
   error.value = ''
-  searched.value = true
   photoText.value = ''
   try {
     const data = await searchByImage(file)
+    const q = (data.query || '').trim()
     photoText.value = data.text || ''
-    query.value = data.query || ''
-    result.value = data
+    savePhotoSearch({ text: data.text || '', query: q, error: data.text ? '' : ui.value.photoEmpty })
+    if (q) addSearchHistory(q)
+    replaceFilters({ q, page: 1, limit: filters.value.limit })
     if (!data.text) error.value = ui.value.photoEmpty
   } catch (e) {
     result.value = { items: [], total: 0 }
@@ -68,37 +88,32 @@ async function onPhoto(event) {
   }
 }
 
-function chooseLimit() {
-  page.value = 1
-  load()
+function openProduct(item) {
+  saveScroll(route.fullPath)
+  router.push({
+    path: productPath(locale.value, item.pcmNo, item.packingNo || 1),
+    query: { from: route.fullPath },
+  })
 }
 
-function openProduct(item) {
-  router.push(productPath(locale.value, item.pcmNo, item.packingNo || 1))
-}
+onMounted(load)
+watch(
+  () => route.fullPath,
+  () => {
+    if (route.name !== 'search') return
+    load()
+  },
+)
 </script>
 
 <template>
   <div>
     <div class="page-hero mb-4">
       <p class="kicker">Search</p>
-      <h1 class="h2 fw-bold">{{ ui.searchTitle }}</h1>
-      <p class="text-secondary mb-3">{{ ui.searchLead }}</p>
-      <form class="row g-2" @submit.prevent="onSearch">
-        <div class="col-md-9">
-          <input
-            v-model="query"
-            type="search"
-            class="form-control form-control-lg"
-            :placeholder="ui.searchPlaceholder"
-          />
-        </div>
-        <div class="col-md-3">
-          <button type="submit" class="btn btn-primary btn-lg w-100">
-            {{ ui.searchAction }}
-          </button>
-        </div>
-      </form>
+      <h1 class="h2 fw-bold">
+        {{ filters.q ? ui.searchResultsFor(filters.q) : ui.searchTitle }}
+      </h1>
+      <p class="text-secondary mb-3">{{ filters.q ? ui.resultCount(result.total) : ui.searchIdle }}</p>
       <div class="photo-row">
         <input
           ref="photoInput"
@@ -108,7 +123,7 @@ function openProduct(item) {
           @change="onPhoto"
         />
         <button type="button" class="btn btn-outline-primary" @click="photoInput?.click()">
-          {{ ui.photoAction }}
+          {{ readingPhoto ? ui.photoReading : ui.photoAction }}
         </button>
       </div>
       <p v-if="photoText" class="photo-text">
@@ -117,71 +132,42 @@ function openProduct(item) {
       </p>
     </div>
 
-    <div v-if="error" class="alert alert-danger">{{ error }}</div>
+    <div v-if="error" class="alert alert-danger d-flex justify-content-between align-items-center gap-3">
+      <span>{{ error }}</span>
+      <button type="button" class="btn btn-sm btn-outline-danger" @click="load">{{ ui.retry }}</button>
+    </div>
     <div v-if="loading" class="text-center py-5 text-secondary">
       {{ readingPhoto ? ui.photoReading : ui.loading }}
     </div>
 
     <div v-else-if="searched">
-      <p v-if="result.items.length === 0" class="text-secondary">{{ ui.notFound }}</p>
-      <div v-else class="row g-3">
-        <div v-for="item in result.items" :key="item.cardKey || item.pcmNo" class="col-12 col-md-6 d-flex">
-          <MedicineSummaryCard :item="item" :locale="locale" @select="openProduct" />
-        </div>
+      <p v-if="filters.q && result.items.length === 0" class="text-secondary">{{ ui.searchEmptyHint }}</p>
+      <div v-else-if="result.items.length" class="product-grid">
+        <MedicineSummaryCard
+          v-for="item in result.items"
+          :key="item.cardKey || item.pcmNo"
+          :item="item"
+          :locale="locale"
+          @select="openProduct"
+        />
       </div>
-      <nav v-if="result.items.length" class="pager mt-4" aria-label="Pagination">
-        <button
-          type="button"
-          class="btn btn-outline-primary"
-          :disabled="page <= 1"
-          @click="page--; load()"
-        >
-          {{ ui.pagerPrev }}
-        </button>
-        <span class="text-secondary small">{{ ui.pagerInfo(page, result.total) }}</span>
-        <button
-          type="button"
-          class="btn btn-outline-primary"
-          :disabled="page * pageLimit >= result.total"
-          @click="page++; load()"
-        >
-          {{ ui.pagerNext }}
-        </button>
-        <label class="page-size" for="search-page-size">
-          <span>{{ ui.pageSize }}</span>
-          <select id="search-page-size" v-model.number="limit" class="form-select form-select-sm" @change="chooseLimit">
-            <option :value="60">60</option>
-            <option :value="100">100</option>
-            <option :value="200">200</option>
-            <option :value="0">{{ ui.allDosage }}</option>
-          </select>
-        </label>
-      </nav>
+      <PagerBar
+        v-if="result.items.length"
+        class="mt-4"
+        :page="filters.page"
+        :total="result.total"
+        :limit="filters.limit"
+        :ui="ui"
+        @update:page="replaceFilters({ ...filters, page: $event })"
+        @update:limit="replaceFilters({ ...filters, limit: $event, page: 1 })"
+      />
     </div>
   </div>
 </template>
 
 <style scoped>
-.pager {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem 1rem;
-}
-.page-size {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin: 0;
-  color: var(--cpm-muted);
-  font-size: 0.9rem;
-}
-.page-size select {
-  width: auto;
-}
 .photo-row {
-  margin-top: 0.85rem;
+  margin-top: 0.2rem;
 }
 .photo-input {
   display: none;
@@ -195,5 +181,20 @@ function openProduct(item) {
   display: block;
   font-weight: 600;
   color: var(--cpm-ink);
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+@media (min-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 </style>
